@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "listenbox",
+	"name": "Listenbox",
+	"author": "listenbox",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://listenbox.app/",
+	"repo": "listenbox/client",
+	"summary": {
+		"en": "Desktop client for Listenbox podcast hosting: upload episodes and sync your YouTube catalog.",
+		"zh-CN": "Listenbox 播客托管的桌面客户端：上传录音，同步 YouTube 节目库。",
+		"zh-TW": "Listenbox 播客代管的桌面用戶端：上傳錄音、同步 YouTube 頻道。",
+		"ja": "Listenboxのポッドキャスト配信用デスクトップアプリ。録音のアップロードと YouTube 同期。",
+		"ko": "Listenbox 팟캐스트 호스팅의 데스크톱 앱. 녹음 업로드와 YouTube 동기화."
+	},
+	"description": {
+		"en": "The macOS and Windows desktop client of Listenbox, a hosting service for audio and video podcasts, built with MyGo's native UI; the hosting itself is the Listenbox service. It uploads recordings, brings in your YouTube catalog and keeps new episodes in sync, with no Go, Node or FFmpeg to install. An open-source CLI shares its sync engine, so an agent with a shell can do the same publishing work.",
+		"zh-CN": "音频与视频播客托管服务 Listenbox 的 macOS 与 Windows 桌面客户端，采用 MyGo 原生 UI 构建；托管本身由 Listenbox 服务提供。它可以上传录音、导入 YouTube 节目库并持续同步新剧集，无需安装 Go、Node 或 FFmpeg。另有共用同一同步引擎的开源 CLI，能使用 shell 的智能体也可以完成同样的发布工作。",
+		"zh-TW": "音訊與影片 Podcast 代管服務 Listenbox 的 macOS 與 Windows 桌面用戶端，採用 MyGo 原生 UI 打造；代管本身由 Listenbox 服務提供。它能上傳錄音、匯入 YouTube 頻道內容並持續同步新單集，不必安裝 Go、Node 或 FFmpeg。另有共用同一同步引擎的開源 CLI，能使用 shell 的 AI 代理也能完成同樣的發布工作。",
+		"ja": "音声・動画ポッドキャストのホスティングサービス Listenbox の macOS・Windows 向けデスクトップクライアントで、MyGo のネイティブ UI で作られています。ホスティング自体は Listenbox のサービスが担います。録音のアップロード、YouTube のカタログの取り込み、新しいエピソードの同期ができ、Go・Node・FFmpeg をインストールする必要はありません。同じ同期エンジンを使うオープンソースの CLI もあり、シェルを使えるエージェントに同じ公開作業を任せられます。",
+		"ko": "오디오·비디오 팟캐스트 호스팅 서비스 Listenbox의 macOS·Windows용 데스크톱 클라이언트로, MyGo의 네이티브 UI로 만들었습니다. 호스팅 자체는 Listenbox 서비스가 맡습니다. 녹음을 올리고 YouTube 카탈로그를 가져오며 새 에피소드를 계속 동기화하고, Go, Node, FFmpeg를 따로 설치할 필요가 없습니다. 같은 동기화 엔진을 쓰는 오픈 소스 CLI도 있어 셸을 쓸 수 있는 에이전트가 같은 게시 작업을 할 수 있습니다."
+	},
+	"icon": {
+		"file": "listenbox.webp"
+	},
+	"provisional": [
+		"icon",
+		"screenshot"
+	],
+	"screenshot": "listenbox.webp",
+	"added": "2026-11-29T02:31:48Z"
+}
