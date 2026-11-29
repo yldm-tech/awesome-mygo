@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "incipit",
+	"name": "Incipit",
+	"author": "caelyreth",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://incipit.elm.fm",
+	"repo": "caelyreth/incipit",
+	"summary": {
+		"en": "A local-first Markdown writing app with notebooks in SQLite, full-text search and PDF export.",
+		"zh-CN": "本地优先的 Markdown 写作应用，支持全文搜索、公式与 PDF 导出。",
+		"zh-TW": "本地優先的 Markdown 寫作應用程式，支援全文搜尋、公式與 PDF 匯出。",
+		"ja": "ローカルファーストの Markdown 執筆アプリ。全文検索、数式、PDF 書き出しに対応。",
+		"ko": "로컬 우선 Markdown 글쓰기 앱. 전문 검색, 수식, PDF 내보내기 지원."
+	},
+	"description": {
+		"en": "A local-first writing workspace for macOS, Windows and Linux, written in Go and rendered natively through Evil MyGo, with no Electron or web view. Notebooks are kept in SQLite with automatic backups; the editor shapes Markdown live and handles TeX and Typst formulas, and notes can be searched in full text and exported to Markdown or PDF. It is in early alpha, so keep backups of important writing.",
+		"zh-CN": "用 Go 编写、通过 Evil MyGo 直接原生渲染的本地优先写作工具，支持 macOS、Windows 与 Linux，没有 Electron，也没有 Web 视图。笔记本存于 SQLite 并自动备份；编辑器实时呈现 Markdown 排版，支持 TeX 与 Typst 公式，笔记可全文搜索，并导出为 Markdown 或 PDF。目前仍处于早期 Alpha 阶段，重要文稿请自行备份。",
+		"zh-TW": "用 Go 撰寫、透過 Evil MyGo 直接原生繪製的本地優先寫作工具，支援 macOS、Windows 與 Linux，沒有 Electron，也沒有 Web 視圖。筆記本存於 SQLite 並自動備份；編輯器即時呈現 Markdown 排版，支援 TeX 與 Typst 公式，筆記可全文搜尋，並匯出為 Markdown 或 PDF。目前仍處於早期 Alpha 階段，重要文稿請自行備份。",
+		"ja": "Go で書かれ、Evil MyGo で直接ネイティブに描画される、ローカルファーストの執筆ワークスペース。macOS・Windows・Linux に対応し、Electron も Web ビューも使いません。ノートブックは SQLite に保存されて自動でバックアップされ、エディターは Markdown をその場で整形し、TeX と Typst の数式も扱えます。全文検索と Markdown・PDF への書き出しに対応。現在は初期のアルファ版のため、大事な原稿はバックアップを取っておいてください。",
+		"ko": "Go로 작성하고 Evil MyGo로 직접 네이티브 렌더링하는 로컬 우선 글쓰기 작업 공간으로, macOS, Windows, Linux에서 실행되며 Electron도 웹 뷰도 쓰지 않습니다. 노트북은 SQLite에 저장되고 자동으로 백업되며, 편집기는 Markdown을 입력하는 대로 다듬고 TeX와 Typst 수식을 지원합니다. 전문 검색과 Markdown, PDF 내보내기가 가능합니다. 아직 초기 알파 단계이니 중요한 글은 백업해 두세요."
+	},
+	"icon": {
+		"file": "incipit.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "incipit.webp",
+	"added": "2026-11-29T02:31:48Z"
+}
