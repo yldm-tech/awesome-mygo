@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "notirex",
+	"name": "notirex",
+	"author": "omenlog",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/omenlog/notirex",
+	"repo": "omenlog/notirex",
+	"summary": {
+		"en": "A command-line tool that flashes a brief native notification in a chosen screen corner on macOS.",
+		"zh-CN": "在 macOS 屏幕指定角落弹出短暂原生通知的命令行工具。",
+		"zh-TW": "在 macOS 螢幕指定角落跳出短暫原生通知的命令列工具。",
+		"ja": "macOS の画面の指定した隅に、短時間だけネイティブ通知を出すコマンドラインツール。",
+		"ko": "macOS 화면의 원하는 모서리에 잠깐 네이티브 알림을 띄우는 명령줄 도구."
+	},
+	"description": {
+		"en": "A command-line tool for macOS that shows a brief notification and exits. It opens a frameless panel in the chosen corner of the display nearest the pointer, styled as ok, warning, error, neutral or info, keeps it up for the set duration without taking focus or mouse input, and stays out of the Dock. It is drawn with MyGo's native UI, with no webview, and runs on Apple Silicon and Intel Macs.",
+		"zh-CN": "macOS 上的命令行工具，显示一条短暂的通知后即退出。它在离指针最近的显示器的指定角落打开无边框面板，可选 ok、warning、error、neutral、info 样式，按设定时长显示，不抢焦点也不拦截鼠标，也不出现在 Dock 中。界面由 MyGo 原生 UI 绘制，不含 Web 视图，支持 Apple Silicon 与 Intel Mac。",
+		"zh-TW": "macOS 上的命令列工具，顯示一則短暫的通知後隨即結束。它在離指標最近的螢幕的指定角落開啟無邊框面板，可選 ok、warning、error、neutral、info 樣式，依設定時間顯示，不搶焦點也不攔截滑鼠，也不出現在 Dock 中。介面由 MyGo 原生 UI 繪製，不含 Web 視圖，支援 Apple Silicon 與 Intel Mac。",
+		"ja": "macOS 用のコマンドラインツールで、短い通知を表示して終了します。ポインターに最も近いディスプレイの指定した隅にフレームのないパネルを開き、ok・warning・error・neutral・info の種類で、設定した時間だけ表示します。フォーカスもマウス入力も奪わず、Dock にも出ません。画面は MyGo のネイティブ UI で描かれ、Web ビューは含まず、Apple Silicon と Intel の Mac で動きます。",
+		"ko": "macOS용 명령줄 도구로, 짧은 알림을 띄운 뒤 바로 종료합니다. 포인터에 가장 가까운 디스플레이의 지정한 모서리에 테두리 없는 패널을 열고, ok, warning, error, neutral, info 종류로 정한 시간 동안 보여 줍니다. 포커스나 마우스 입력을 가져가지 않으며 Dock에도 나타나지 않습니다. 화면은 MyGo의 네이티브 UI로 그리고 웹 뷰는 없으며, Apple Silicon과 Intel Mac에서 실행됩니다."
+	},
+	"icon": {
+		"file": "notirex.webp"
+	},
+	"provisional": [
+		"icon",
+		"screenshot"
+	],
+	"screenshot": "notirex.webp",
+	"added": "2026-11-29T02:31:48Z"
+}
