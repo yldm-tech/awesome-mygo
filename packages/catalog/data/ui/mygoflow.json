@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygoflow",
+	"name": "mygoflow",
+	"author": "sao-coding",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "mygoflow 是一款基於 MyGo 原生 UI 的 Go 節點流程編輯器，提供可縮放畫布、節點拖曳、連線、Widget 嵌入及 Undo/Redo 等功能，適合想在 Go 桌面應用程式中建立視覺化工作流程、AI Agent 流程或圖形化"
+	},
+	"repo": "sao-coding/mygoflow",
+	"url": "https://github.com/sao-coding/mygoflow",
+	"added": "2026-11-29T09:54:07Z"
+}
