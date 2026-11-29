@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "myocr",
+	"name": "MyOCR",
+	"author": "aguoxing",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/aguoxing/myocr",
+	"repo": "aguoxing/myocr",
+	"summary": {
+		"en": "离线 OCR 桌面应用：拖入图片或截图即可识别，纯 CPU 运行，图片从不上传。"
+	},
+	"description": {
+		"en": "离线 OCR 桌面应用：拖入图片或截图即可识别，纯 CPU 运行，图片从不上传。"
+	},
+	"added": "2026-11-29T07:18:21Z"
+}
