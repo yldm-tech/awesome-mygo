@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "planck",
+	"name": "Planck",
+	"author": "planckdotgg",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "game",
+	"url": "https://planck.gg",
+	"repo": "planckdotgg/planck",
+	"summary": {
+		"en": "Low-latency game and desktop streaming between Windows and macOS, with hardware encoding.",
+		"zh-CN": "在 Windows 与 macOS 之间低延迟串流游戏和桌面，支持硬件编码。",
+		"zh-TW": "在 Windows 與 macOS 之間低延遲串流遊戲與桌面，支援硬體編碼。",
+		"ja": "Windows と macOS 間でゲームを低遅延ストリーミング。ハードウェアエンコード対応。",
+		"ko": "Windows와 macOS 간 저지연 게임·데스크톱 스트리밍, 하드웨어 인코딩 지원."
+	},
+	"description": {
+		"en": "A low-latency game streaming host and client in pure Go, with the desktop app drawn in MyGo's native UI and a separate command-line host for headless machines. It streams a game or desktop between Windows and macOS, hardware-encodes HEVC, AV1 or H.264 on NVIDIA, AMD and Intel GPUs or with VideoToolbox, finds your devices on Tailscale, and carries audio, gamepads, input and clipboard.",
+		"zh-CN": "以纯 Go 编写的低延迟游戏串流主机端与客户端，桌面应用由 MyGo 原生 UI 绘制，另有供无界面机器使用的命令行主机程序。可在 Windows 与 macOS 之间串流游戏或桌面，借助 NVIDIA、AMD、Intel 显卡或 VideoToolbox 以 HEVC、AV1、H.264 硬件编码，能在 Tailscale 网络中找到你的设备，并双向传输音频、手柄、键鼠与剪贴板。",
+		"zh-TW": "以純 Go 撰寫的低延遲遊戲串流主機端與用戶端，桌面應用程式由 MyGo 原生 UI 繪製，另有供無介面機器使用的命令列主機程式。可在 Windows 與 macOS 之間串流遊戲或桌面，透過 NVIDIA、AMD、Intel 顯示卡或 VideoToolbox 以 HEVC、AV1、H.264 硬體編碼，能在 Tailscale 網路中找到你的裝置，並雙向傳輸音訊、手把、鍵鼠與剪貼簿。",
+		"ja": "純粋な Go で書かれた低遅延のゲームストリーミング用ホストとクライアント。デスクトップアプリは MyGo のネイティブ UI で描かれ、ヘッドレス機向けにはコマンドラインのホストが別にあります。Windows と macOS の間でゲームやデスクトップを配信し、NVIDIA・AMD・Intel の GPU または VideoToolbox で HEVC・AV1・H.264 をハードウェアエンコード。Tailscale 上の自分のデバイスを見つけ、音声、ゲームパッド、キーボードとマウス、クリップボードもやり取りします。",
+		"ko": "순수 Go로 작성한 저지연 게임 스트리밍 호스트이자 클라이언트로, 데스크톱 앱은 MyGo의 네이티브 UI로 그렸고 헤드리스 머신용 명령줄 호스트는 따로 있습니다. Windows와 macOS 사이에서 게임이나 데스크톱을 스트리밍하며, NVIDIA·AMD·Intel GPU나 VideoToolbox로 HEVC, AV1, H.264를 하드웨어 인코딩합니다. Tailscale에서 내 기기를 찾고 오디오, 게임패드, 키보드와 마우스, 클립보드도 주고받습니다."
+	},
+	"icon": {
+		"file": "planck.webp"
+	},
+	"screenshot": "planck.webp",
+	"provisional": [
+		"screenshot"
+	],
+	"added": "2026-11-29T02:31:48Z"
+}
