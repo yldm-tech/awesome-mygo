@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/plugin.schema.json",
+	"slug": "mygo-three",
+	"name": "mygo-three",
+	"mark": "my",
+	"official": false,
+	"surface": "native",
+	"import": "github.com/baranwang/mygo-three",
+	"tags": [
+		"3d",
+		"graphics",
+		"gltf",
+		"animation"
+	],
+	"docs": "https://github.com/baranwang/mygo-three",
+	"summary": {
+		"en": "Experimental 3D for MyGo's native UI with three.js's API in Go: scenes, meshes, cameras, lights, keyframe and skinned animation, raycasting and glTF loading, drawn like any other element with no webview.",
+		"zh-CN": "面向 MyGo 原生 UI 的实验性 3D 库，用 Go 沿用 three.js 的 API：场景、网格、相机、光照、关键帧与蒙皮动画、射线拾取和 glTF 加载，无需 webview，像普通元素一样绘制。",
+		"zh-TW": "面向 MyGo 原生 UI 的實驗性 3D 函式庫，以 Go 沿用 three.js 的 API：場景、網格、攝影機、光源、關鍵影格與蒙皮動畫、射線偵測和 glTF 載入，不需 webview，像一般元素一樣繪製。",
+		"ja": "three.js の API を Go で再現した、MyGo ネイティブ UI 向けの実験的な 3D ライブラリ。シーン、メッシュ、カメラ、ライト、キーフレーム・スキニングアニメーション、レイキャスト、glTF 読み込みに対応し、webview なしで通常の要素として描画します。",
+		"ko": "three.js API를 Go로 옮긴 MyGo 네이티브 UI용 실험적 3D 라이브러리입니다. 씬, 메시, 카메라, 조명, 키프레임과 스키닝 애니메이션, 레이캐스팅, glTF 로딩을 지원하며 webview 없이 일반 요소처럼 그립니다."
+	},
+	"added": "2026-11-29T02:31:48Z"
+}
