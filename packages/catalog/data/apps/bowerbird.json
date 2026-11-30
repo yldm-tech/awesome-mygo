@@ -2,13 +2,17 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "bowerbird",
 	"name": "Bowerbird",
-	"author": "owocc",
+	"author": "bowerbird-lab",
 	"kind": "web",
-	"platforms": ["win", "linux", "mac"],
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
 	"category": "MultimediaApplication",
 	"group": "media",
-	"url": "https://github.com/owocc/bowerbird",
-	"repo": "owocc/bowerbird",
+	"url": "https://github.com/bowerbird-lab/bowerbird",
+	"repo": "bowerbird-lab/bowerbird",
 	"summary": {
 		"en": "A local-first asset library for your images, video and other files.",
 		"zh-CN": "本地优先的素材库，收纳图片、视频和各类文件。",
