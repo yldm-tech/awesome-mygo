@@ -2,12 +2,14 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "keeps",
 	"name": "Keeps",
-	"author": "reixie",
+	"author": "a-lohinov",
 	"kind": "native",
-	"platforms": ["mac"],
+	"platforms": [
+		"mac"
+	],
 	"group": "media",
-	"url": "https://github.com/reixie/keeps",
-	"repo": "reixie/keeps",
+	"url": "https://github.com/a-lohinov/keeps",
+	"repo": "a-lohinov/keeps",
 	"summary": {
 		"en": "A native macOS library that collects images, videos, GIFs and web links into collections.",
 		"zh-CN": "原生 macOS 素材库，把图片、视频、GIF 和网页链接收进合集。",

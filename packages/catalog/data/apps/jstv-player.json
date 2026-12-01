@@ -4,10 +4,14 @@
 	"name": "JSTV Player",
 	"author": "freelxs",
 	"kind": "web",
-	"platforms": ["win", "linux", "mac"],
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
 	"group": "media",
-	"url": "https://github.com/freelxs/jstv-player",
-	"repo": "freelxs/jstv-player",
+	"url": "https://github.com/freelxs/XsPlayer",
+	"repo": "freelxs/XsPlayer",
 	"summary": {
 		"en": "A desktop player for CatPawOpen-compatible JS plugins you supply: browse, search and play.",
 		"zh-CN": "运行你自备的 CatPawOpen 兼容 JS 插件的桌面播放器，可浏览、搜索和播放。",

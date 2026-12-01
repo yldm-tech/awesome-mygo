@@ -5,24 +5,25 @@
 	"author": "arixbit",
 	"kind": "native",
 	"platforms": [
-		"mac"
+		"mac",
+		"win"
 	],
 	"group": "media",
 	"url": "https://github.com/arixbit/xiaomu-desktop",
 	"repo": "arixbit/xiaomu-desktop",
 	"summary": {
-		"en": "A native macOS player for your own TVBox configs, IPTV lists and video links.",
-		"zh-CN": "macOS 原生播放器，播放自备的 TVBox 配置、IPTV 列表和视频链接。",
-		"zh-TW": "macOS 原生播放器，播放自備的 TVBox 設定、IPTV 清單和影片連結。",
-		"ja": "自前の TVBox 設定、IPTV リスト、動画リンクを再生する macOS ネイティブプレーヤー。",
-		"ko": "자신의 TVBox 설정, IPTV 목록, 동영상 링크를 재생하는 macOS 네이티브 플레이어."
+		"en": "A native macOS and Windows player for your own TVBox configs, IPTV lists and local videos.",
+		"zh-CN": "macOS + Windows 原生播放器，播放自备的 TVBox 配置、IPTV 列表和本地视频。",
+		"zh-TW": "macOS + Windows 原生播放器，播放自備的 TVBox 設定、IPTV 清單和本機影片。",
+		"ja": "自分の TVBox 設定、IPTV リスト、ローカル動画を再生する macOS / Windows プレーヤー。",
+		"ko": "자신의 TVBox 설정, IPTV 목록과 로컬 동영상을 재생하는 macOS / Windows 플레이어。"
 	},
 	"description": {
-		"en": "A player for macOS 13 and later, drawn with MyGo's native UI with no web frontend. You import your own TVBox configuration or IPTV list, then search titles across every source at once, choose a line and episode, and continue where you left off; direct mp4 and m3u8 links play too. It is only a player and provides no content of its own.",
-		"zh-CN": "适用于 macOS 13 及以上的播放器，界面由 MyGo 原生 UI 绘制，没有网页前端。导入自己的 TVBox 配置或 IPTV 列表后，可按片名跨站搜索、选择线路和分集播放，并从上次的进度继续观看；也能直接打开 mp4、m3u8 链接。小幕只是播放器，不提供任何影视内容。",
-		"zh-TW": "適用於 macOS 13 以上的播放器，介面由 MyGo 原生 UI 繪製，沒有網頁前端。匯入自己的 TVBox 設定或 IPTV 清單後，可依片名跨站搜尋、選擇線路與集數播放，並從上次的進度接著看；也能直接開啟 mp4、m3u8 連結。小幕只是播放器，不提供任何影視內容。",
-		"ja": "macOS 13 以降で動くプレーヤーで、画面は MyGo のネイティブ UI で描かれ、Web フロントエンドはありません。自分の TVBox 設定や IPTV リストを読み込むと、作品名で複数のソースをまとめて検索し、回線とエピソードを選んで再生でき、前回の続きから見られます。mp4 や m3u8 のリンクも直接開けます。小幕はプレーヤーにすぎず、映像コンテンツは提供しません。",
-		"ko": "macOS 13 이상에서 동작하는 플레이어로, MyGo의 네이티브 UI로 그렸으며 웹 프런트엔드가 없습니다. 자신의 TVBox 설정이나 IPTV 목록을 가져오면 제목으로 여러 소스를 한꺼번에 검색하고, 회선과 회차를 골라 재생하며, 지난번에 보던 곳부터 이어 볼 수 있습니다. mp4, m3u8 링크도 바로 열 수 있습니다. 小幕는 플레이어일 뿐 영상 콘텐츠를 제공하지 않습니다."
+		"en": "A player for macOS and Windows, drawn with MyGo's native UI with no web frontend. Import your own TVBox configuration or IPTV list to search titles across every source at once, pick a line and episode, switch sources mid-playback, and continue where you left off; your own cloud drives and AList work too, signed in with your own account. Local video files open with a double-click in common formats, with danmaku matched automatically. It is only a player and provides no content of its own.",
+		"zh-CN": "适用于 macOS 和 Windows 的播放器，界面由 MyGo 原生 UI 绘制，没有网页前端。导入自己的 TVBox 配置或 IPTV 列表后，可按片名跨站搜索、选线路和分集播放，播放中能直接换源，并从上次进度继续观看；自备网盘和 AList 用自己的账号登录后也能播。本地视频双击就播，常见格式直接打开，还能自动匹配弹幕。小幕只是播放器，不提供任何影视内容。",
+		"zh-TW": "適用於 macOS 和 Windows 的播放器，介面由 MyGo 原生 UI 繪製，沒有網頁前端。匯入自己的 TVBox 設定或 IPTV 清單後，可依片名跨站搜尋、選線路與集數播放，播放中能直接換源，並從上次進度繼續觀看；自備雲端硬碟和 AList 用自己的帳號登入後也能播。本機影片雙擊就播，常見格式直接開啟，還能自動匹配彈幕。小幕只是播放器，不提供任何影視內容。",
+		"ja": "macOS と Windows で動くプレーヤーで、画面は MyGo のネイティブ UI で描かれ、Web フロントエンドはありません。自分の TVBox 設定や IPTV リストを読み込むと、作品名で複数のソースをまとめて検索し、回線とエピソードを選んで再生でき、再生中にソースを切り替えたり、前回の続きから見たりできます。自分のクラウドドライブや AList も、自分のアカウントでログインすれば再生できます。ローカルの動画ファイルはダブルクリックで開け、一般的な形式に対応し、弾幕も自動でマッチします。小幕はプレーヤーにすぎず、映像コンテンツは提供しません。",
+		"ko": "macOS와 Windows에서 동작하는 플레이어로, MyGo의 네이티브 UI로 그렸으며 웹 프런트엔드가 없습니다. 자신의 TVBox 설정이나 IPTV 목록을 가져오면 제목으로 여러 소스를 한꺼번에 검색하고, 회선과 회차를 골라 재생하며, 재생 중에 소스를 바꾸거나 지난번에 보던 곳부터 이어 볼 수 있습니다. 자신의 클라우드 드라이브와 AList도 본인 계정으로 로그인하면 재생할 수 있습니다. 로컬 동영상 파일은 더블클릭으로 열리고 일반적인 형식을 지원하며, 탄막도 자동으로 매칭됩니다. 小幕는 플레이어일 뿐 영상 콘텐츠를 제공하지 않습니다."
 	},
 	"icon": {
 		"file": "xiaomu-desktop.webp"

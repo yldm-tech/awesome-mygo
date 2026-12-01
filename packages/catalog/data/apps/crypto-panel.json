@@ -8,8 +8,8 @@
 		"mac"
 	],
 	"group": "system",
-	"url": "https://github.com/DaviRain-Su/crypto-panel",
-	"repo": "DaviRain-Su/crypto-panel",
+	"url": "https://github.com/DaviRain-Su/lintel",
+	"repo": "DaviRain-Su/lintel",
 	"summary": {
 		"en": "A crypto desktop shell: native NEAR and EVM wallet, sandboxed JavaScript apps, decoded approvals.",
 		"zh-CN": "加密货币桌面壳：原生 NEAR、EVM 钱包，沙箱 JS 插件，签名前解码确认。",

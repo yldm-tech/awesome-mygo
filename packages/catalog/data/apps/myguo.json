@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "myguo",
+	"name": "MyGuo",
+	"author": "zcyoung2000",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"category": "MultimediaApplication",
+	"group": "media",
+	"url": "https://github.com/zcyoung2000/MyGuo",
+	"repo": "zcyoung2000/MyGuo",
+	"summary": {
+		"en": "A native desktop client for Hongguo short dramas, built with MyGo's GPU-drawn UI.",
+		"zh-CN": "基于 MyGo 原生 GPU 界面的红果短剧桌面客户端。",
+		"zh-TW": "基於 MyGo 原生 GPU 介面的紅果短劇桌面用戶端。",
+		"ja": "MyGo の GPU 描画ネイティブ UI で作られた、Hongguo 短編ドラマのデスクトップクライアント。",
+		"ko": "MyGo의 GPU 렌더링 네이티브 UI로 만든 Hongguo 숏드라마 데스크톱 클라이언트."
+	},
+	"description": {
+		"en": "MyGuo is a desktop client for the Hongguo short-drama platform, written in pure Go with MyGo's native UI and no webview. It covers recommendations, search and rankings, episode playback with danmaku and comments, and a local library of favorites, history and reservations, with a local service handling caching and playback. Runs on macOS and Windows.",
+		"zh-CN": "MyGuo 是红果短剧的桌面客户端，纯 Go 编写，使用 MyGo 原生 UI、不套 WebView。支持推荐、搜索、榜单、选集播放、弹幕与评论，以及本地收藏、历史和预约，本地服务负责缓存与解密播放。支持 macOS 与 Windows。",
+		"zh-TW": "MyGuo 是紅果短劇的桌面用戶端，純 Go 編寫，使用 MyGo 原生 UI、不套 WebView。支援推薦、搜尋、榜單、選集播放、彈幕與評論，以及本機收藏、歷史和預約，本機服務負責快取與解密播放。支援 macOS 與 Windows。",
+		"ja": "MyGuo は短編ドラマ配信サービス「Hongguo」のデスクトップクライアント。純粋な Go と MyGo のネイティブ UI で作られ、WebView は使いません。おすすめ、検索、ランキング、弾幕とコメント付きのエピソード再生、お気に入り・履歴・予約のローカルライブラリを備え、ローカルサービスがキャッシュと再生を担います。macOS と Windows に対応。",
+		"ko": "MyGuo는 숏드라마 플랫폼 Hongguo의 데스크톱 클라이언트로, 순수 Go와 MyGo 네이티브 UI로 만들어졌으며 WebView를 사용하지 않습니다. 추천, 검색, 순위, 탄막과 댓글이 있는 에피소드 재생, 즐겨찾기·기록·예약 로컬 라이브러리를 제공하고 로컬 서비스가 캐싱과 재생을 담당합니다. macOS와 Windows를 지원합니다."
+	},
+	"screenshot": "myguo.webp",
+	"icon": {
+		"file": "myguo.webp"
+	},
+	"added": "2026-11-30T03:05:00Z"
+}

@@ -4,10 +4,14 @@
 	"name": "Downloader",
 	"author": "josexy",
 	"kind": "native",
-	"platforms": ["win", "linux", "mac"],
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
 	"group": "system",
-	"url": "https://github.com/josexy/go-downloader",
-	"repo": "josexy/go-downloader",
+	"url": "https://github.com/josexy/Shiliu",
+	"repo": "josexy/Shiliu",
 	"summary": {
 		"en": "Native download manager: resumable HTTP/HTTPS downloads, batch queues, speed limits, proxies.",
 		"zh-CN": "原生下载管理器：HTTP/HTTPS 断点续传、批量排队、限速与代理。",

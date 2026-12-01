@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ariago",
+	"name": "AriaGo",
+	"author": "wukgdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/wukgdu/ariago",
+	"repo": "wukgdu/ariago",
+	"summary": {
+		"en": "A native download manager for a local aria2: queue, track and verify downloads.",
+		"zh-CN": "原生的本机 aria2 下载管理器：排队、查看进度，下载后校验文件。",
+		"zh-TW": "原生的本機 aria2 下載管理器：排隊、查看進度，下載後校驗檔案。",
+		"ja": "ローカルの aria2 を使うネイティブなダウンロードマネージャー。完了後にファイルを検証。",
+		"ko": "로컬 aria2용 네이티브 다운로드 관리자. 다운로드 후 파일 검증까지."
+	},
+	"description": {
+		"en": "A download manager for aria2 drawn with MyGo's native UI. It connects to an aria2c RPC already running on the machine or starts and manages its own, handles HTTP, HTTPS, FTP and SFTP downloads with mirrors and Metalink import, and can check a finished file against a pasted checksum. It only talks to aria2 on 127.0.0.1 and does not support BitTorrent or magnet links.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 aria2 下载管理器。它优先连接本机已在运行的 aria2c RPC，没有时自动启动并管理一个；支持 HTTP、HTTPS、FTP 与 SFTP 下载、镜像合并和 Metalink 导入，下载完成后可粘贴校验值核对文件。它只连接本机 127.0.0.1 上的 aria2，不支持 BT 和磁力链接。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 aria2 下載管理器。它優先連接本機已在執行的 aria2c RPC，沒有時自動啟動並管理一個；支援 HTTP、HTTPS、FTP 與 SFTP 下載、鏡像合併和 Metalink 匯入，下載完成後可貼上校驗值核對檔案。它只連接本機 127.0.0.1 上的 aria2，不支援 BT 和磁力連結。",
+		"ja": "MyGo のネイティブ UI で描かれた aria2 用のダウンロードマネージャー。このマシンで動いている aria2c の RPC に優先して接続し、なければ自分で起動して管理します。HTTP・HTTPS・FTP・SFTP のダウンロード、ミラーの統合、Metalink の読み込みに対応し、完了したファイルは貼り付けたチェックサムで検証できます。接続先はローカルの 127.0.0.1 のみで、BitTorrent やマグネットリンクには対応しません。",
+		"ko": "MyGo의 네이티브 UI로 그린 aria2용 다운로드 관리자입니다. 이 컴퓨터에서 이미 실행 중인 aria2c RPC에 먼저 연결하고, 없으면 직접 실행해 관리합니다. HTTP, HTTPS, FTP, SFTP 다운로드와 미러 병합, Metalink 가져오기를 지원하며, 완료된 파일은 붙여 넣은 체크섬으로 검증할 수 있습니다. 로컬 127.0.0.1의 aria2에만 연결하며 BitTorrent와 마그넷 링크는 지원하지 않습니다."
+	},
+	"icon": {
+		"file": "ariago.webp"
+	},
+	"screenshot": "ariago.webp",
+	"added": "2026-12-01T15:18:23Z"
+}

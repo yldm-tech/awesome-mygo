@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "didadesk",
+	"name": "DidaDesk",
+	"author": "DeliciousBuding",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"category": "BusinessApplication",
+	"group": "notes",
+	"url": "https://github.com/DeliciousBuding/didadesk",
+	"repo": "DeliciousBuding/didadesk",
+	"summary": {
+		"en": "Minimal native desktop task companion for Dida365 / TickTick powered by DidaCLI.",
+		"zh-CN": "基于 MyGo 0.10 与 DidaCLI 构建的极简原生桌面滴答清单任务伴侣。",
+		"zh-TW": "基於 MyGo 0.10 與 DidaCLI 建置的極簡原生桌面滴答清單任務伴侶。",
+		"ja": "DidaCLI を基盤とした Dida365 / TickTick 向けの軽量ネイティブデスクトップタスク管理アプリ。",
+		"ko": "DidaCLI 기반의 Dida365 / TickTick용 경량 네이티브 데스크톱 할 일 관리 앱."
+	},
+	"description": {
+		"en": "A GPU-rendered native desktop task companion for Dida365 / TickTick built with MyGo's native UI on top of DidaCLI's JSON protocol boundary, with packages for Windows, macOS and Linux. Features a global quick-capture launcher, command palette, native date/time pickers and tag chips, fail-closed single-occurrence recurring task rescheduling with dry-run previews, Ed25519-signed updates and strict local privacy isolation.",
+		"zh-CN": "基于 MyGo 原生 UI 与 DidaCLI 稳定 JSON 协议边界构建的滴答清单桌面任务伴侣，提供 Windows、macOS 与 Linux 版本。支持全局快捷键速记浮窗、命令面板、原生月历与标签芯片编辑、重复任务「仅此周期改期」Dry-Run 预览与防误改保护、Ed25519 签名更新及严格本机隐私隔离。",
+		"zh-TW": "基於 MyGo 原生 UI 與 DidaCLI 穩定 JSON 協議邊界建置的滴答清單桌面任務伴侶，提供 Windows、macOS 與 Linux 版本。支援全域快捷鍵速記浮窗、命令面板、原生月曆與標籤晶片編輯、重複任務「僅此週期改期」Dry-Run 預覽與防誤改保護、Ed25519 簽名更新及嚴格本機隱私隔離。",
+		"ja": "MyGo のネイティブ UI と DidaCLI の JSON プロトコル境界上に構築された Dida365 / TickTick 向けデスクトップタスク管理アプリ（Windows・macOS・Linux 対応）。グローバルクイック入力ランチャー、コマンドパレット、ネイティブ日付・タグ入力、繰り返しタスクの単一周期安全リスケジュール（Dry-Run プレビュー付き）、Ed25519 署名更新と厳格なローカルプライバシー分離を備えます。",
+		"ko": "MyGo 네이티브 UI와 DidaCLI의 JSON 프로토콜 경계 위에 구축된 Dida365 / TickTick용 데스크톱 할 일 동반자 앱(Windows, macOS, Linux 지원)입니다. 전역 빠른 입력 런처, 명령 팔레트, 네이티브 날짜 및 태그 입력, 반복 작업의 단일 주기 안전 일정 변경(Dry-Run 미리보기 포함), Ed25519 서명 업데이트 및 엄격한 로컬 프라이버시 격리를 제공합니다."
+	},
+	"icon": {
+		"file": "didadesk.webp"
+	},
+	"screenshot": "didadesk.webp",
+	"added": "2026-11-29T07:30:00Z"
+}

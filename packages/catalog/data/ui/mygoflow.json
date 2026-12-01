@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygoflow",
+	"name": "mygoflow",
+	"author": "sao-coding",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "A node editor library for MyGo's native UI, like React Flow: a pannable, zoomable canvas, nodes that hold any widget, bezier edges, drag-to-connect, undo/redo and a minimap. Experimental.",
+		"zh-CN": "MyGo 原生 UI 的节点编辑器库，类似 React Flow，提供可平移缩放的画布、可放入任意控件的节点、贝塞尔连线、拖拽连接、撤销重做和小地图，仍处于实验阶段。",
+		"zh-TW": "MyGo 原生 UI 的節點編輯器函式庫，類似 React Flow，提供可平移縮放的畫布、可放入任意元件的節點、貝茲曲線連線、拖曳連線、復原重做和小地圖，仍在實驗階段。",
+		"ja": "MyGo のネイティブ UI 向けノードエディタライブラリ。React Flow のように、パンとズームができるキャンバス、任意のウィジェットを置けるノード、ベジェ曲線のエッジ、ドラッグでの接続、元に戻す・やり直し、ミニマップを備えます。実験段階です。",
+		"ko": "MyGo 네이티브 UI용 노드 편집기 라이브러리로, React Flow처럼 이동·확대가 되는 캔버스, 어떤 위젯이든 넣을 수 있는 노드, 베지어 연결선, 드래그 연결, 실행 취소·다시 실행, 미니맵을 제공합니다. 실험 단계입니다."
+	},
+	"repo": "sao-coding/mygoflow",
+	"url": "https://github.com/sao-coding/mygoflow",
+	"screenshot": "mygoflow.webp",
+	"added": "2026-11-29T09:54:07Z"
+}

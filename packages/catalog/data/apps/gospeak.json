@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "gospeak",
 	"name": "GOSpeak",
-	"author": "NoelOrin",
+	"author": "GOSpeak-org",
 	"kind": "web",
 	"platforms": [
 		"win",
@@ -11,7 +11,7 @@
 	],
 	"group": "chat",
 	"url": "https://noelorin.github.io/GOSpeak/",
-	"repo": "NoelOrin/GOSpeak",
+	"repo": "GOSpeak-org/GOSpeak",
 	"summary": {
 		"en": "Desktop client for GOSpeak, a self-hosted voice chat for gamers, with tray and in-game overlay.",
 		"zh-CN": "自托管游戏语音平台 GOSpeak 的桌面客户端，带托盘常驻与游戏内覆盖层。",

@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "myocr",
+	"name": "MyOCR",
+	"author": "aguoxing",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/aguoxing/myocr",
+	"repo": "aguoxing/myocr",
+	"summary": {
+		"en": "Offline OCR for Windows: drop in, paste or capture an image and get its text, on the CPU only.",
+		"zh-CN": "离线 Windows OCR 工具：拖入、粘贴或截图即可识别文字，纯 CPU 运行。",
+		"zh-TW": "離線 Windows OCR 工具：拖入、貼上或截圖即可辨識文字，純 CPU 執行。",
+		"ja": "Windows 向けのオフライン OCR アプリ。ドロップや貼り付け、画面キャプチャで文字を認識。",
+		"ko": "Windows용 오프라인 OCR 앱. 이미지를 끌어 놓거나 붙여 넣거나 캡처해 글자를 인식."
+	},
+	"description": {
+		"en": "An offline OCR app for Windows 10/11, written in Go and drawn with MyGo's native UI. It reads text from images you drag in, open, paste or capture, one at a time or in batches, with PaddleOCR's PP-OCR models running on the CPU and no network, and exports TXT, Markdown or JSON. An optional local HTTP service lets other programs use it, and larger models are a separate download.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 Windows 10/11 离线 OCR 应用。拖入、打开、粘贴或截图得到的图片都能识别，可单张也可批量；识别引擎为 PaddleOCR 的 PP-OCR 模型，全程在 CPU 上运行、无需联网，结果可导出为 TXT、Markdown 或 JSON。还可开启本地 HTTP 服务供其他程序调用，体积更大的模型需另行下载。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 Windows 10/11 離線 OCR 應用程式。拖入、開啟、貼上或截圖取得的圖片都能辨識，可單張也可批次；辨識引擎為 PaddleOCR 的 PP-OCR 模型，全程在 CPU 上執行、不需連網，結果可匯出為 TXT、Markdown 或 JSON。還可開啟本機 HTTP 服務供其他程式呼叫，較大的模型需另行下載。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた Windows 10/11 向けのオフライン OCR アプリ。ドロップ、ファイルを開く、貼り付け、画面キャプチャで取り込んだ画像の文字を 1 枚ずつ、またはまとめて認識します。エンジンは PaddleOCR の PP-OCR モデルで、ネットワークなしで CPU だけで動き、結果は TXT、Markdown、JSON に書き出せます。ほかのプログラムから使えるローカル HTTP サービスも任意で有効にでき、大きなモデルは別途ダウンロードします。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows 10/11용 오프라인 OCR 앱입니다. 끌어 놓거나 열거나 붙여 넣거나 캡처한 이미지의 글자를 한 장씩 또는 여러 장을 한꺼번에 인식하며, PaddleOCR의 PP-OCR 모델이 네트워크 없이 CPU만으로 동작하고 결과는 TXT, Markdown, JSON으로 내보냅니다. 다른 프로그램이 쓸 수 있는 로컬 HTTP 서비스를 선택해 켤 수 있고, 더 큰 모델은 따로 내려받습니다."
+	},
+	"icon": {
+		"file": "myocr.webp"
+	},
+	"screenshot": "myocr.webp",
+	"added": "2026-11-29T07:18:21Z"
+}
