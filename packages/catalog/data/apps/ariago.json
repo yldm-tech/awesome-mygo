@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ariago",
+	"name": "ariago",
+	"author": "wukgdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/wukgdu/ariago",
+	"repo": "wukgdu/ariago",
+	"summary": {
+		"en": "一个原生、专注本机的 aria2 下载管理器，用 Go 和 mygo 的原生 UI 写成。支持aria2的多连接下载、断点续传等，支持下载后校验文件。"
+	},
+	"description": {
+		"en": "一个原生、专注本机的 aria2 下载管理器，用 Go 和 mygo 的原生 UI 写成。支持aria2的多连接下载、断点续传等，支持下载后校验文件。"
+	},
+	"added": "2026-12-01T15:18:23Z"
+}
