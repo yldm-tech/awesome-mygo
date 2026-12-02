@@ -8,7 +8,7 @@
 		"win"
 	],
 	"group": "chat",
-	"url": "https://github.com/bdprk",
+	"url": "https://aemail.bdprk.com",
 	"repo": "bdprk/ae-mail",
 	"summary": {
 		"en": "A local-first Windows mail client that talks IMAP and SMTP straight to your provider.",
@@ -18,11 +18,11 @@
 		"ko": "IMAP과 SMTP로 메일 서비스에 직접 연결하는 로컬 우선 Windows 메일 클라이언트."
 	},
 	"description": {
-		"en": "A local-first mail client for Windows 10 and 11, built with Go and MyGo's native UI, with no bundled browser or WebView2. It finds server settings from just an address and password, keeps several accounts in one unified inbox over IMAP and SMTP, and caches mail in SQLite for offline reading and search. HTML mail is shown as plain text, and received attachments cannot be opened yet.",
-		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的本地优先邮件客户端，适用于 Windows 10/11，不内嵌浏览器，也不需要 WebView2。只需输入邮箱地址和密码即可自动发现服务器设置，多个账户汇入统一收件箱，通过 IMAP 和 SMTP 收发邮件，并用 SQLite 缓存邮件，离线也能阅读和搜索。HTML 邮件以纯文本显示，收到的附件暂时还无法打开。",
-		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的本機優先郵件用戶端，適用於 Windows 10/11，不內嵌瀏覽器，也不需要 WebView2。只要輸入信箱地址和密碼就能自動找到伺服器設定，多個帳號匯入整合收件匣，透過 IMAP 與 SMTP 收發郵件，並以 SQLite 快取郵件，離線也能閱讀和搜尋。HTML 郵件以純文字顯示，收到的附件暫時還無法開啟。",
-		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた Windows 10/11 向けのローカル優先メールクライアント。ブラウザーも WebView2 も同梱しません。メールアドレスとパスワードを入れるだけでサーバー設定を自動で見つけ、複数のアカウントを統合受信トレイにまとめて IMAP と SMTP でやり取りし、メールを SQLite にキャッシュしてオフラインでも読んだり検索したりできます。HTML メールはプレーンテキストで表示され、受信した添付ファイルはまだ開けません。",
-		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows 10/11용 로컬 우선 메일 클라이언트로, 브라우저도 WebView2도 포함하지 않습니다. 메일 주소와 비밀번호만 입력하면 서버 설정을 자동으로 찾아 주고, 여러 계정을 통합 받은편지함으로 모아 IMAP과 SMTP로 주고받으며, 메일을 SQLite에 캐시해 오프라인에서도 읽고 검색할 수 있습니다. HTML 메일은 일반 텍스트로 표시되고, 받은 첨부 파일은 아직 열 수 없습니다."
+		"en": "A local-first mail client for Windows 10 and 11, built with Go and MyGo's native UI, with no bundled browser or WebView2. It finds server settings from just an address and password, keeps several accounts in one unified inbox over IMAP and SMTP, and caches mail in SQLite for offline reading and search. HTML mail is rendered as native rich text with headings, lists, links, and inline images; received attachments can be opened or saved to disk.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的本地优先邮件客户端，适用于 Windows 10/11，不内嵌浏览器，也不需要 WebView2。只需输入邮箱地址和密码即可自动发现服务器设置，多个账户汇入统一收件箱，通过 IMAP 和 SMTP 收发邮件，并用 SQLite 缓存邮件，离线也能阅读和搜索。HTML 邮件以原生富文本呈现，支持标题、列表、链接和内嵌图片；收到的附件可以直接打开或保存到磁盘。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的本機優先郵件用戶端，適用於 Windows 10/11，不內嵌瀏覽器，也不需要 WebView2。只要輸入信箱地址和密碼就能自動找到伺服器設定，多個帳號匯入整合收件匣，透過 IMAP 與 SMTP 收發郵件，並以 SQLite 快取郵件，離線也能閱讀和搜尋。HTML 郵件以原生富文字呈現，支援標題、清單、連結和內嵌圖片；收到的附件可以直接開啟或儲存到磁碟。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた Windows 10/11 向けのローカル優先メールクライアント。ブラウザーも WebView2 も同梱しません。メールアドレスとパスワードを入れるだけでサーバー設定を自動で見つけ、複数のアカウントを統合受信トレイにまとめて IMAP と SMTP でやり取りし、メールを SQLite にキャッシュしてオフラインでも読んだり検索したりできます。HTML メールは見出し、リスト、リンク、インライン画像を含むネイティブのリッチテキストとして表示され、受信した添付ファイルはその場で開いたりディスクに保存したりできます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows 10/11용 로컬 우선 메일 클라이언트로, 브라우저도 WebView2도 포함하지 않습니다. 메일 주소와 비밀번호만 입력하면 서버 설정을 자동으로 찾아 주고, 여러 계정을 통합 받은편지함으로 모아 IMAP과 SMTP로 주고받으며, 메일을 SQLite에 캐시해 오프라인에서도 읽고 검색할 수 있습니다. HTML 메일은 제목, 목록, 링크, 인라인 이미지를 포함한 네이티브 리치 텍스트로 표시되며, 받은 첨부 파일은 바로 열거나 디스크에 저장할 수 있습니다."
 	},
 	"icon": {
 		"file": "ae-mail.webp"
