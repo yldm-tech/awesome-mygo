@@ -8,7 +8,7 @@
 		"win"
 	],
 	"group": "chat",
-	"url": "https://github.com/bdprk",
+	"url": "https://aemail.bdprk.com",
 	"repo": "bdprk/ae-mail",
 	"summary": {
 		"en": "A local-first Windows mail client that talks IMAP and SMTP straight to your provider.",
