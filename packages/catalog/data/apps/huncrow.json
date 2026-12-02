@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "huncrow",
+	"name": "huncrow",
+	"author": "Licoy",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"url": "https://github.com/Licoy/huncrow.git",
+	"repo": "Licoy/huncrow",
+	"summary": {
+		"en": "基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。"
+	},
+	"description": {
+		"en": "基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。"
+	},
+	"added": "2026-12-02T07:41:47Z"
+}
