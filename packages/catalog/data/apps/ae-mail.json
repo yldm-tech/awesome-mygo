@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ae-mail",
+	"name": "ae-mail",
+	"author": "bdprk",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/bdprk",
+	"repo": "bdprk/ae-mail",
+	"summary": {
+		"en": "纯mygo方案邮箱客户端"
+	},
+	"description": {
+		"en": "纯mygo方案邮箱客户端"
+	},
+	"added": "2026-12-02T03:02:30Z"
+}
