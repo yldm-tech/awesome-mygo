@@ -286,6 +286,9 @@ async function triageInput(c: Candidate) {
 // Pushing the branch or opening the pull request failed: a fault on GitHub's side or in this workflow, not in the repository, so it is not remembered and the next run tries again.
 class PublishError extends Error {}
 
+// The repository has no real screenshot or README banner yet: put off opening a pull request until it does, rather than opening one with a placeholder cover.
+class DeferError extends Error {}
+
 // Where main as it is now is fetched to, apart from origin/main, which keeps the commit the run began on.
 const LATEST = 'refs/discover/latest';
 
@@ -306,10 +309,17 @@ async function propose(c: Candidate, kind: EntryKind, entry: Entry, goModPath: s
 		await writeFile(join(ROOT, file), `${JSON.stringify({ $schema: `../schema/${kind}.schema.json`, ...entry, added: now.toISOString().replace(/\.\d{3}Z$/, 'Z') }, null, '\t')}\n`);
 
 		const reportFile = join(tmp, 'report.md');
-		await run('node', [join(import.meta.dirname, 'main.ts')], { cwd: ROOT, env: { ...env, BASE_REF: `origin/${BASE}`, REPORT_FILE: reportFile, PR: '' }, maxBuffer: 16 * 1024 * 1024 });
+		await run('node', [join(import.meta.dirname, 'main.ts')], { cwd: ROOT, env: { ...env, BASE_REF: `origin/${BASE}`, REPORT_FILE: reportFile, PR: '', REQUIRE_REAL_SHOT: 'true' }, maxBuffer: 16 * 1024 * 1024 });
 		const enrichReport = await readFile(reportFile, 'utf8');
 		// main.ts adds the screenshot and icon after added; the files written by hand keep added last.
 		const { added, ...done } = JSON.parse(await readFile(join(ROOT, file), 'utf8')) as Entry;
+		if (kind !== 'plugin' && done.screenshot === undefined) {
+			const shotLine = enrichReport
+				.split('\n')
+				.find((line) => line.startsWith('- Screenshot:'))
+				?.replace(/^- Screenshot:\s*/, '');
+			throw new DeferError(`${shotLine || 'no screenshot or banner found in the repository yet'}; looked at again in ${RECHECK_DAYS.defer} days`);
+		}
 		await writeFile(join(ROOT, file), `${JSON.stringify({ ...done, added }, null, '\t')}\n`);
 		try {
 			await run('pnpm', ['--filter', '@awesome-mygo/catalog', 'test'], { cwd: ROOT, maxBuffer: 64 * 1024 * 1024 });
@@ -495,13 +505,18 @@ async function main(): Promise<void> {
 			proposed++;
 		} catch (err) {
 			const why = err instanceof Error ? err.message : String(err);
+			if (err instanceof DeferError) {
+				seen[repo.toLowerCase()] = remember('defer', why, now);
+				lines.deferred.push(`- ${link}: ${quiet(why)}`);
+				continue;
+			}
 			if (asked && !(err instanceof PublishError)) seen[repo.toLowerCase()] = remember('failed', why, now);
 			lines.failed.push(`- ${link}: ${quiet(why)}`);
 		}
 	}
 
 	say(`### ${DRY_RUN ? 'Would propose' : 'Proposed'} (${lines.proposed.length})\n\n${lines.proposed.join('\n') || 'None.'}\n`);
-	say(`### Deferred, too new to judge (${lines.deferred.length})\n\n${lines.deferred.join('\n') || 'None.'}\n`);
+	say(`### Deferred (${lines.deferred.length})\n\n${lines.deferred.join('\n') || 'None.'}\n`);
 	say(`### Skipped (${lines.skipped.length})\n\n${lines.skipped.join('\n') || 'None.'}\n`);
 	say(`### Failed (${lines.failed.length})\n\n${lines.failed.join('\n') || 'None.'}\n`);
 	if (checked) say(`Looked for a go.mod in ${checked} repositories found another way (at most ${MAX_CHECK}); ${notMygo} of them have none that requires MyGo and are not looked at again for ${RECHECK_DAYS.skip} days.\n`);

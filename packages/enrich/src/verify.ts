@@ -5,8 +5,8 @@ import { promisify } from 'node:util';
 import { MYGO_MODULE, quiet } from './find.ts';
 import { github } from './github.ts';
 import { currentRepo, namedInCode, usesMygo } from './listed.ts';
-import { type ShotSource, firstShot, iconSource, ownIcon, repoFacts } from './repo.ts';
-import { ENTRY_DIRS, type Entry, homepageOf, repoOfEntry, repoShotSources } from './source.ts';
+import { findProjectShot, iconSource, ownIcon, repoFacts } from './repo.ts';
+import { ENTRY_DIRS, type Entry, homepageOf, repoOfEntry } from './source.ts';
 import { type BranchPull, VERIFY_PREFIX, changeKey, changeMarker, dropProvisional, movedRepo, pastPulls, setAfter, verifyBranch } from './verify-plan.ts';
 
 // Run by .github/workflows/verify.yml once a week. It looks up the GitHub repository of every entry that names one (apps, UI libraries, state management and community plugins) and opens a pull request for each entry whose repository says it has changed, with only what the repository states, never a judgment: an entry whose repository is gone (deleted, made private or disabled by GitHub) is removed with its images; one GitHub moved (renamed or transferred) gets its new owner/name in the fields that named the old; a UI library or state management library without a homepage gets the one its repository's settings now give; and an image that stands in for the project's own (the entry's provisional list) is replaced once the project has its own, by the rules main.ts takes images by. What needs a maintainer's judgment is only reported: an archived repository, and one in which no go.mod requires MyGo any more; prune.ts proposes taking those off, in a pull request a maintainer merges.
@@ -147,15 +147,21 @@ async function apply(l: Listed, fix: Fix): Promise<{ changes: string[]; lines: s
 				} else lines.push(`- Icon: still the stand-in, as ${own.why}.`);
 			}
 			if (fix.images.includes('screenshot')) {
-				// The project's own images only: its README and screenshot folders, and a social preview its owner set. GitHub's own card, or the card drawn of the owner's avatar, is what stands in already.
-				const sources: ShotSource[] = [...repoShotSources(facts).map((s) => ({ ...s, picked: false })), ...(facts.preview?.custom ? [{ from: "the repository's social preview, which its owner set", urls: [facts.preview.url], tries: 1, picked: true }] : [])];
+				// The project's own images only: window screenshots, panel collages, a custom social preview or README banner. GitHub's own card, or the card drawn of the owner's avatar, is what stands in already.
 				const skipped: string[] = [];
-				const hit = await firstShot(sources, join(ROOT, PUBLIC, 'shots', `${l.slug}.webp`), iconUrl, [], skipped);
+				const hit = await findProjectShot(facts, join(ROOT, PUBLIC, 'shots', `${l.slug}.webp`), iconUrl, [], skipped);
 				if (hit) {
 					dropProvisional(entry, 'screenshot');
-					changes.push(`screenshot: ${hit.url}`);
-					lines.push(`- Screenshot: ${hit.url} from ${hit.from}, in place of the stand-in. Check that it shows the ${l.dir === ENTRY_DIRS.app ? 'app' : l.dir === ENTRY_DIRS.template ? 'template' : l.dir === ENTRY_DIRS.ai ? 'tool' : 'library'}.${skipped.length ? ` It passed over ${skipped.join(', ')}.` : ''}`);
-				} else lines.push(`- Screenshot: still the stand-in, as ${skipped.length ? `none of the project's images is a screenshot: ${skipped.join(', ')}` : 'the project has no image in its README, its screenshot folders or a social preview of its own'}.`);
+					changes.push(`screenshot: ${hit.key}`);
+					const used = new Set(hit.urls ?? [hit.url]);
+					const rest = skipped.filter((line) => ![...used].some((u) => line.startsWith(`${u} `)));
+					const what = l.dir === ENTRY_DIRS.app ? 'app' : l.dir === ENTRY_DIRS.template ? 'template' : l.dir === ENTRY_DIRS.ai ? 'tool' : 'library';
+					if (hit.kind === 'collage' && hit.urls) {
+						lines.push(`- Screenshot: composed ${hit.urls.length} UI panel${hit.urls.length === 1 ? '' : 's'} (${hit.urls.join(', ')}) from ${hit.from}, in place of the stand-in. Check that it shows the ${what}.${rest.length ? ` It passed over ${rest.join(', ')}.` : ''}`);
+					} else {
+						lines.push(`- Screenshot: ${hit.url} from ${hit.from}, in place of the stand-in. Check that it shows the ${what}.${rest.length ? ` It passed over ${rest.join(', ')}.` : ''}`);
+					}
+				} else lines.push(`- Screenshot: still the stand-in, as ${skipped.length ? `none of the project's images can serve as a cover: ${skipped.join(', ')}` : 'the project has no screenshot, banner or custom social preview'}.`);
 			}
 		}
 	}

@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import { github, rawFile, rawUrl as rawRepoUrl } from './github.ts';
-import { downloadImage, fetchImage, isDefaultIcon, writeIcon, writeShot } from './image.ts';
-import { iconOf, isArtwork, parseMygoConfig, pickMygoConfig, repoIcons } from './source.ts';
+import { type Downloaded, downloadImage, fetchImage, isDefaultIcon, writeBannerShot, writeIcon, writeLandscapeShot, writeShot, writeShotCollage, writeShotResult } from './image.ts';
+import { type ShotProblem, iconOf, isArtwork, isCollagePanel, isNearSquareWindow, parseMygoConfig, pickMygoConfig, readmeBannerUrls, repoIcons, repoShotSources } from './source.ts';
 
 // What the completing script (main.ts) and the check of listed entries (verify.ts) read from a project's repository, and the images they take from it, by the same rules: the app's own icon, and the first image of a list of sources that is a screenshot.
 
@@ -87,6 +87,9 @@ export interface ShotSource {
 	picked: boolean;
 }
 
+const problemReason = (result: ShotProblem | string): string =>
+	result === 'square' ? 'square, likely a logo' : result === 'narrow' ? 'under 600 px wide' : result === 'portrait' ? 'taller than wide' : result === 'banner' ? 'a banner, far wider than a window' : result;
+
 // Writes the first image of the sources that is a screenshot as out, and says which it was. Each source gets its own number of tries, so a README full of badges does not use up the next source's turn. tried and skipped are the caller's, for its report: the links looked at, and why each image passed over was not taken.
 export async function firstShot(sources: readonly ShotSource[], out: string, iconUrl: string | undefined, tried: string[], skipped: string[]): Promise<{ url: string; from: string } | undefined> {
 	for (const source of sources) {
@@ -103,11 +106,109 @@ export async function firstShot(sources: readonly ShotSource[], out: string, ico
 				continue;
 			}
 			const img = await fetchImage(url);
-			const result = typeof img === 'string' ? img : await writeShot(img, out);
+			const result = typeof img === 'string' ? img : await writeShot(img, out).catch(() => 'could not be decoded');
 			if (result === 'ok') return { url, from: source.from };
-			skipped.push(`${url} (${result === 'square' ? 'square, likely a logo' : result === 'narrow' ? 'under 600 px wide' : result === 'portrait' ? 'taller than wide' : result === 'banner' ? 'a banner, far wider than a window' : result})`);
+			skipped.push(`${url} (${problemReason(result)})`);
 			if (++n >= source.tries) break;
 		}
 	}
+	return undefined;
+}
+
+export interface ProjectShot {
+	kind: 'screenshot' | 'collage' | 'preview' | 'banner';
+	url: string;
+	urls?: string[];
+	from: string;
+	// Stable identifier for verify.ts's changeKey.
+	key: string;
+}
+
+// Finds the project's own cover image from its repository without falling back to GitHub's generic card or an avatar stand-in:
+// 1. Standard landscape UI screenshot (README, screenshot folders, likely screenshot files).
+// 2. Compact near-square desktop window screenshot (e.g. 2224×1954).
+// 3. Landscape contact sheet of up to 3 portrait/compact UI panels (e.g. menu bar apps).
+// 4. Custom social preview uploaded by the repository owner.
+// 5. Project's README banner/hero image, framed cleanly when wider than 2.4:1.
+export async function findProjectShot(facts: RepoFacts, out: string, iconUrl: string | undefined, tried: string[], skipped: string[]): Promise<ProjectShot | undefined> {
+	const downloaded = new Map<string, { img: Downloaded; width: number; height: number; from: string }>();
+	const failedFetch = new Set<string>();
+
+	for (const source of repoShotSources(facts)) {
+		let n = 0;
+		for (const url of source.urls) {
+			if (tried.includes(url)) continue;
+			tried.push(url);
+			if (url === iconUrl) {
+				skipped.push(`${url} (the app icon)`);
+				continue;
+			}
+			if (isArtwork(url)) {
+				skipped.push(`${url} (named as artwork, not a screenshot)`);
+				continue;
+			}
+			const img = await fetchImage(url);
+			if (typeof img === 'string') {
+				failedFetch.add(url);
+				skipped.push(`${url} (${img})`);
+				if (++n >= source.tries) break;
+				continue;
+			}
+			const res = await writeShotResult(img, out).catch(() => undefined);
+			if (!res) {
+				failedFetch.add(url);
+				skipped.push(`${url} (could not be decoded)`);
+				if (++n >= source.tries) break;
+				continue;
+			}
+			if (res.ok) return { kind: 'screenshot', url, from: source.from, key: url };
+			downloaded.set(url, { img, width: res.width, height: res.height, from: source.from });
+			skipped.push(`${url} (${problemReason(res.problem)})`);
+			if (++n >= source.tries) break;
+		}
+	}
+
+	for (const [url, d] of downloaded) {
+		if (!isNearSquareWindow(d.width, d.height)) continue;
+		await writeLandscapeShot(d.img, out);
+		return { kind: 'screenshot', url, from: d.from, key: url };
+	}
+
+	const hasPortrait = [...downloaded.values()].some((d) => d.height > d.width && d.width >= 240 && d.height >= 240 && d.height / d.width >= 1.15 && d.height / d.width <= 3.5);
+	const panels = [...downloaded.entries()]
+		.filter(([, d]) => isCollagePanel(d.width, d.height, hasPortrait))
+		.slice(0, 3);
+	if (panels.length && (await writeShotCollage(panels.map(([, d]) => d.img), out))) {
+		const urls = panels.map(([u]) => u);
+		return { kind: 'collage', url: urls[0], urls, from: panels[0][1].from, key: `collage:${urls.join(',')}` };
+	}
+
+	if (facts.preview?.custom) {
+		const hit = await firstShot([{ from: "the repository's social preview, as no screenshot was found", urls: [facts.preview.url], tries: 1, picked: true }], out, iconUrl, tried, skipped);
+		if (hit) return { kind: 'preview', url: hit.url, from: hit.from, key: hit.url };
+	}
+
+	let bannerTries = 0;
+	for (const url of readmeBannerUrls(facts)) {
+		if (url === iconUrl || failedFetch.has(url)) continue;
+		const cached = downloaded.get(url);
+		const img = cached ? cached.img : await fetchImage(url);
+		if (typeof img === 'string') {
+			if (!tried.includes(url)) {
+				tried.push(url);
+				skipped.push(`${url} (${img})`);
+			}
+			if (++bannerTries >= 6) break;
+			continue;
+		}
+		const result = await writeBannerShot(img, out).catch(() => 'could not be decoded');
+		if (result === 'ok') return { kind: 'banner', url, from: 'the README banner', key: url };
+		if (!tried.includes(url)) {
+			tried.push(url);
+			skipped.push(`${url} (${problemReason(result)})`);
+		}
+		if (++bannerTries >= 6) break;
+	}
+
 	return undefined;
 }

@@ -5,8 +5,8 @@ import { promisify } from 'node:util';
 import { DEFAULT_MODEL, README_LIMIT, type LlmConfig, writeCopy } from './copy.ts';
 import { github } from './github.ts';
 import { downloadImage, writeCard, writeIcon, writeShot } from './image.ts';
-import { type RepoFacts, type ShotSource, firstShot, latestReleaseAssets, ownIcon, repoFacts as readRepoFacts } from './repo.ts';
-import { APP_PLATFORMS, type ChoiceField, ENTRY_DIRS, STAGED_SHOTS, type Entry, type EntryKind, addedFiles, appNameFrom, knownFiles, formDefaults, SITE_LANGS, type Tails, hasAllLanguages, homepageOf, markProvisional, repoOfEntry, repoShotSources, schemaEnum, setCategory, setGroup, setPlatforms, sniffImage, stagedShotOf, submittedScreenshot } from './source.ts';
+import { type RepoFacts, type ShotSource, findProjectShot, firstShot, latestReleaseAssets, ownIcon, repoFacts as readRepoFacts } from './repo.ts';
+import { APP_PLATFORMS, type ChoiceField, ENTRY_DIRS, STAGED_SHOTS, type Entry, type EntryKind, addedFiles, appNameFrom, knownFiles, formDefaults, SITE_LANGS, type Tails, hasAllLanguages, homepageOf, markProvisional, repoOfEntry, schemaEnum, setCategory, setGroup, setPlatforms, sniffImage, stagedShotOf, submittedScreenshot } from './source.ts';
 
 // Run by .github/workflows/enrich-submission.yml on a pull request the submission bot opened, and by discover.ts on each entry it proposes. It finds the entries the branch adds, then for each fills in what the form cannot ask for: an app's icon (from its mygo.json); the screenshot of an app, a UI library or a state management library (the first landscape one in its README, or else in a screenshot folder of the repository); a UI library's or state management library's homepage (from the repository's settings); what the form fills in with a default (an app's category and platforms, a UI library's tag and surface, a plugin's surface, the tags of state management and plugins), picked by the model; and the copy in every site language. An entry with a repository is never left without an image: an app without an icon of its own gets its owner's GitHub avatar, and an entry without a screenshot gets the repository's social preview, or else a card drawn here from the owner's avatar, and the report says so. It changes files in the working tree and writes a Markdown report for the pull request; the workflow runs the catalog checks and commits.
 //
@@ -21,6 +21,7 @@ const EXAMPLE_APPS = ['joplin-lite', 'nova'];
 
 const env = process.env;
 const BASE_REF = env.BASE_REF || 'origin/main';
+const REQUIRE_REAL_SHOT = env.REQUIRE_REAL_SHOT === 'true';
 const report: string[] = [];
 const say = (line: string): void => {
 	report.push(line);
@@ -79,22 +80,43 @@ async function addScreenshot(entry: Entry, slug: string, what: string, facts: Re
 		}
 		skipped.push(`\`${staged}\`, uploaded with the form and removed (${result})`);
 	}
-	// picked: the visitor chose the image, so it is taken as it is; the repository's images may be artwork.
-	const sources: ShotSource[] = [
-		{ from: 'the link given in the form', urls: submitted ? [submitted] : [], tries: 1, picked: true },
-		...(facts ? repoShotSources(facts).map((s) => ({ ...s, picked: false })) : []),
-		// The last resort, so an entry with a repository is never without an image: the preview its owner set for the repository, or else the card GitHub draws of it.
-		{ from: facts?.preview?.custom ? "the repository's social preview, as no screenshot was found" : "GitHub's card for the repository (its social preview), as no screenshot was found", urls: facts?.preview ? [facts.preview.url] : [], tries: 1, picked: true },
-	];
-	const hit = await firstShot(sources, out, iconUrl, tried, skipped);
-	if (hit) {
-		const { url } = hit;
-		entry.screenshot = `${slug}.webp`;
-		// GitHub's own card of the repository stands in; a preview its owner set is the project's image.
-		if (url === facts?.preview?.url && !facts.preview.custom) markProvisional(entry, 'screenshot');
-		const passed = skipped.length ? ` It passed over ${skipped.join(', ')}.` : '';
-		const check = url === facts?.preview?.url ? ' Replace it with a screenshot when there is one.' : ` Check that it shows ${what}.`;
-		return say(`- Screenshot: ${url} from ${hit.from}, saved as \`${PUBLIC}/shots/${slug}.webp\`.${check}${passed}`);
+	if (submitted) {
+		const hit = await firstShot([{ from: 'the link given in the form', urls: [submitted], tries: 1, picked: true }], out, iconUrl, tried, skipped);
+		if (hit) {
+			entry.screenshot = `${slug}.webp`;
+			const passed = skipped.length ? ` It passed over ${skipped.join(', ')}.` : '';
+			return say(`- Screenshot: ${hit.url} from ${hit.from}, saved as \`${PUBLIC}/shots/${slug}.webp\`. Check that it shows ${what}.${passed}`);
+		}
+	}
+	if (facts) {
+		const hit = await findProjectShot(facts, out, iconUrl, tried, skipped);
+		if (hit) {
+			entry.screenshot = `${slug}.webp`;
+			const used = new Set(hit.urls ?? [hit.url]);
+			const rest = skipped.filter((line) => ![...used].some((u) => line.startsWith(`${u} `)));
+			const passed = rest.length ? ` It passed over ${rest.join(', ')}.` : '';
+			if (hit.kind === 'collage' && hit.urls) {
+				return say(`- Screenshot: composed ${hit.urls.length} UI panel${hit.urls.length === 1 ? '' : 's'} (${hit.urls.join(', ')}) from ${hit.from} into \`${PUBLIC}/shots/${slug}.webp\`. Check that it shows ${what}.${passed}`);
+			}
+			const check = hit.kind === 'preview' || hit.kind === 'banner' ? ' Replace it with a screenshot when there is one.' : ` Check that it shows ${what}.`;
+			const note = hit.kind === 'banner' ? ', as no window screenshot was found' : '';
+			return say(`- Screenshot: ${hit.url} from ${hit.from}${note}, saved as \`${PUBLIC}/shots/${slug}.webp\`.${check}${passed}`);
+		}
+	}
+	if (REQUIRE_REAL_SHOT) {
+		const passed = skipped.length ? ` The images tried: ${skipped.join(', ')}.` : '';
+		return say(`- Screenshot: none found (no window screenshot, custom social preview or README banner).${passed}`);
+	}
+	// The last resort for visitor submissions, so an already-opened pull request is never left without an image: GitHub's card for the repository, or else a card drawn here from the owner's avatar.
+	if (facts?.preview && !facts.preview.custom) {
+		const sources: ShotSource[] = [{ from: "GitHub's card for the repository (its social preview), as no screenshot was found", urls: [facts.preview.url], tries: 1, picked: true }];
+		const hit = await firstShot(sources, out, iconUrl, tried, skipped);
+		if (hit) {
+			entry.screenshot = `${slug}.webp`;
+			markProvisional(entry, 'screenshot');
+			const passed = skipped.length ? ` It passed over ${skipped.join(', ')}.` : '';
+			return say(`- Screenshot: ${hit.url} from ${hit.from}, saved as \`${PUBLIC}/shots/${slug}.webp\`. Replace it with a screenshot when there is one.${passed}`);
+		}
 	}
 	// Nothing the project has, nor GitHub's card: a card drawn here from the owner's avatar, so the entry is not left without an image.
 	const passed = skipped.length ? ` The images tried: ${skipped.join(', ')}.` : '';
@@ -213,6 +235,8 @@ async function complete(cfg: LlmConfig | undefined, kind: EntryKind, where: stri
 		if (facts) addHomepage(entry, facts);
 		await addScreenshot(entry, String(entry.slug), kind === 'template' ? 'the template' : kind === 'ai' ? 'the tool' : 'the library', facts, undefined, submitted, staged);
 	}
+	// When the caller requires a real cover image (discover.ts), stop before asking the model for copy if none was found.
+	if (REQUIRE_REAL_SHOT && kind !== 'plugin' && entry.screenshot === undefined) return;
 	await addCopy(cfg, kind, entry, facts, examples, used);
 }
 

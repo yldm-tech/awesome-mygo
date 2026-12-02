@@ -46,10 +46,10 @@ jobs:
           token: ${{ steps.app.outputs.token }}
           fetch-depth: 0
 
-      - name: Install ImageMagick with WebP
+      - name: Install ImageMagick with WebP and AVIF
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends imagemagick webp fonts-dejavu-core
+          sudo apt-get install -y -qq --no-install-recommends imagemagick webp libavif-bin fonts-dejavu-core
           convert -list format | grep -qi '^ *WEBP' || { echo "::error::ImageMagick has no WebP support"; exit 1; }
 
       - uses: pnpm/action-setup@v4

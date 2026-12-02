@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
-import { iconCut, shotProblem, sniffImage } from './source.ts';
+import { type ShotProblem, bannerShotProblem, iconCut, shotProblem, sniffImage } from './source.ts';
 
 // Icons and screenshots as the site keeps them: a 128 px WebP icon filling its square, and a WebP screenshot at most 1200 px wide. The largest icon tile on the site is 96 px, so 128 px keeps it sharp on a high-density display without shipping 256–1024 px source images to small cards. ImageMagick does the work; the runner has it, so the bot needs no image library.
 
@@ -58,7 +58,7 @@ export async function isDefaultIcon(img: Downloaded): Promise<boolean> {
 
 export interface Downloaded {
 	bytes: Uint8Array;
-	format: 'png' | 'jpeg' | 'webp' | 'gif';
+	format: 'png' | 'jpeg' | 'webp' | 'gif' | 'avif';
 }
 
 // The file at url when it is a supported raster image no larger than 10 MB, judged by its bytes; undefined otherwise.
@@ -80,7 +80,7 @@ export async function fetchImage(url: string): Promise<Downloaded | string> {
 	const bytes = new Uint8Array(await res.arrayBuffer());
 	if (bytes.length > MAX_BYTES) return 'over 10 MB';
 	const format = sniffImage(bytes);
-	return format ? { bytes, format } : 'not a PNG, JPEG, WebP or GIF';
+	return format ? { bytes, format } : 'not a PNG, JPEG, WebP, GIF or AVIF';
 }
 
 // The fonts a drawn card's text can use, the first that exists: DejaVu on the Ubuntu runners, Helvetica or Arial on a Mac.
@@ -110,19 +110,47 @@ export async function writeTextCard(label: string, out: string): Promise<void> {
 	]);
 }
 
+// Writes img into dir and returns an ImageMagick input specifier. When ImageMagick itself cannot decode AVIF (such as ImageMagick 6 without an AV1 delegate), falls back to avifdec into a temporary PNG.
+async function materializeInput(img: Downloaded, dir: string, stem: string): Promise<string> {
+	const file = join(dir, `${stem}.${img.format}`);
+	await writeFile(file, img.bytes);
+	const spec = `${img.format}:${file}[0]`;
+	if (img.format !== 'avif') return spec;
+	try {
+		await size(spec);
+		return spec;
+	} catch {
+		const png = join(dir, `${stem}.png`);
+		await run('avifdec', [file, png], { timeout: 60_000, maxBuffer: 1024 * 1024 });
+		return `png:${png}[0]`;
+	}
+}
+
 // Runs fn on the image written to a temporary file, named with its real format so ImageMagick reads it as nothing else, in a directory fn may also write to.
 async function withInput<T>(img: Downloaded, fn: (input: string, dir: string) => Promise<T>): Promise<T> {
 	const dir = await mkdtemp(join(tmpdir(), 'enrich-'));
 	try {
-		const file = join(dir, `in.${img.format}`);
-		await writeFile(file, img.bytes);
-		return await fn(`${img.format}:${file}[0]`, dir);
+		const input = await materializeInput(img, dir, 'in');
+		return await fn(input, dir);
 	} finally {
 		await rm(dir, { recursive: true, force: true });
 	}
 }
 
 const size = (input: string) => magick(['-ping', input, '-format', '%w %h', 'info:']);
+
+// Top-left pixel color for seamlessly framing a wide README banner into 16:10, falling back to the dark card ground when transparent or unreadable.
+async function cornerBackground(input: string): Promise<string> {
+	try {
+		const txt = await magick([input, '-crop', '1x1+0+0', '+repage', '-depth', '8', 'txt:-']);
+		const hex = /#([0-9a-fA-F]{6})([0-9a-fA-F]{2})?/.exec(txt);
+		if (!hex) return '#0b1220';
+		if (hex[2] && Number.parseInt(hex[2], 16) < 250) return '#0b1220';
+		return `#${hex[1]}`;
+	} catch {
+		return '#0b1220';
+	}
+}
 
 // Writes the icon to out as the site's 128 px WebP. A macOS icon sits on a plate inside transparent margins with a faint shadow; the box around its mostly opaque pixels is that plate, so the icon is cut to it and centred on a square, as the official icons in apps/web/public/icons are. Returns false for an icon smaller than min; callers use the 128 px default for project icons, while a last-resort owner avatar may opt into upscaling a smaller source.
 export async function writeIcon(img: Downloaded, out: string, min = ICON_MIN): Promise<boolean> {
@@ -136,30 +164,59 @@ export async function writeIcon(img: Downloaded, out: string, min = ICON_MIN): P
 	});
 }
 
-// Writes the screenshot to out as WebP, scaled down to 1200 px wide when larger, and says 'ok'. An image too narrow to be a screenshot of a desktop app, a square one (an icon or a logo at the top of the README) or a portrait one (a tray panel) is not written: 'narrow', 'square' or 'portrait' says why.
-export async function writeShot(img: Downloaded, out: string): Promise<'ok' | 'narrow' | 'square' | 'portrait' | 'banner'> {
+export type ShotWriteResult = { ok: true; width: number; height: number } | { ok: false; problem: ShotProblem; width: number; height: number };
+
+// Writes the screenshot to out as WebP, scaled down to 1200 px wide when larger, returning its dimensions and whether it passed shotProblem.
+export async function writeShotResult(img: Downloaded, out: string): Promise<ShotWriteResult> {
 	return withInput(img, async (input) => {
-		const [w, h] = (await size(input)).split(' ').map(Number);
-		const problem = shotProblem(w, h);
-		if (problem) return problem;
+		const [width, height] = (await size(input)).split(' ').map(Number);
+		const problem = shotProblem(width, height);
+		if (problem) return { ok: false, problem, width, height };
 		await magick([input, '-resize', '1200x>', '-strip', '-quality', '82', '-define', 'webp:method=6', `webp:${out}`]);
+		return { ok: true, width, height };
+	});
+}
+
+// Writes the screenshot to out as WebP, scaled down to 1200 px wide when larger, and says 'ok'. An image too narrow to be a screenshot of a desktop window, a square one (an icon or a logo at the top of the README) or a portrait one (a tray panel) is not written: 'narrow', 'square' or 'portrait' says why.
+export async function writeShot(img: Downloaded, out: string): Promise<'ok' | ShotProblem> {
+	const res = await writeShotResult(img, out);
+	return res.ok ? 'ok' : res.problem;
+}
+
+// Writes an already-validated landscape screenshot (such as a compact near-square desktop window) to out as WebP.
+export async function writeLandscapeShot(img: Downloaded, out: string): Promise<void> {
+	await withInput(img, async (input) => {
+		await magick([input, '-resize', '1200x>', '-strip', '-quality', '82', '-define', 'webp:method=6', `webp:${out}`]);
+	});
+}
+
+// Writes a README banner or hero image as a cover WebP: standard-ratio hero images keep their proportions, while wide banners (past 2.4:1) are framed centered on 1200 × 750 with their edge color so 16:10 cards do not clip the sides.
+export async function writeBannerShot(img: Downloaded, out: string): Promise<'ok' | ShotProblem> {
+	return withInput(img, async (input) => {
+		const [width, height] = (await size(input)).split(' ').map(Number);
+		const problem = bannerShotProblem(width, height);
+		if (problem) return problem;
+		if (width / height > 2.4) {
+			const bg = await cornerBackground(input);
+			await magick([input, '-resize', '1200x750>', '-background', bg, '-gravity', 'center', '-extent', '1200x750', '-strip', '-quality', '82', '-define', 'webp:method=6', `webp:${out}`]);
+		} else {
+			await magick([input, '-resize', '1200x>', '-strip', '-quality', '82', '-define', 'webp:method=6', `webp:${out}`]);
+		}
 		return 'ok';
 	});
 }
 
 // Writes up to three narrow or portrait project screenshots as one landscape contact sheet. Tray apps often document real UI only as tall panels; keeping those panels is more useful than replacing them with a generic repository card.
 export async function writeShotCollage(images: readonly Downloaded[], out: string): Promise<boolean> {
-	if (!images.length) return false;
+	const chosen = images.slice(0, 3);
+	if (!chosen.length) return false;
 	const dir = await mkdtemp(join(tmpdir(), 'enrich-collage-'));
 	try {
 		const inputs: string[] = [];
-		for (const [i, img] of images.slice(0, 3).entries()) {
-			const file = join(dir, `${i}.${img.format}`);
-			await writeFile(file, img.bytes);
-			inputs.push(`${img.format}:${file}[0]`);
-		}
+		for (const [i, img] of chosen.entries()) inputs.push(await materializeInput(img, dir, String(i)));
+		const [innerW, tileW] = chosen.length === 1 ? [1080, 1100] : chosen.length === 2 ? [540, 560] : [360, 380];
 		await magick([
-			...inputs.flatMap((input) => ['(', input, '-resize', '340x640>', '-background', 'none', '-gravity', 'center', '-extent', '360x660', ')']),
+			...inputs.flatMap((input) => ['(', input, '-resize', `${innerW}x660>`, '-background', 'none', '-gravity', 'center', '-extent', `${tileW}x680`, ')']),
 			'+append', '-background', '#0b1220', '-gravity', 'center', '-extent', '1200x750', '-strip', '-quality', '82', '-define', 'webp:method=6', `webp:${out}`,
 		]);
 		return true;

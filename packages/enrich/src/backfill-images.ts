@@ -1,8 +1,8 @@
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { downloadImage, writeCard, writeIcon, writeShotCollage, writeTextCard } from './image.ts';
-import { type RepoFacts, type ShotSource, firstShot, iconSource, ownIcon, repoFacts } from './repo.ts';
-import { ENTRY_DIRS, type Entry, type EntryKind, markProvisional, repoOfEntry, repoShotSources } from './source.ts';
+import { downloadImage, writeCard, writeIcon, writeTextCard } from './image.ts';
+import { type RepoFacts, findProjectShot, firstShot, iconSource, ownIcon, repoFacts } from './repo.ts';
+import { ENTRY_DIRS, type Entry, type EntryKind, markProvisional, repoOfEntry } from './source.ts';
 import { dropProvisional, setAfter } from './verify-plan.ts';
 
 // Backfills images for entries already in the catalog. New submissions are completed by main.ts, while the weekly verifier replaces stand-ins one entry per pull request; this command is for a focused batch in one working branch.
@@ -95,34 +95,26 @@ async function backfillScreenshot(l: Listed, facts: RepoFacts, lines: string[]):
 	const iconUrl = 'url' in icon ? icon.url : undefined;
 	const tried: string[] = [];
 	const skipped: string[] = [];
-	const sources: ShotSource[] = [
-		...repoShotSources(facts).map((source) => ({ ...source, picked: false })),
-		...(facts.preview?.custom ? [{ from: "the repository's custom social preview", urls: [facts.preview.url], tries: 1, picked: true }] : []),
-	];
 	const out = join(PUBLIC, 'shots', `${l.slug}.webp`);
-	let hit = await firstShot(sources, out, iconUrl, tried, skipped);
-	if (hit) {
+	const projectHit = await findProjectShot(facts, out, iconUrl, tried, skipped);
+	if (projectHit) {
 		setAfter(l.entry, 'screenshot', `${l.slug}.webp`, 'description' in l.entry ? 'description' : 'summary');
 		dropProvisional(l.entry, 'screenshot');
-		lines.push(`- Screenshot: ${hit.url} from ${hit.from}${missing ? '' : ', replacing the GitHub-card stand-in'}.`);
-		if (skipped.length) lines.push(`  Passed over: ${skipped.join('; ')}.`);
-		return true;
-	}
-	const panelUrls = skipped.flatMap((item) => {
-		const match = /^(https?:\/\/.*?) \((?:taller than wide|under 600 px wide)\)$/.exec(item);
-		return match ? [match[1]] : [];
-	});
-	const panels = (await Promise.all(panelUrls.slice(0, 3).map(downloadImage))).filter((img) => img !== undefined);
-	if (panels.length && (await writeShotCollage(panels, out))) {
-		setAfter(l.entry, 'screenshot', `${l.slug}.webp`, 'description' in l.entry ? 'description' : 'summary');
-		dropProvisional(l.entry, 'screenshot');
-		lines.push(`- Screenshot: composed ${panels.length} project UI panel${panels.length === 1 ? '' : 's'} into a landscape contact sheet${missing ? '' : ', replacing the GitHub-card stand-in'}.`);
+		const used = new Set(projectHit.urls ?? [projectHit.url]);
+		const rest = skipped.filter((line) => ![...used].some((u) => line.startsWith(`${u} `)));
+		if (projectHit.kind === 'collage' && projectHit.urls) {
+			lines.push(`- Screenshot: composed ${projectHit.urls.length} project UI panel${projectHit.urls.length === 1 ? '' : 's'} into a landscape contact sheet${missing ? '' : ', replacing the GitHub-card stand-in'}.`);
+		} else {
+			lines.push(`- Screenshot: ${projectHit.url} from ${projectHit.from}${missing ? '' : ', replacing the GitHub-card stand-in'}.`);
+		}
+		if (rest.length) lines.push(`  Passed over: ${rest.join('; ')}.`);
 		return true;
 	}
 	if (!missing) {
-		lines.push(`- Screenshot: kept the stand-in; no project screenshot was found${skipped.length ? ` (${skipped.join('; ')})` : ''}.`);
+		lines.push(`- Screenshot: kept the stand-in; no project screenshot or banner was found${skipped.length ? ` (${skipped.join('; ')})` : ''}.`);
 		return false;
 	}
+	let hit: { url: string; from: string } | undefined;
 	if (facts.preview && !facts.preview.custom) hit = await firstShot([{ from: "GitHub's repository card", urls: [facts.preview.url], tries: 1, picked: true }], out, iconUrl, tried, skipped);
 	if (hit) {
 		setAfter(l.entry, 'screenshot', `${l.slug}.webp`, 'description' in l.entry ? 'description' : 'summary');
