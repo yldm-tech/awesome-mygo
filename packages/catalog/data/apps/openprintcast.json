@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "openprintcast",
+	"name": "OpenPrintCast",
+	"author": "ilyasaftr",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "devices",
+	"url": "https://ilyasaftr.github.io/OpenPrintCast/",
+	"repo": "ilyasaftr/OpenPrintCast",
+	"summary": {
+		"en": "A Windows tray app that lets iPhone, iPad, Mac and Android print to the printers on your PC.",
+		"zh-CN": "Windows 托盘应用，把电脑上的打印机共享给 Apple 设备与 Android。",
+		"zh-TW": "Windows 系統匣程式，把電腦上的印表機分享給 Apple 裝置與 Android。",
+		"ja": "Windows PC のプリンターを Apple 製品や Android から使えるトレイアプリ。",
+		"ko": "Windows PC의 프린터를 Apple 기기와 Android에서 쓰게 해 주는 트레이 앱."
+	},
+	"description": {
+		"en": "A Windows 10 and 11 tray app, drawn with MyGo's native UI, that shares the PC's printers as AirPrint and IPP Everywhere printers. iPhone, iPad, Mac and Android find them over Bonjour with nothing to install, and can set paper size, color, duplex and copies where the driver supports them. It can also save jobs as PDFs in a folder and shows ink and toner levels.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 10/11 托盘应用，把电脑上的打印机以 AirPrint 和 IPP Everywhere 共享出去。iPhone、iPad、Mac 和 Android 通过 Bonjour 自动发现，设备上无需安装任何东西；只要驱动支持，纸张尺寸、彩色、双面和份数都能设置。它还能把打印内容存成 PDF 放进指定文件夹，并显示墨水和碳粉余量。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的 Windows 10/11 系統匣程式，把電腦上的印表機以 AirPrint 和 IPP Everywhere 分享出去。iPhone、iPad、Mac 和 Android 透過 Bonjour 自動找到，裝置上不必安裝任何東西；只要驅動程式支援，紙張大小、彩色、雙面和份數都能設定。它也能把列印內容存成 PDF 放進指定資料夾，並顯示墨水和碳粉存量。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows 10・11 向けのトレイアプリで、PC につながるプリンターを AirPrint と IPP Everywhere のプリンターとして共有します。iPhone、iPad、Mac、Android は Bonjour で自動的に見つけられ、端末側に何も入れる必要はありません。ドライバーが対応していれば用紙サイズ、カラー、両面、部数も指定できます。印刷内容を PDF としてフォルダーに保存したり、インクやトナーの残量を確かめたりもできます。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows 10·11용 트레이 앱으로, PC에 연결된 프린터를 AirPrint와 IPP Everywhere 프린터로 공유합니다. iPhone, iPad, Mac, Android가 Bonjour로 자동으로 찾아내며 기기에는 아무것도 설치할 필요가 없고, 드라이버가 지원하면 용지 크기, 컬러, 양면, 매수도 정할 수 있습니다. 인쇄물을 PDF로 폴더에 저장하고 잉크와 토너 잔량도 보여 줍니다."
+	},
+	"icon": {
+		"file": "openprintcast.webp"
+	},
+	"screenshot": "openprintcast.webp",
+	"added": "2026-12-02T02:40:58Z"
+}
