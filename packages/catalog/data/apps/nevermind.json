@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nevermind",
+	"name": "Nevermind",
+	"author": "pablopunk",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://nvm.fyi",
+	"repo": "pablopunk/nvm",
+	"summary": {
+		"en": "A command palette for files, apps, the clipboard and AI that extends itself.",
+		"zh-CN": "能自我扩展的命令面板，涵盖文件、应用、剪贴板与 AI。",
+		"zh-TW": "能自我擴充的命令面板，涵蓋檔案、應用程式、剪貼簿與 AI。",
+		"ja": "ファイル、アプリ、クリップボード、AI をまとめて扱う、自らを拡張するコマンドパレット。",
+		"ko": "파일, 앱, 클립보드, AI를 다루며 스스로 확장되는 커맨드 팔레트."
+	},
+	"description": {
+		"en": "A command palette for files, apps, the clipboard and AI, drawn with MyGo's native UI. It is meant to extend itself: its author describes adding to it with extensions written by AI. The app is in alpha, and its README warns to expect bugs.",
+		"zh-CN": "处理文件、应用、剪贴板与 AI 的命令面板，由 MyGo 原生 UI 绘制。它主打能自我扩展，作者介绍可以用 AI 编写的扩展为它添加功能。目前仍处于 Alpha 阶段，README 提醒使用时可能遇到错误。",
+		"zh-TW": "處理檔案、應用程式、剪貼簿與 AI 的命令面板，由 MyGo 原生 UI 繪製。它主打能自我擴充，作者介紹可以用 AI 撰寫的擴充功能為它增加功能。目前仍處於 Alpha 階段，README 提醒使用時可能遇到錯誤。",
+		"ja": "ファイル、アプリ、クリップボード、AI を扱うコマンドパレットで、MyGo のネイティブ UI で描かれています。自らを拡張することを掲げており、作者は AI が書いた拡張機能で機能を足せるとしています。現在はアルファ版で、README ではバグがあるものと考えるよう注意しています。",
+		"ko": "파일, 앱, 클립보드, AI를 다루는 커맨드 팔레트로, MyGo의 네이티브 UI로 그렸습니다. 스스로 확장되는 것을 내세우며, 작성자는 AI가 작성한 확장 기능으로 기능을 더할 수 있다고 설명합니다. 아직 알파 단계이며 README는 버그가 있을 수 있다고 안내합니다."
+	},
+	"icon": {
+		"file": "nevermind.webp"
+	},
+	"screenshot": "nevermind.webp",
+	"added": "2026-12-02T02:40:58Z"
+}
