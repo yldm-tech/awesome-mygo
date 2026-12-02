@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mumu-tv",
+	"name": "Mumu TV",
+	"author": "satyawikananda",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "media",
+	"url": "https://mumu.satyaw.my.id/",
+	"repo": "satyawikananda/mumu",
+	"summary": {
+		"en": "A native macOS player for IPTV channels and your own M3U playlists, with picture-in-picture.",
+		"zh-CN": "原生 macOS 电视播放器，可看 IPTV 频道与 M3U 播放列表，支持画中画。",
+		"zh-TW": "原生 macOS 電視播放器，可看 IPTV 頻道與 M3U 播放清單，支援子母畫面。",
+		"ja": "IPTV チャンネルと M3U プレイリストを観る、ネイティブな macOS 用テレビアプリ。",
+		"ko": "IPTV 채널과 M3U 재생목록을 보는 네이티브 macOS TV 플레이어. PiP 지원."
+	},
+	"description": {
+		"en": "A TV player for macOS 13 or later on Apple Silicon, drawn with MyGo's native UI and playing through libmpv, with no WebView. It browses the iptv-org community channel list by country and category, imports M3U playlists from a URL or file, and keeps a stream going in a floating Picture-in-Picture window. Favorites, recent channels and playlists stay on your Mac, with no account.",
+		"zh-CN": "适用于 Apple Silicon、macOS 13 及以上的电视播放器，由 MyGo 原生 UI 绘制，通过 libmpv 播放，没有 WebView。可按国家和分类浏览 iptv-org 社区频道列表，从网址或本地文件导入 M3U 播放列表，并把正在看的直播移到悬浮的画中画窗口继续播放。收藏、最近观看和播放列表都保存在你的 Mac 上，无需账号。",
+		"zh-TW": "適用於 Apple Silicon、macOS 13 以上的電視播放器，以 MyGo 原生 UI 繪製，透過 libmpv 播放，沒有 WebView。可依國家和分類瀏覽 iptv-org 社群頻道清單，從網址或本機檔案匯入 M3U 播放清單，並把正在看的直播移到浮動的子母畫面視窗繼續播放。收藏、最近觀看和播放清單都存在你的 Mac 上，不需要帳號。",
+		"ja": "Apple Silicon 搭載の macOS 13 以降で動くテレビプレーヤー。MyGo のネイティブ UI で描かれ、再生には libmpv を使い、WebView はありません。iptv-org のコミュニティチャンネル一覧を国やカテゴリーで探せ、M3U プレイリストを URL やファイルから読み込めます。視聴中の番組はピクチャー・イン・ピクチャーの小窓に移して見続けられます。お気に入り、最近見たチャンネル、プレイリストは Mac 内に保存され、アカウントは不要です。",
+		"ko": "macOS 13 이상의 Apple Silicon Mac용 TV 플레이어로, MyGo의 네이티브 UI로 그리고 libmpv로 재생하며 WebView가 없습니다. iptv-org 커뮤니티 채널 목록을 국가와 카테고리별로 둘러보고, M3U 재생목록을 URL이나 파일에서 가져오며, 보던 방송을 떠 있는 PiP 창으로 옮겨 계속 볼 수 있습니다. 즐겨찾기, 최근 본 채널, 재생목록은 Mac에 저장되며 계정이 필요 없습니다."
+	},
+	"icon": {
+		"file": "mumu-tv.webp"
+	},
+	"screenshot": "mumu-tv.webp",
+	"added": "2026-12-02T02:40:58Z"
+}
