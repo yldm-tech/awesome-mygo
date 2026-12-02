@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "orqestra-oss",
+	"name": "Orqestra OSS",
+	"author": "algonacci",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/algonacci/orqestra-oss",
+	"repo": "algonacci/orqestra-oss",
+	"summary": {
+		"en": "Runs Claude Code, opencode, pi and ACP coding agents side by side in one native desktop app.",
+		"zh-CN": "并排运行 Claude Code、opencode、pi 等编程智能体的原生桌面应用。",
+		"zh-TW": "並排執行 Claude Code、opencode、pi 等程式碼代理的原生桌面應用。",
+		"ja": "Claude Code や opencode などのコーディングエージェントを並べて使うネイティブアプリ。",
+		"ko": "Claude Code, opencode, pi 등 코딩 에이전트를 나란히 실행하는 네이티브 앱."
+	},
+	"description": {
+		"en": "A starter to fork into your own agent workspace for macOS, Linux and Windows, drawn with MyGo's native UI with no webview. It runs the coding agent CLIs you already have side by side, such as Claude Code, opencode, pi and any ACP agent, answers their permission prompts in the app and renders the charts and tables they write. Sessions, runs, tasks and project boards stay in one local SQLite file.",
+		"zh-CN": "一个可 fork 后自行定制的编程智能体工作台，支持 macOS、Linux 与 Windows，由 MyGo 原生 UI 绘制，没有 Web 视图。它并排运行你已安装的智能体 CLI，如 Claude Code、opencode、pi 及任意 ACP 智能体，在应用内处理权限确认，并渲染智能体输出的图表和表格。会话、运行记录、任务和项目看板都保存在本地的一个 SQLite 文件里。",
+		"zh-TW": "一個可 fork 後自行客製的程式碼代理工作台，支援 macOS、Linux 與 Windows，由 MyGo 原生 UI 繪製，沒有 Web 視圖。它並排執行你已安裝的代理 CLI，如 Claude Code、opencode、pi 及任何 ACP 代理，在應用程式內處理權限確認，並呈現代理輸出的圖表和表格。工作階段、執行紀錄、任務和專案看板都存在本機的一個 SQLite 檔案裡。",
+		"ja": "自分用にフォークして作り込むためのコーディングエージェント用ワークスペースで、macOS・Linux・Windows 向けに MyGo のネイティブ UI で描かれ、Web ビューは使いません。Claude Code、opencode、pi、任意の ACP エージェントなど、すでに入っている CLI を並べて動かし、権限の確認はアプリ内で答え、エージェントが書いたグラフや表を描画します。セッション、実行履歴、タスク、プロジェクトのボードはローカルの SQLite ファイル一つに保存されます。",
+		"ko": "포크해서 자기 것으로 고쳐 쓰는 코딩 에이전트 작업 공간으로, macOS, Linux, Windows용이며 MyGo의 네이티브 UI로 그리고 웹뷰는 쓰지 않습니다. Claude Code, opencode, pi, 모든 ACP 에이전트 등 이미 설치된 CLI를 나란히 실행하고, 권한 확인은 앱 안에서 답하며, 에이전트가 쓴 차트와 표를 그려 보여 줍니다. 세션, 실행 기록, 작업, 프로젝트 보드는 로컬 SQLite 파일 하나에 저장됩니다."
+	},
+	"icon": {
+		"file": "orqestra-oss.webp"
+	},
+	"screenshot": "orqestra-oss.webp",
+	"added": "2026-12-02T02:40:58Z"
+}
