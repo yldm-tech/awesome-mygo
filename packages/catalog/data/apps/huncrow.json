@@ -1,7 +1,7 @@
 {
 	"$schema": "../schema/app.schema.json",
 	"slug": "huncrow",
-	"name": "huncrow",
+	"name": "Huncrow",
 	"author": "Licoy",
 	"kind": "native",
 	"platforms": [
@@ -9,13 +9,26 @@
 		"linux",
 		"mac"
 	],
+	"group": "dev",
 	"url": "https://github.com/Licoy/huncrow.git",
 	"repo": "Licoy/huncrow",
 	"summary": {
-		"en": "基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。"
+		"en": "A native code editor in pure Go with LSP, a Git graph, Markdown preview and a built-in terminal.",
+		"zh-CN": "纯 Go 原生渲染的代码编辑器，内置 LSP、Git 图谱、Markdown 预览与终端。",
+		"zh-TW": "純 Go 原生程式碼編輯器，內建 LSP、Git 圖譜、Markdown 預覽與終端機。",
+		"ja": "純 Go で描くコードエディター。LSP、Git グラフ、Markdown プレビュー、ターミナル内蔵。",
+		"ko": "순수 Go 네이티브 코드 에디터. LSP, Git 그래프, Markdown 미리보기, 터미널 내장."
 	},
 	"description": {
-		"en": "基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。"
+		"en": "A code editor for macOS, Windows and Linux, written in Go and drawn with MyGo's native UI, with no WebView. It has split editors, many text encodings, an LSP client preset for Go, TypeScript, Python, Rust and C/C++, a Git panel with a commit graph and diff viewer, a native Markdown preview and an integrated terminal. It ships 17 themes and can import VS Code color themes.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 macOS、Windows 与 Linux 代码编辑器，不使用 WebView。支持分栏编辑和多种文本编码，内置为 Go、TypeScript、Python、Rust 与 C/C++ 预设的 LSP 客户端、带提交图谱和差异对比的 Git 面板、原生 Markdown 预览以及集成终端。自带 17 款主题，也能导入 VS Code 配色主题。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 macOS、Windows 與 Linux 程式碼編輯器，不使用 WebView。支援分割編輯與多種文字編碼，內建為 Go、TypeScript、Python、Rust 與 C/C++ 預先設定的 LSP 用戶端、附提交圖譜與差異比對的 Git 面板、原生 Markdown 預覽以及整合式終端機。內建 17 款主題，也能匯入 VS Code 色彩主題。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた macOS・Windows・Linux 向けのコードエディター。WebView は使いません。分割エディターと多数の文字コードに対応し、Go、TypeScript、Python、Rust、C/C++ 向けに設定済みの LSP クライアント、コミットグラフと差分ビューアーを備えた Git パネル、ネイティブな Markdown プレビュー、統合ターミナルを内蔵しています。17 種類のテーマを備え、VS Code のカラーテーマも読み込めます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 코드 에디터로, WebView를 쓰지 않습니다. 분할 편집과 다양한 문자 인코딩을 지원하고, Go, TypeScript, Python, Rust, C/C++용으로 미리 설정된 LSP 클라이언트, 커밋 그래프와 diff 뷰어가 있는 Git 패널, 네이티브 Markdown 미리보기, 통합 터미널을 갖췄습니다. 테마 17종이 들어 있고 VS Code 색 테마도 가져올 수 있습니다."
 	},
+	"icon": {
+		"file": "huncrow.webp"
+	},
+	"screenshot": "huncrow.webp",
 	"added": "2026-12-02T07:41:47Z"
 }
