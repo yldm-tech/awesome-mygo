@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "picflow",
+	"name": "PicFlow",
+	"author": "murongg",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/murongg/PicFlow",
+	"repo": "murongg/PicFlow",
+	"summary": {
+		"en": "Uploads images to S3, R2, Cloudinary, SFTP and more, and copies URL, Markdown or HTML links.",
+		"zh-CN": "把图片传到 S3、R2、SFTP 等存储，并复制 Markdown 等格式的链接。",
+		"zh-TW": "把圖片傳到 S3、R2、SFTP 等儲存空間，並複製 Markdown 等格式的連結。",
+		"ja": "画像を S3、R2、SFTP などにアップロードし、URL・Markdown・HTML のリンクをコピー。",
+		"ko": "이미지를 S3, R2, SFTP 등에 올리고 URL·Markdown·HTML 링크를 복사합니다."
+	},
+	"description": {
+		"en": "A desktop image uploader for macOS, Windows and Linux, drawn with MyGo's native UI. It takes images from files, the clipboard or a screen capture, can resize, convert, strip metadata or watermark them first, and sends them to Amazon S3, Cloudflare R2, Cloudinary, SFTP, a local folder and other hosts. It copies a URL, Markdown, HTML, BBCode or custom link and keeps a searchable upload history.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的桌面图片上传工具，支持 macOS、Windows 和 Linux。图片可来自文件、剪贴板或截屏，上传前可缩放、转换格式、去除元数据或加水印，再传到 S3、R2、Cloudinary、SFTP、本地文件夹等目标。上传后可复制 URL、Markdown、HTML、BBCode 或自定义格式的链接，上传历史也能搜索。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的桌面圖片上傳工具，支援 macOS、Windows 和 Linux。圖片可來自檔案、剪貼簿或螢幕截圖，上傳前可縮放、轉換格式、移除中繼資料或加浮水印，再傳到 S3、R2、Cloudinary、SFTP、本機資料夾等目標。上傳後可複製 URL、Markdown、HTML、BBCode 或自訂格式的連結，上傳紀錄也能搜尋。",
+		"ja": "MyGo のネイティブ UI で描かれた、macOS・Windows・Linux 向けの画像アップローダー。ファイル、クリップボード、スクリーンキャプチャから画像を取り込み、必要ならリサイズ、形式変換、メタデータ削除、透かし入れをしてから、Amazon S3、Cloudflare R2、Cloudinary、SFTP、ローカルフォルダーなどへアップロードします。URL・Markdown・HTML・BBCode・カスタム形式のリンクをコピーでき、アップロード履歴は検索できます。",
+		"ko": "MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 이미지 업로더입니다. 파일, 클립보드, 화면 캡처에서 이미지를 가져와 필요하면 크기 조정, 형식 변환, 메타데이터 제거, 워터마크 추가를 한 뒤 Amazon S3, Cloudflare R2, Cloudinary, SFTP, 로컬 폴더 등에 업로드합니다. URL, Markdown, HTML, BBCode, 사용자 지정 형식으로 링크를 복사하고 업로드 기록을 검색할 수 있습니다."
+	},
+	"icon": {
+		"file": "picflow.webp"
+	},
+	"screenshot": "picflow.webp",
+	"added": "2026-12-02T02:40:58Z"
+}
