@@ -28,10 +28,6 @@
 	"icon": {
 		"file": "listenbox.webp"
 	},
-	"provisional": [
-		"icon",
-		"screenshot"
-	],
 	"screenshot": "listenbox.webp",
 	"added": "2026-11-29T02:31:48Z"
 }
