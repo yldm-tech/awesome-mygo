@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "betterhrbust",
+	"name": "BetterHRBUST",
+	"author": "Glassous",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux"
+	],
+	"group": "system",
+	"url": "https://betterhrbust.kamisato.top",
+	"repo": "Glassous/BetterHRBUST",
+	"summary": {
+		"en": "A desktop client for HRBUST's academic system: timetable, grades and GPA, exam schedule.",
+		"zh-CN": "哈尔滨理工大学教务在线的桌面客户端：课程表、成绩与 GPA、考试日程。",
+		"zh-TW": "哈爾濱理工大學教務在線的桌面用戶端：課表、成績與 GPA、考試日程。",
+		"ja": "ハルビン理工大学の教務システム用デスクトップクライアント。時間割、成績と GPA、試験日程。",
+		"ko": "하얼빈이공대학 학사 시스템용 데스크톱 클라이언트. 시간표, 성적과 GPA, 시험 일정."
+	},
+	"description": {
+		"en": "A desktop client for HRBUST's academic system that syncs everything at login, then reads a local cache and works offline. It shows the timetable, grades with GPA on the school's five-point scale, exam dates and credit progress against the training plan. MyGo builds the Windows and Linux desktop version with its native UI; the web, userscript, Android and terminal clients are made separately.",
+		"zh-CN": "哈尔滨理工大学教务在线的桌面客户端，登录时一次性同步全部数据，之后只读本地缓存，离线也能用。可查看课程表、按学校五分制计算的成绩与 GPA、考试日程，以及对照培养方案的学分进度。MyGo 以原生 UI 构建其中的 Windows 与 Linux 桌面版，网页、油猴脚本、Android 与终端版另行开发。",
+		"zh-TW": "哈爾濱理工大學教務在線的桌面用戶端，登入時一次同步全部資料，之後只讀取本機快取，離線也能使用。可查看課表、依學校五分制計算的成績與 GPA、考試日程，以及對照培養方案的學分進度。MyGo 以原生 UI 建置其中的 Windows 與 Linux 桌面版，網頁、油猴腳本、Android 與終端機版則另行開發。",
+		"ja": "ハルビン理工大学の教務システム用デスクトップクライアント。ログイン時にすべてのデータを同期し、その後はローカルキャッシュを読むのでオフラインでも使えます。時間割、大学の5段階制で計算した成績と GPA、試験日程、培養方案に対する単位の進み具合を確認できます。MyGo のネイティブ UI でビルドされるのは Windows・Linux 向けのデスクトップ版で、Web 版、ユーザースクリプト、Android 版、ターミナル版は別の方法で作られています。",
+		"ko": "하얼빈이공대학 학사 시스템용 데스크톱 클라이언트입니다. 로그인할 때 모든 데이터를 한 번에 동기화하고 이후에는 로컬 캐시를 읽어 오프라인에서도 쓸 수 있습니다. 시간표, 학교의 5점제로 계산한 성적과 GPA, 시험 일정, 교육과정 대비 학점 진행 상황을 볼 수 있습니다. MyGo의 네이티브 UI로 빌드하는 것은 Windows·Linux 데스크톱 버전이며, 웹, 유저스크립트, Android, 터미널 버전은 따로 만듭니다."
+	},
+	"icon": {
+		"file": "betterhrbust.webp"
+	},
+	"screenshot": "betterhrbust.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
