@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "inlineexplain",
+	"name": "InlineExplain",
+	"author": "Wake-C",
+	"kind": "web",
+	"platforms": [
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://github.com/Wake-C/inlineExplain",
+	"repo": "Wake-C/inlineExplain",
+	"summary": {
+		"en": "Point at an English word in any macOS app and an LLM explains what it means in context.",
+		"zh-CN": "在任意 macOS 应用中指向英文单词，由大模型结合上下文解释词义。",
+		"zh-TW": "在任何 macOS 應用程式中指向英文單字，由大型語言模型依上下文解釋字義。",
+		"ja": "どの macOS アプリでも、英単語を指すと LLM が文脈に沿って意味を説明。",
+		"ko": "어떤 macOS 앱에서든 영어 단어를 가리키면 LLM이 문맥에 맞춰 뜻을 설명합니다."
+	},
+	"description": {
+		"en": "A macOS menu bar app for macOS 15 and later on Apple Silicon, built with a MyGo web frontend. Point at an English word in a web page, PDF or on-screen subtitle and press Option+S: it reads the word and nearby sentences with a screenshot and local OCR, and a Chat Completions compatible model you configure (DeepSeek by default) explains it in context with phonetics, examples and synonyms.",
+		"zh-CN": "面向 Apple Silicon、macOS 15 及以上的菜单栏应用，基于 MyGo 的 Web 前端构建。在网页、PDF 或屏幕上的字幕里指向英文单词并按 Option+S，它会截屏并在本机 OCR 识别这个词和附近的句子，再交给你配置的兼容 Chat Completions 的模型（默认 DeepSeek）结合语境解释，附上音标、例句和近反义词。",
+		"zh-TW": "適用於 Apple Silicon、macOS 15 以上的選單列 App，以 MyGo 的 Web 前端打造。在網頁、PDF 或畫面上的字幕裡指向英文單字並按 Option+S，它會擷取螢幕並在本機以 OCR 辨識這個字和附近的句子，再交給你設定的相容 Chat Completions 的模型（預設 DeepSeek）依語境解釋，並附上音標、例句和同反義詞。",
+		"ja": "macOS 15 以降・Apple Silicon 向けのメニューバーアプリで、MyGo の Web フロントエンドで作られています。Web ページや PDF、画面上の字幕にある英単語を指して Option+S を押すと、スクリーンショットとローカル OCR で単語と周囲の文を読み取り、自分で設定した Chat Completions 互換のモデル（既定は DeepSeek）が文脈に沿って意味を説明し、発音記号や例文、類義語・対義語も添えます。",
+		"ko": "macOS 15 이상, Apple Silicon용 메뉴 막대 앱으로 MyGo의 웹 프런트엔드로 만들었습니다. 웹 페이지, PDF, 화면의 자막에서 영어 단어를 가리키고 Option+S를 누르면 스크린샷과 로컬 OCR로 단어와 주변 문장을 읽고, 직접 설정한 Chat Completions 호환 모델(기본값 DeepSeek)이 문맥에 맞는 뜻을 발음 기호, 예문, 유의어·반의어와 함께 설명합니다."
+	},
+	"icon": {
+		"file": "inlineexplain.webp"
+	},
+	"screenshot": "inlineexplain.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
