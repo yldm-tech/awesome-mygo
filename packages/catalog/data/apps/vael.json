@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vael",
+	"name": "Vael",
+	"author": "tk103331",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/tk103331/vael",
+	"repo": "tk103331/vael",
+	"summary": {
+		"en": "A native code editor with Git, LSP, debugging and agents that also works over SSH, WSL or Docker.",
+		"zh-CN": "原生代码编辑器，带 Git、LSP、调试与 Agent，支持远程开发。",
+		"zh-TW": "原生程式碼編輯器，帶 Git、LSP、除錯與 Agent，支援遠端開發。",
+		"ja": "Git、LSP、デバッグ、エージェントを備えたネイティブなコードエディター。リモート開発にも対応。",
+		"ko": "Git, LSP, 디버깅, 에이전트를 갖춘 네이티브 코드 편집기. 원격 개발도 지원합니다."
+	},
+	"description": {
+		"en": "A code editor written in Go and drawn with MyGo's native UI. Its headless core runs locally or on a remote machine over SSH, WSL or Docker, so language servers and debuggers run where the project is. It brings Git tools with a commit graph, diffs and conflict resolution, a terminal, LSP and DAP debugging through plugins, and AI agents connected over ACP.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的代码编辑器。无界面的核心可在本地运行，也可经 SSH、WSL 或 Docker 跑在远端，语言服务器和调试器随项目在同一台机器上运行。内置带提交图、差异对比与冲突解决的 Git 工具和终端，可通过插件接入 LSP 与 DAP 调试，并以 ACP 连接 AI Agent。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的程式碼編輯器。無介面的核心可在本機執行，也可經 SSH、WSL 或 Docker 在遠端執行，語言伺服器與除錯器隨專案在同一台機器上運作。內建具備提交圖、差異比對與衝突解決的 Git 工具和終端機，可透過外掛接入 LSP 與 DAP 除錯，並以 ACP 連接 AI Agent。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれたコードエディター。画面を持たないコアはローカルでも、SSH・WSL・Docker 経由でリモートでも動き、言語サーバーやデバッガーはプロジェクトのあるマシンで実行されます。コミットグラフ、差分表示、コンフリクト解消を備えた Git ツールとターミナルを内蔵し、プラグインで LSP と DAP によるデバッグに対応、ACP で AI エージェントともつながります。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 코드 편집기입니다. 화면 없는 코어는 로컬에서도, SSH·WSL·Docker를 거쳐 원격에서도 실행되어 언어 서버와 디버거가 프로젝트가 있는 머신에서 돌아갑니다. 커밋 그래프, diff, 충돌 해결을 갖춘 Git 도구와 터미널을 내장하고, 플러그인으로 LSP와 DAP 디버깅을 지원하며, ACP로 AI 에이전트와 연결됩니다."
+	},
+	"icon": {
+		"file": "vael.webp"
+	},
+	"screenshot": "vael.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
