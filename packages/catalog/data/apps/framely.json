@@ -17,8 +17,8 @@
 		"en": "Native screenshot, annotation, pinning, recording, and offline OCR/table tool.",
 		"zh-CN": "使用原生 UI 的跨平台智能截图、标注、钉图、录屏与离线 OCR/提表格工具。",
 		"zh-TW": "使用原生 UI 的跨平台智慧截圖、標註、釘圖、錄影與離線 OCR/表格擷取工具。",
-		"ja": "ネイティブ UI 製のクロスプラットフォーム対応スクリーンショット・注釈・固定・録画・オフライン OCR／表抽出ツール。",
-		"ko": "네이티브 UI 기반 크로스 플랫폼 스크린샷, 주석, 이미지 고정, 화면 녹화 및 오프라인 OCR/표 추출 도구."
+		"ja": "ネイティブ UI 製のスクリーンショット・注釈・固定・録画・オフライン OCR／表抽出ツール。",
+		"ko": "네이티브 UI 기반 스크린샷, 주석, 이미지 고정, 화면 녹화 및 오프라인 OCR/표 추출 도구."
 	},
 	"description": {
 		"en": "A lightweight tray utility for Windows, Linux and macOS built with Go, MyGo native UI (with optional Liquid Glass surfaces), and a native Rust ONNX runtime. Capture with automatic window/UI region snapping, annotate, crop, beautify, or pin images with opacity and click-through controls; record regions to MP4/GIF (with system and mic audio on Linux), extract text and Excel/CSV/Markdown tables offline, translate locally or via online APIs, and take scrolling screenshots on Windows and Linux.",
