@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "vela",
+	"name": "Vela",
+	"author": "hexbee",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "ai",
+	"url": "https://github.com/hexbee/vela-app",
+	"repo": "hexbee/vela-app",
+	"summary": {
+		"en": "A local-first DeepSeek chat workspace with KaTeX math, Mermaid diagrams and voice input.",
+		"zh-CN": "本地优先的 DeepSeek 桌面对话工作台，支持公式、图表渲染与语音输入。",
+		"zh-TW": "本地優先的 DeepSeek 桌面對話工作台，支援公式、圖表渲染與語音輸入。",
+		"ja": "ローカル優先の DeepSeek 向けデスクトップ AI チャット。数式や図の描画、音声入力に対応。",
+		"ko": "로컬 우선 DeepSeek 데스크톱 AI 채팅 앱. 수식과 다이어그램 렌더링, 음성 입력 지원."
+	},
+	"description": {
+		"en": "A DeepSeek chat workspace for macOS, Windows and Linux, built with MyGo as a web frontend in the system WebView over a pure Go backend. It shows reasoning and web search sources, renders streaming Markdown with KaTeX, Mermaid and code highlighting, and takes files, images and voice input. API keys and chats stay on your machine, with ZIP backups that can also import DeepSeek's own exports.",
+		"zh-CN": "基于 MyGo 构建的 DeepSeek 桌面对话工作台，前端运行在系统原生 WebView 中，后端为纯 Go，支持 macOS、Windows 和 Linux。可展示深度思考过程与联网搜索来源，流式渲染 Markdown、KaTeX 公式、Mermaid 图表和代码高亮，并支持上传文件、图片与语音输入。API Key 与对话都保存在本地，可用 ZIP 备份，也能导入 DeepSeek 导出的历史对话。",
+		"zh-TW": "以 MyGo 打造的 DeepSeek 桌面對話工作台，前端執行於系統原生 WebView，後端為純 Go，支援 macOS、Windows 與 Linux。可呈現深度思考過程與連網搜尋來源，串流渲染 Markdown、KaTeX 公式、Mermaid 圖表與程式碼高亮，並支援上傳檔案、圖片與語音輸入。API Key 與對話都儲存在本機，可用 ZIP 備份，也能匯入 DeepSeek 匯出的歷史對話。",
+		"ja": "MyGo で作られた macOS・Windows・Linux 向けの DeepSeek チャットワークスペース。Web フロントエンドをシステムの WebView で動かし、バックエンドは純粋な Go です。深い思考の過程や Web 検索の出典を表示し、Markdown をストリーミングで描画して KaTeX の数式、Mermaid の図、コードのハイライトに対応します。ファイルや画像のアップロード、音声入力もできます。API キーと会話はローカルに保存され、ZIP でバックアップでき、DeepSeek から書き出した履歴も読み込めます。",
+		"ko": "MyGo로 만든 macOS, Windows, Linux용 DeepSeek 채팅 앱으로, 웹 프런트엔드를 시스템 WebView에서 실행하고 백엔드는 순수 Go입니다. 사고 과정과 웹 검색 출처를 보여 주고, Markdown을 KaTeX 수식, Mermaid 다이어그램, 코드 하이라이트와 함께 스트리밍으로 렌더링하며, 파일 업로드와 음성 입력을 지원합니다. API 키와 대화는 로컬에 저장되고 ZIP으로 백업할 수 있습니다."
+	},
+	"icon": {
+		"file": "vela.webp"
+	},
+	"screenshot": "vela.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
