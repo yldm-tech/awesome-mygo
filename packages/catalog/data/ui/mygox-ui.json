@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygox-ui",
+	"name": "mygox-ui",
+	"author": "margbug01",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "A pure-Go component suite for MyGo's native UI: coss.com/ui primitives with light and dark themes, a node graph canvas like React Flow, animated effects and interactive blocks.",
+		"zh-CN": "面向 MyGo 原生 UI 的纯 Go 组件套件，含 coss.com/ui 的基础组件、浅色和深色主题、类似 React Flow 的节点图画布、动效组件和交互区块。",
+		"zh-TW": "MyGo 原生 UI 的純 Go 元件套件，含 coss.com/ui 的基礎元件、淺色和深色主題、類似 React Flow 的節點圖畫布、動態效果元件和互動區塊。",
+		"ja": "MyGo のネイティブ UI 向けの純 Go コンポーネントスイート。coss.com/ui の基本コンポーネントとライト・ダークのテーマ、React Flow のようなノードグラフキャンバス、アニメーション効果、インタラクティブなブロックを備えます。",
+		"ko": "MyGo 네이티브 UI용 순수 Go 컴포넌트 모음으로, coss.com/ui 기본 컴포넌트와 라이트·다크 테마, React Flow 같은 노드 그래프 캔버스, 애니메이션 효과, 인터랙티브 블록을 제공합니다."
+	},
+	"repo": "margbug01/mygox-ui",
+	"url": "https://github.com/margbug01/mygox-ui",
+	"homepage": "https://margbug01.github.io/mygox-ui/",
+	"screenshot": "mygox-ui.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
