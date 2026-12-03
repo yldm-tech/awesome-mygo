@@ -14,18 +14,18 @@
 	"url": "https://github.com/wildalley/framely",
 	"repo": "wildalley/framely",
 	"summary": {
-		"en": "An open-source screenshot, annotation and image pinning tool with native UI.",
-		"zh-CN": "使用原生 UI 的开源截图、标注与钉图工具。",
-		"zh-TW": "使用原生 UI 的開源截圖、標註與釘圖工具。",
-		"ja": "ネイティブ UI を使ったオープンソースのスクリーンショット・注釈・画像固定ツール。",
-		"ko": "네이티브 UI로 만든 오픈소스 스크린샷, 주석 및 이미지 고정 도구."
+		"en": "Native screenshot, annotation, pinning, recording, and offline OCR/table tool.",
+		"zh-CN": "使用原生 UI 的跨平台智能截图、标注、钉图、录屏与离线 OCR/提表格工具。",
+		"zh-TW": "使用原生 UI 的跨平台智慧截圖、標註、釘圖、錄影與離線 OCR/表格擷取工具。",
+		"ja": "ネイティブ UI 製のクロスプラットフォーム対応スクリーンショット・注釈・固定・録画・オフライン OCR／表抽出ツール。",
+		"ko": "네이티브 UI 기반 크로스 플랫폼 스크린샷, 주석, 이미지 고정, 화면 녹화 및 오프라인 OCR/표 추출 도구."
 	},
 	"description": {
-		"en": "A tray app for Windows, Linux and macOS, built with Go and MyGo native UI. Capture and adjust a region, annotate it, copy or save it, or pin the image above other windows. It also records silent video, recognizes Chinese and English text offline, and translates text with optional offline models or your own online service keys. Scrolling screenshots are supported on Windows and Linux.",
-		"zh-CN": "使用 Go 和 MyGo 原生 UI 构建的 Windows、Linux 与 macOS 托盘工具。框选并调整截图区域，标注、复制、保存或将图片钉在其他窗口上方；还支持无声录屏、离线中英文取字，以及通过可选离线模型或自备在线服务密钥翻译文字。Windows 与 Linux 支持长截图。",
-		"zh-TW": "使用 Go 和 MyGo 原生 UI 建構的 Windows、Linux 與 macOS 系統匣工具。框選並調整截圖區域，標註、複製、儲存或將圖片釘在其他視窗上方；也支援無聲螢幕錄影、離線中英文文字辨識，以及透過選用的離線模型或自備線上服務金鑰翻譯文字。Windows 與 Linux 支援捲動截圖。",
-		"ja": "Go と MyGo のネイティブ UI で作られた Windows・Linux・macOS 用の常駐アプリ。範囲を選択・調整して撮影し、注釈、コピー、保存、画像の最前面固定ができます。音声なしの画面録画、中国語・英語のオフライン文字認識、任意のオフラインモデルや自分のオンラインサービスキーによる翻訳にも対応。スクロール撮影は Windows と Linux で利用できます。",
-		"ko": "Go와 MyGo 네이티브 UI로 만든 Windows, Linux, macOS용 트레이 앱입니다. 영역을 선택하고 조정해 캡처한 뒤 주석을 달거나 복사, 저장하고 이미지를 다른 창 위에 고정할 수 있습니다. 무음 화면 녹화, 오프라인 중국어·영어 문자 인식, 선택적으로 설치하는 오프라인 모델 또는 개인 온라인 서비스 키를 이용한 번역도 지원합니다. 스크롤 캡처는 Windows와 Linux에서 사용할 수 있습니다."
+		"en": "A lightweight tray utility for Windows, Linux and macOS built with Go, MyGo native UI (with optional Liquid Glass surfaces), and a native Rust ONNX runtime. Capture with automatic window/UI region snapping, annotate, crop, beautify, or pin images with opacity and click-through controls; record regions to MP4/GIF (with system and mic audio on Linux), extract text and Excel/CSV/Markdown tables offline, translate locally or via online APIs, and take scrolling screenshots on Windows and Linux.",
+		"zh-CN": "基于 Go、MyGo 原生 UI（支持可选液态玻璃质感）与 Rust 原生 ONNX 推理引擎构建的 Windows、Linux 与 macOS 托盘工具。支持悬停自动识别窗口与 UI 区域、标注/二次裁剪/美化导出以及可调透明度与鼠标穿透的无边框钉图；内置区域录屏与 GIF 剪辑（Linux 支持系统声与麦克风）、离线中英文取字与表格导出 Excel/CSV/Markdown、离线或在线翻译，以及 Windows 与 Linux 滚动长截图。",
+		"zh-TW": "以 Go、MyGo 原生 UI（支援可選液態玻璃質感）與 Rust 原生 ONNX 推論引擎打造的 Windows、Linux 與 macOS 系統匣工具。支援懸停自動辨識視窗與 UI 區域、標註／二次裁切／美化匯出，以及可調不透明度與滑鼠穿透的無邊框釘圖；內建區域錄影與 GIF 剪輯（Linux 支援系統音與麥克風）、離線中英文辨識與表格匯出 Excel/CSV/Markdown、離線或線上翻譯，以及 Windows 與 Linux 捲動長截圖。",
+		"ja": "Go と MyGo のネイティブ UI（リキッドガラス質感対応）、Rust 製ネイティブ ONNX ランタイムで構築された Windows・Linux・macOS 向け常駐ツール。ウィンドウ／UI 領域の自動スナップ、注釈・切り抜き・美化エクスポート、透明度調整やクリックスルー対応のピン留めに加え、範囲録画と GIF 書き出し（Linux はシステム音声・マイク対応）、オフライン中英 OCR と表の Excel/CSV/Markdown 出力、オフライン／オンライン翻訳、Windows・Linux 向けスクロール撮影に対応します。",
+		"ko": "Go와 MyGo 네이티브 UI(선택형 리퀴드 글래스 지원), 네이티브 Rust ONNX 런타임으로 만든 Windows·Linux·macOS 트레이 앱입니다. 창·UI 영역 자동 스냅 캡처, 주석·자르기·미화 내보내기, 투명도 조절 및 클릭 통과를 지원하는 테두리 없는 핀 고정은 물론, 영역 MP4/GIF 녹화(Linux 시스템·마이크 오디오 지원), 오프라인 중영문 OCR 및 표 Excel/CSV/Markdown 내보내기, 오프라인·온라인 번역, Windows·Linux 스크롤 캡처를 제공합니다."
 	},
 	"screenshot": "framely.webp",
 	"icon": {
