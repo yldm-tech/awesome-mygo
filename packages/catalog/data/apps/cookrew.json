@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "cookrew",
+	"name": "Cookrew",
+	"author": "cookrew",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://cookrew.dev",
+	"repo": "cookrew/cookrew-app",
+	"summary": {
+		"en": "A desktop workspace for a crew of AI coding agents, with their terminals, notes and browsers.",
+		"zh-CN": "在本机运行一组 AI 编程代理的桌面工作区，附带终端、笔记和浏览器。",
+		"zh-TW": "在本機執行一組 AI 程式設計代理的桌面工作區，附帶終端機、筆記和瀏覽器。",
+		"ja": "AI コーディングエージェントのチームを動かすデスクトップ作業場。ターミナル、ノート、ブラウザー付き。",
+		"ko": "AI 코딩 에이전트 팀을 돌리는 데스크톱 작업 공간. 터미널, 노트, 브라우저 포함."
+	},
+	"description": {
+		"en": "A workspace for running Claude Code, Codex, OpenCode or Pi agents on your own machine. One zoom view goes from your devices down to a single agent's terminal, beside notes and browser cards, a phone reaches the same crew, and agents talk to each other through a cookrew CLI. This entry is the native port drawn with MyGo's native UI; the released macOS and Windows app is built with Electron.",
+		"zh-CN": "在本机运行 Claude Code、Codex、OpenCode 或 Pi 代理的工作区。一个缩放视图从设备一路深入到单个代理的终端，旁边是笔记和浏览器卡片；手机也能访问同一组代理，代理之间通过 cookrew 命令行互相沟通。本条目是用 MyGo 原生 UI 绘制的原生移植版，已发布的 macOS 与 Windows 版本由 Electron 构建。",
+		"zh-TW": "在本機執行 Claude Code、Codex、OpenCode 或 Pi 代理的工作區。一個縮放視圖從裝置一路深入到單一代理的終端機，旁邊是筆記和瀏覽器卡片；手機也能連上同一組代理，代理之間透過 cookrew 命令列互相溝通。本條目是以 MyGo 原生 UI 繪製的原生移植版，已發布的 macOS 與 Windows 版本由 Electron 建置。",
+		"ja": "Claude Code、Codex、OpenCode、Pi のエージェントを自分のマシンで動かすための作業場です。ひとつのズームビューでデバイスから個々のエージェントのターミナルまで降りていけ、横にはノートやブラウザーのカードが並びます。スマートフォンからも同じチームに入れ、エージェント同士は cookrew CLI でやり取りします。この項目は MyGo のネイティブ UI で描かれたネイティブ移植版で、配布中の macOS・Windows 版は Electron で作られています。",
+		"ko": "Claude Code, Codex, OpenCode, Pi 에이전트를 내 컴퓨터에서 돌리는 작업 공간입니다. 줌 뷰 하나로 기기에서 개별 에이전트의 터미널까지 들어가고, 옆에는 노트와 브라우저 카드가 놓입니다. 휴대폰에서도 같은 팀에 접속할 수 있고, 에이전트끼리는 cookrew CLI로 대화합니다. 이 항목은 MyGo의 네이티브 UI로 그린 네이티브 이식판이며, 배포 중인 macOS·Windows 앱은 Electron으로 만들어졌습니다."
+	},
+	"icon": {
+		"file": "cookrew.webp"
+	},
+	"screenshot": "cookrew.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
