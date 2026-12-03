@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "myclash",
+	"name": "myclash",
+	"author": "zcg",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/zcg/myclash",
+	"repo": "zcg/myclash",
+	"summary": {
+		"en": "A native mihomo proxy client: subscriptions, node switching, rules, TUN mode and system proxy.",
+		"zh-CN": "原生 mihomo 代理客户端：订阅、节点切换、规则、TUN 模式与系统代理。",
+		"zh-TW": "原生 mihomo 代理用戶端：訂閱、節點切換、規則、TUN 模式與系統代理。",
+		"ja": "ネイティブな mihomo クライアント。購読、ノード切替、ルール、TUN、システムプロキシを扱う。",
+		"ko": "네이티브 mihomo 프록시 클라이언트. 구독, 노드 전환, 규칙, TUN, 시스템 프록시 지원."
+	},
+	"description": {
+		"en": "A desktop client for the mihomo proxy core, drawn with MyGo's native UI, with the core embedded in the app and no Electron or WebView. It imports subscriptions and local mihomo YAML, switches and tests nodes, and offers rule, global and direct modes, TUN and a system proxy with PAC. It is developed and tested on Windows; the macOS and Linux builds are largely untested.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 mihomo 桌面代理客户端，内核直接嵌入应用，没有 Electron，也没有 WebView。可导入订阅或本地 mihomo YAML，切换节点并测试延迟，支持规则、全局、直连三种模式，以及 TUN 和带 PAC 的系统代理。作者在 Windows 上开发和实机测试，macOS 与 Linux 版本基本未经实机验证。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的 mihomo 桌面代理用戶端，核心直接內嵌於應用程式，沒有 Electron，也沒有 WebView。可匯入訂閱或本機 mihomo YAML，切換節點並測試延遲，支援規則、全域、直連三種模式，以及 TUN 和支援 PAC 的系統代理。作者在 Windows 上開發與實機測試，macOS 與 Linux 版本大多未經實機驗證。",
+		"ja": "MyGo のネイティブ UI で描かれた mihomo のデスクトップ用プロキシクライアント。コアをアプリに組み込み、Electron も WebView も使いません。購読やローカルの mihomo YAML を読み込み、ノードの切り替えと遅延テスト、ルール・グローバル・ダイレクトの各モード、TUN、PAC 付きのシステムプロキシを扱えます。開発と実機テストは Windows で行われ、macOS と Linux 版はほぼ未検証です。",
+		"ko": "MyGo의 네이티브 UI로 그린 mihomo 데스크톱 프록시 클라이언트로, 코어를 앱에 내장해 Electron도 WebView도 쓰지 않습니다. 구독이나 로컬 mihomo YAML을 불러와 노드를 전환하고 지연을 측정하며, 규칙·글로벌·직접 모드, TUN, PAC를 지원하는 시스템 프록시를 제공합니다. Windows에서 개발하고 실제로 테스트하며, macOS와 Linux 빌드는 거의 검증되지 않았습니다."
+	},
+	"icon": {
+		"file": "myclash.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "myclash.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
