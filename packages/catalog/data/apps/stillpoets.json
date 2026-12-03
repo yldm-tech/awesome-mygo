@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "stillpoets",
+	"name": "StillPoets",
+	"author": "sounfury",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/sounfury/StillPoets",
+	"repo": "sounfury/StillPoets",
+	"summary": {
+		"en": "Private poetry reader for iPhone and Android: EPUB collections, home screen widgets, WebDAV sync.",
+		"zh-CN": "私人手机诗集阅读器：导入 EPUB 诗集，桌面诗笺小组件，WebDAV 同步。",
+		"zh-TW": "私人手機詩集閱讀器：匯入 EPUB 詩集，桌面詩箋小工具，WebDAV 同步。",
+		"ja": "スマホ向けの個人用詩集リーダー。EPUB 詩集の取り込み、ホーム画面ウィジェット、WebDAV 同期。",
+		"ko": "휴대폰용 개인 시집 리더. EPUB 시집 가져오기, 홈 화면 위젯, WebDAV 동기화."
+	},
+	"description": {
+		"en": "A private poetry reader for iPhone and Android, built with Go and MyGo's native UI. It imports your own EPUB collections, keeps the lines you pick in a separate quote library, shows lines on home screen widgets and syncs everything through any WebDAV drive. MyGo builds only the mobile app; the library manager for computers is a separate Tampermonkey userscript.",
+		"zh-CN": "面向 iPhone 与 Android 的私人诗集阅读器，用 Go 和 MyGo 原生 UI 构建。可导入自己的 EPUB 诗集，把喜欢的诗句收进独立的散页库，在桌面小组件上展示诗句，并通过任意 WebDAV 网盘同步。MyGo 只构建手机端，电脑上的书库管理是另行编写的油猴脚本。",
+		"zh-TW": "適用於 iPhone 與 Android 的私人詩集閱讀器，以 Go 和 MyGo 原生 UI 打造。可匯入自己的 EPUB 詩集，把喜歡的詩句收進獨立的散頁庫，在桌面小工具上顯示詩句，並透過任何 WebDAV 雲端硬碟同步。MyGo 只建置手機版，電腦上的書庫管理是另外撰寫的油猴腳本。",
+		"ja": "iPhone と Android 向けの個人用詩集リーダーで、Go と MyGo のネイティブ UI で作られています。手持ちの EPUB 詩集を取り込み、気に入った詩句を独立した抜き書き帳に集め、ホーム画面のウィジェットに詩句を表示し、任意の WebDAV ストレージで同期します。MyGo がビルドするのはモバイルアプリだけで、パソコン用の書庫管理は別に作られた Tampermonkey ユーザースクリプトです。",
+		"ko": "iPhone과 Android용 개인 시집 리더로, Go와 MyGo의 네이티브 UI로 만들었습니다. 직접 준비한 EPUB 시집을 가져오고, 마음에 드는 구절을 별도의 발췌 모음에 모으며, 홈 화면 위젯에 구절을 띄우고, 어떤 WebDAV 저장소로든 동기화합니다. MyGo는 모바일 앱만 빌드하며, 컴퓨터용 서재 관리 도구는 따로 만든 Tampermonkey 사용자 스크립트입니다."
+	},
+	"icon": {
+		"file": "stillpoets.webp"
+	},
+	"screenshot": "stillpoets.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
