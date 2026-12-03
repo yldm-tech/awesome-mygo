@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "stopthat",
+	"name": "StopThat",
+	"author": "hehehai",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/hehehai/stopthat",
+	"repo": "hehehai/stopthat",
+	"summary": {
+		"en": "Blocks chosen apps from the network via the system firewall, with an Adobe preset, CLI and MCP.",
+		"zh-CN": "通过系统防火墙阻止指定应用联网，内置 Adobe 套件预设，支持 CLI 与 MCP。",
+		"zh-TW": "透過系統防火牆阻止指定程式連網，內建 Adobe 套件預設，支援 CLI 與 MCP。",
+		"ja": "システムのファイアウォールでアプリの通信を遮断。Adobe 向けプリセット、CLI、MCP に対応。",
+		"ko": "시스템 방화벽으로 앱의 인터넷 접속을 차단. Adobe 프리셋, CLI, MCP 지원."
+	},
+	"description": {
+		"en": "A Windows and macOS app drawn with MyGo's native UI that writes firewall rules, all prefixed StopThat and undone in one click, to cut chosen apps off the network. An Adobe preset also catches the suite's background services, and a check-up finds security software or proxies that get in the way. On macOS it blocks inbound traffic only. A CLI and an MCP server are included.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 与 macOS 应用，通过写入系统防火墙规则阻止指定应用联网，规则统一带 StopThat 前缀，可一键还原。Adobe 预设会连同后台组件一并扫描，网络体检可排查火绒、360 等安全软件接管或系统代理造成的失效。macOS 上只能拦截入站连接。另附 CLI 与 MCP 服务。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 與 macOS 應用程式，透過寫入系統防火牆規則阻止指定程式連網，規則一律帶有 StopThat 前綴，可一鍵還原。Adobe 預設會連同背景元件一併掃描，網路健檢可排查火絨、360 等安全軟體接管或系統代理造成的失效。macOS 上只能攔截傳入連線。另附 CLI 與 MCP 服務。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows・macOS 向けアプリ。システムのファイアウォールに規則を書き込んで、指定したアプリの通信を遮断します。規則にはすべて StopThat の接頭辞が付き、ワンクリックで元に戻せます。Adobe 用プリセットはバックグラウンドのコンポーネントもまとめて検出し、診断ページではセキュリティソフトやシステムプロキシによる干渉を調べられます。macOS で遮断できるのは受信のみです。CLI と MCP サーバーも付属します。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows·macOS 앱으로, 시스템 방화벽 규칙을 만들어 지정한 앱의 네트워크 접속을 막습니다. 모든 규칙에 StopThat 접두사가 붙어 클릭 한 번으로 되돌릴 수 있습니다. Adobe 프리셋은 백그라운드 구성 요소까지 함께 찾고, 진단 페이지에서는 보안 프로그램이나 시스템 프록시의 간섭을 확인합니다. macOS에서는 수신 연결만 차단합니다. CLI와 MCP 서버도 함께 제공합니다."
+	},
+	"icon": {
+		"file": "stopthat.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "stopthat.webp",
+	"added": "2026-12-03T02:41:16Z"
+}
