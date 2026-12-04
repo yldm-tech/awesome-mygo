@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "hugescm",
+	"name": "HugeSCM",
+	"author": "antgroup",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/antgroup/hugescm",
+	"repo": "antgroup/hugescm",
+	"summary": {
+		"en": "Crane, a native desktop client for HugeSCM, a version control system for huge repositories.",
+		"zh-CN": "Crane：面向超大仓库的版本控制系统 HugeSCM 的原生桌面客户端。",
+		"zh-TW": "Crane：針對超大型儲存庫的版本控制系統 HugeSCM 原生桌面用戶端。",
+		"ja": "Crane：巨大リポジトリ向け VCS、HugeSCM のネイティブデスクトップクライアント。",
+		"ko": "Crane: 초대형 저장소용 버전 관리 시스템 HugeSCM의 네이티브 데스크톱 클라이언트."
+	},
+	"description": {
+		"en": "HugeSCM (codename zeta) is a centralized version control system for very large repositories, such as AI models, game assets and monorepos. It keeps metadata in a database and file content in object storage, and splits big binary files into fragments. This entry is Crane, its desktop client drawn with MyGo's native UI; the zeta command line, which works much like Git, is built separately.",
+		"zh-CN": "HugeSCM（代号 zeta）是面向超大仓库的集中式版本控制系统，适合 AI 模型、游戏资源和 monorepo 等场景：元数据存放在数据库中，文件内容存放在对象存储中，大型二进制文件则切成分片处理。本条目是它的桌面客户端 Crane，由 MyGo 原生 UI 绘制；用法接近 Git 的 zeta 命令行工具另行构建。",
+		"zh-TW": "HugeSCM（代號 zeta）是針對超大型儲存庫的集中式版本控制系統，適合 AI 模型、遊戲素材和 monorepo 等情境：中繼資料存放在資料庫，檔案內容存放在物件儲存，大型二進位檔則切成片段處理。本條目是它的桌面用戶端 Crane，由 MyGo 原生 UI 繪製；用法接近 Git 的 zeta 命令列工具另行建置。",
+		"ja": "HugeSCM（コードネーム zeta）は、AI モデルやゲームのアセット、モノレポのような巨大なリポジトリ向けの集中型バージョン管理システムです。メタデータはデータベースに、ファイルの中身はオブジェクトストレージに置き、大きなバイナリファイルはフラグメントに分けて扱います。この項目はそのデスクトップクライアント Crane で、MyGo のネイティブ UI で描かれています。Git に近い使い方の zeta コマンドラインは別に作られています。",
+		"ko": "HugeSCM(코드명 zeta)은 AI 모델, 게임 에셋, 모노레포처럼 아주 큰 저장소를 위한 중앙 집중형 버전 관리 시스템입니다. 메타데이터는 데이터베이스에, 파일 내용은 오브젝트 스토리지에 두고, 큰 바이너리 파일은 프래그먼트로 나눠 다룹니다. 이 항목은 MyGo의 네이티브 UI로 그린 데스크톱 클라이언트 Crane이며, Git과 비슷하게 쓰는 zeta 명령줄 도구는 따로 만들어집니다."
+	},
+	"icon": {
+		"file": "hugescm.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "hugescm.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
