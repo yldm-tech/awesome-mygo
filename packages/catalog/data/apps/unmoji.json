@@ -1,7 +1,7 @@
 {
 	"$schema": "../schema/app.schema.json",
 	"slug": "unmoji",
-	"name": "unmoji",
+	"name": "Unmoji",
 	"author": "wukgdu",
 	"kind": "native",
 	"platforms": [
@@ -13,10 +13,22 @@
 	"url": "https://github.com/wukgdu/unmoji",
 	"repo": "wukgdu/unmoji",
 	"summary": {
-		"en": "自动识别压缩包文件名编码，预览后安全解压。把乱码文件名恢复成它本来的样子。"
+		"en": "Repairs garbled file names in archives: detects the encoding, previews, then extracts safely.",
+		"zh-CN": "自动识别压缩包文件名编码，预览修复后的名字，再安全解压。",
+		"zh-TW": "自動辨識壓縮檔檔名編碼，預覽修正後的名稱，再安全解壓縮。",
+		"ja": "圧縮ファイルの文字化けしたファイル名をエンコーディング自動判別で直し、プレビュー後に安全に展開。",
+		"ko": "압축 파일의 깨진 파일 이름을 인코딩 자동 감지로 바로잡고, 미리 본 뒤 안전하게 풉니다."
 	},
 	"description": {
-		"en": "自动识别压缩包文件名编码，预览后安全解压。把乱码文件名恢复成它本来的样子。"
+		"en": "An extractor that repairs archive file names garbled by the wrong encoding, drawn with MyGo's native UI and no web view. It detects the source encoding with its top five candidates, previews the repaired names, and extracts them with modification times, permissions and symlinks kept. It opens ZIP, TAR, TAR.GZ, GZ, RAR and 7Z, including encrypted ones, and works fully offline.",
+		"zh-CN": "修复压缩包中因编码错误而乱码的文件名，用 MyGo 原生 UI 绘制，没有 WebView。它会自动检测源编码并给出前五个候选，预览修复后的名字，再解压并保留修改时间、权限和符号链接。支持 ZIP、TAR、TAR.GZ、GZ、RAR 和 7Z，包括加密压缩包，完全离线运行。",
+		"zh-TW": "修正壓縮檔中因編碼錯誤而亂碼的檔名，以 MyGo 原生 UI 繪製，沒有 WebView。它會自動偵測來源編碼並列出前五名候選，預覽修正後的檔名，再解壓縮並保留修改時間、權限與符號連結。支援 ZIP、TAR、TAR.GZ、GZ、RAR 與 7Z，包括加密壓縮檔，完全離線執行。",
+		"ja": "エンコーディングの誤りで文字化けした圧縮ファイル内のファイル名を直して展開するツール。MyGo のネイティブ UI で描かれ、WebView は使いません。元のエンコーディングを上位 5 候補つきで自動判別し、修正後の名前をプレビューしてから、更新日時・権限・シンボリックリンクを保ったまま展開します。ZIP、TAR、TAR.GZ、GZ、RAR、7Z に対応し、暗号化されたアーカイブも扱え、完全にオフラインで動作します。",
+		"ko": "인코딩 오류로 깨진 압축 파일 속 파일 이름을 바로잡아 푸는 도구로, MyGo 네이티브 UI로 그려 WebView가 없습니다. 원래 인코딩을 상위 5개 후보와 함께 자동 감지하고, 고친 이름을 미리 보여 준 뒤 수정 시간, 권한, 심볼릭 링크를 유지한 채 풉니다. ZIP, TAR, TAR.GZ, GZ, RAR, 7Z를 지원하고 암호화된 압축 파일도 열며, 완전히 오프라인으로 동작합니다."
 	},
+	"icon": {
+		"file": "unmoji.webp"
+	},
+	"screenshot": "unmoji.webp",
 	"added": "2026-12-04T13:56:56Z"
 }
