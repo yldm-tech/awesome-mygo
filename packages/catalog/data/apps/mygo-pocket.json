@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mygo-pocket",
+	"name": "mygo-pocket",
+	"author": "nimrc",
+	"kind": "native",
+	"platforms": [
+		"linux"
+	],
+	"group": "game",
+	"url": "https://github.com/nimrc/mygo-pocket",
+	"repo": "nimrc/mygo-pocket",
+	"summary": {
+		"en": "Replaces EmulationStation on ROCKNIX handhelds with a fullscreen launcher for games and MyGo apps.",
+		"zh-CN": "ROCKNIX 掌机的全屏启动器，取代 EmulationStation。",
+		"zh-TW": "ROCKNIX 掌機的全螢幕啟動器，取代 EmulationStation。",
+		"ja": "ROCKNIX 携帯機向けのフルスクリーンランチャー。EmulationStation を置き換えます。",
+		"ko": "EmulationStation을 대체하는 ROCKNIX 휴대용 게임기용 전체 화면 런처."
+	},
+	"description": {
+		"en": "A launcher for ROCKNIX handhelds that replaces EmulationStation with a fullscreen MyGo native UI in its own sway session, developed on a Retroid Pocket Flip 2. Games, RetroArch titles and MyGo apps are cards read from directories with a pocket.json, and its settings cover Wi-Fi, Bluetooth, local netplay, brightness, stick lights and governors. It works with a gamepad or touch.",
+		"zh-CN": "为 ROCKNIX 掌机打造的启动器，在独立的 sway 会话中以 MyGo 原生 UI 全屏运行，取代 EmulationStation。游戏、RetroArch 游戏和 MyGo 应用都是从目录读取的卡片；设置涵盖 Wi-Fi、蓝牙、本地联机、亮度、摇杆灯以及 CPU 与 GPU 调度策略，可用手柄或触摸操作。",
+		"zh-TW": "為 ROCKNIX 掌機打造的啟動器，在獨立的 sway 工作階段中以 MyGo 原生 UI 全螢幕執行，取代 EmulationStation。遊戲、RetroArch 遊戲與 MyGo 應用程式都是從資料夾讀取的卡片；設定涵蓋 Wi-Fi、藍牙、本機連線對戰、亮度、搖桿燈與 CPU、GPU 調速策略，可用手把或觸控操作。",
+		"ja": "ROCKNIX を動かす携帯ゲーム機向けのランチャーで、専用の sway セッションで MyGo のネイティブ UI をフルスクリーン表示し、EmulationStation を置き換えます。ゲーム、RetroArch のタイトル、MyGo アプリはディレクトリから読み込むカードになり、設定では Wi-Fi、Bluetooth、ローカル対戦、明るさ、スティックのライト、CPU と GPU のガバナーを扱えます。ゲームパッドとタッチで操作できます。",
+		"ko": "ROCKNIX를 쓰는 휴대용 게임기용 런처로, EmulationStation 대신 별도의 sway 세션에서 MyGo의 네이티브 UI를 전체 화면으로 띄웁니다. Retroid Pocket Flip 2에서 개발되었습니다. 게임, RetroArch 타이틀, MyGo 앱은 pocket.json이 있는 디렉터리에서 읽어 오는 카드가 되며, 설정에서는 Wi-Fi, 블루투스, 로컬 넷플레이, 밝기, 스틱 조명, CPU·GPU 거버너를 다룹니다. 게임패드와 터치로 조작합니다."
+	},
+	"icon": {
+		"file": "mygo-pocket.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "mygo-pocket.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
