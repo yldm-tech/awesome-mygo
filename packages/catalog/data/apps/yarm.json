@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "yarm",
+	"name": "YARM",
+	"author": "secato",
+	"kind": "native",
+	"platforms": [
+		"linux"
+	],
+	"group": "game",
+	"url": "https://github.com/secato/yarm",
+	"repo": "secato/yarm",
+	"summary": {
+		"en": "Installs ReShade, shader packs and add-ons into your Linux games, and removes them cleanly.",
+		"zh-CN": "为 Linux 上的游戏安装 ReShade、着色器包和插件，也能干净卸载。",
+		"zh-TW": "為 Linux 上的遊戲安裝 ReShade、著色器包和外掛，也能完整移除。",
+		"ja": "Linux のゲームに ReShade、シェーダーパック、アドオンを入れ、元どおりに外せるツール。",
+		"ko": "Linux 게임에 ReShade, 셰이더 팩, 애드온을 설치하고 깔끔하게 제거합니다."
+	},
+	"description": {
+		"en": "A ReShade manager for Linux, drawn with MyGo's native UI. It finds your Steam, GOG, Epic and Battle.net games, picks the right ReShade build and proxy DLL from each game's executable, and shows what will be written and replaced before it installs shader packs and add-ons. It remembers every file it writes, so uninstalling gives the game folder back exactly as it was.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Linux ReShade 管理器。它会找出 Steam、GOG、Epic 和 Battle.net 上的游戏，根据游戏的可执行文件选择合适的 ReShade 版本和代理 DLL，并在安装着色器包和插件之前列出将要写入和替换的文件。它记得自己写入的每个文件，卸载后游戏文件夹会恢复原样。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Linux ReShade 管理工具。它會找出 Steam、GOG、Epic 和 Battle.net 上的遊戲，依遊戲的執行檔選擇合適的 ReShade 版本和代理 DLL，並在安裝著色器包和外掛之前列出將要寫入和取代的檔案。它記得自己寫入的每個檔案，解除安裝後遊戲資料夾會恢復原狀。",
+		"ja": "MyGo のネイティブ UI で描かれた Linux 向けの ReShade マネージャー。Steam・GOG・Epic・Battle.net のゲームを見つけ、ゲームの実行ファイルから合う ReShade のビルドとプロキシ DLL を選び、シェーダーパックやアドオンを入れる前に、書き込むファイルと置き換えるファイルを示します。書き込んだファイルはすべて記録しているので、アンインストールすればゲームフォルダーは元どおりに戻ります。",
+		"ko": "MyGo의 네이티브 UI로 그린 Linux용 ReShade 관리자입니다. Steam, GOG, Epic, Battle.net 게임을 찾아 게임 실행 파일에 맞는 ReShade 빌드와 프록시 DLL을 고르고, 셰이더 팩과 애드온을 설치하기 전에 쓰고 바꿀 파일을 미리 보여 줍니다. 쓴 파일을 모두 기억하므로 제거하면 게임 폴더가 원래 상태로 돌아갑니다."
+	},
+	"icon": {
+		"file": "yarm.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "yarm.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
