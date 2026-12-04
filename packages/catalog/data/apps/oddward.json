@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "oddward",
+	"name": "Oddward",
+	"author": "nerv-base",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "game",
+	"url": "https://github.com/nerv-base/Oddward",
+	"repo": "nerv-base/Oddward",
+	"summary": {
+		"en": "Unofficial Windows launcher for Neverness to Everness: installs, updates and starts the game.",
+		"zh-CN": "《异环》国服的非官方 Windows 启动器：下载、更新、启动游戏，管理抽卡记录。",
+		"zh-TW": "《異環》國服的非官方 Windows 啟動器：下載、更新、啟動遊戲，管理抽卡紀錄。",
+		"ja": "『異環』中国版向けの非公式 Windows ランチャー。ゲームのインストール、更新、起動とガチャ記録の管理。",
+		"ko": "이환 중국 서버용 비공식 Windows 런처. 게임 설치, 업데이트, 실행과 가챠 기록 관리."
+	},
+	"description": {
+		"en": "An unofficial launcher for the China-server release of Neverness to Everness on Windows 10 and 11, written in Go with MyGo's native UI. It installs, verifies and updates the game without the official launcher, keeps saved accounts, and, once linked to Tajiduo, syncs gacha records, runs daily check-ins and shows game data. A built-in gallery manages in-game photos and videos.",
+		"zh-CN": "面向《异环》国服官方渠道的 Windows 10/11 非官方启动器，用 Go 和 MyGo 原生 UI 编写。无需官方启动器即可下载、校验和更新游戏，并在本机保存常用账号；关联塔吉多后可同步抽卡记录、签到并查看游戏数据。内置的海特洛相册用于管理游戏内照片和录像。",
+		"zh-TW": "面向《異環》國服官方渠道的 Windows 10/11 非官方啟動器，以 Go 和 MyGo 原生 UI 撰寫。不需官方啟動器即可下載、校驗和更新遊戲，並在本機保存常用帳號；連結塔吉多後可同步抽卡紀錄、簽到並查看遊戲資料。內建相簿可管理遊戲內的照片和錄影。",
+		"ja": "『異環』中国版の公式チャネル向けに作られた、Windows 10/11 用の非公式ランチャー。Go と MyGo のネイティブ UI で書かれています。公式ランチャーなしでゲームのダウンロード、検証、更新ができ、よく使うアカウントを端末に保存できます。塔吉多と連携すればガチャ記録の同期、チェックイン、ゲームデータの確認もでき、ゲーム内の写真や録画を管理するアルバムも備えています。",
+		"ko": "『이환』 중국 서버 공식 채널용 Windows 10/11 비공식 런처로, Go와 MyGo의 네이티브 UI로 작성했습니다. 공식 런처 없이 게임을 내려받고 검증하고 업데이트하며, 자주 쓰는 계정을 기기에 저장합니다. 塔吉多와 연동하면 가챠 기록 동기화, 출석 체크, 게임 데이터 확인이 가능하고, 게임 내 사진과 녹화를 관리하는 앨범도 들어 있습니다."
+	},
+	"icon": {
+		"file": "oddward.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "oddward.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
