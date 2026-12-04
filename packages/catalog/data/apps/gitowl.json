@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "gitowl",
+	"name": "GitOwl",
+	"author": "S0z1e",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/S0z1e/GitOwl",
+	"repo": "S0z1e/GitOwl",
+	"summary": {
+		"en": "A native macOS Git client for reviewing changes and history, staging hunks and managing branches.",
+		"zh-CN": "原生 macOS Git 客户端，用来查看改动与历史、暂存单个差异块、管理分支。",
+		"zh-TW": "原生 macOS Git 用戶端，可檢視變更與歷史、暫存單一區塊、管理分支。",
+		"ja": "macOS 向け Git クライアント。変更と履歴の確認、ハンク単位のステージ、ブランチ管理に。",
+		"ko": "네이티브 macOS Git 클라이언트. 변경과 기록 확인, 헝크 단위 스테이징, 브랜치 관리."
+	},
+	"description": {
+		"en": "A macOS Git client written in Go with MyGo's native UI and no web view, running the system git for every read and change. It stages whole files or single hunks, browses history with a graph and search, manages branches, worktrees, tags and stash, syncs with remotes, and can draft commit messages with any OpenAI-compatible service, local ones included. It cannot clone or resolve conflicts.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 macOS Git 客户端，没有 Web 视图，所有读取和修改都通过系统的 git 完成。可以按整个文件或单个差异块暂存，借助图形和搜索浏览历史，管理分支、工作树、标签与储藏，并与远程同步；还能用任意 OpenAI 兼容服务（包括本地服务）生成提交信息草稿。不支持克隆，也不能解决冲突。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 macOS Git 用戶端，沒有 Web 視圖，所有讀取與修改都透過系統的 git 完成。可依整個檔案或單一差異區塊暫存，藉由圖形與搜尋瀏覽歷史，管理分支、工作樹、標籤與暫存區，並與遠端同步；也能用任何 OpenAI 相容服務（包括本機服務）產生提交訊息草稿。不支援複製儲存庫，也無法解決衝突。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた macOS 用 Git クライアント。Web ビューはなく、読み取りも変更もすべてシステムの git で行います。ファイル単位でもハンク単位でもステージでき、グラフと検索で履歴をたどり、ブランチ、ワークツリー、タグ、スタッシュの管理とリモートとの同期ができます。コミットメッセージの下書きは、ローカルのものを含む OpenAI 互換サービスで生成できます。クローンとコンフリクトの解決はできません。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS용 Git 클라이언트로, 웹 뷰 없이 모든 읽기와 변경을 시스템의 git으로 처리합니다. 파일 전체나 헝크 하나 단위로 스테이징하고, 그래프와 검색으로 기록을 살펴보며, 브랜치, 워크트리, 태그, 스태시를 관리하고 원격과 동기화합니다. 로컬 서비스를 포함한 OpenAI 호환 서비스로 커밋 메시지 초안도 만들 수 있습니다. 클론과 충돌 해결은 지원하지 않습니다."
+	},
+	"icon": {
+		"file": "gitowl.webp"
+	},
+	"screenshot": "gitowl.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
