@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "agentlens",
+	"name": "AgentLens",
+	"author": "amlun",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://agentlens.amlun.com",
+	"repo": "amlun/agentlens",
+	"summary": {
+		"en": "A macOS viewer for local Codex, Claude Code and Cursor sessions, with search and token costs.",
+		"zh-CN": "macOS 本机 Codex、Claude Code、Cursor 会话查看与费用统计",
+		"zh-TW": "macOS 本機 Codex、Claude Code、Cursor 工作階段與費用檢視",
+		"ja": "Codex・Claude Code・Cursor のローカルセッションと費用を見る macOS ビューア。",
+		"ko": "Codex, Claude Code, Cursor의 로컬 세션과 토큰 비용을 보는 macOS 뷰어."
+	},
+	"description": {
+		"en": "A viewer for local Codex, Claude Code and Cursor sessions on macOS 13 and later, written in Go and drawn with MyGo's native UI. It only reads the agents' logs on your Mac and uploads nothing. Sessions are grouped by project and searchable, logs can be followed live, and it shows token use and estimated costs and exports review reports.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的本机会话查看器，支持 macOS 13 及以上，可查看 Codex、Claude Code 和 Cursor 的会话。它只读取本机日志，不上传会话内容；会话按项目浏览、可搜索，日志可实时跟随，还能查看 Token 用量和估算费用，并导出审查报告。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的本機工作階段檢視器，支援 macOS 13 以上，可檢視 Codex、Claude Code 與 Cursor 的工作階段。它只讀取本機日誌，不上傳工作階段內容；工作階段依專案瀏覽、可搜尋，日誌可即時跟隨，還能查看 Token 用量與估算費用，並匯出審查報告。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた macOS 13 以降向けのセッションビューア。Codex・Claude Code・Cursor のローカルセッションを表示します。読み込むのは手元のログだけで、セッションの内容をアップロードすることはありません。セッションはプロジェクトごとに一覧でき、検索やログのリアルタイム追跡ができます。トークン使用量と推定費用も表示し、レビュー用のレポートを書き出せます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS 13 이상용 세션 뷰어로, Codex, Claude Code, Cursor의 로컬 세션을 보여 줍니다. 내 Mac에 있는 로그를 읽기만 하고 세션 내용은 업로드하지 않습니다. 세션을 프로젝트별로 둘러보고 검색할 수 있으며, 로그를 실시간으로 따라가고 토큰 사용량과 예상 비용을 확인하고 검토 보고서로 내보낼 수 있습니다."
+	},
+	"icon": {
+		"file": "agentlens.webp"
+	},
+	"screenshot": "agentlens.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
