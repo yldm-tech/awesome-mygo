@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "milkfrog-music",
+	"name": "MilkFrog Music",
+	"author": "MilkFrogDevGroup",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://music.naiwagroup.bond/",
+	"repo": "MilkFrogDevGroup/milkfrog-music",
+	"summary": {
+		"en": "An unofficial NetEase Cloud Music client with a native UI, synced lyrics and podcasts.",
+		"zh-CN": "第三方网易云音乐客户端，原生界面，支持逐字歌词与播客。",
+		"zh-TW": "第三方網易雲音樂用戶端，原生介面，支援逐字歌詞與 Podcast。",
+		"ja": "NetEase Cloud Music の非公式ネイティブクライアント。同期歌詞とポッドキャストに対応。",
+		"ko": "네이티브 UI의 비공식 NetEase Cloud Music 클라이언트. 가사와 팟캐스트 지원."
+	},
+	"description": {
+		"en": "A third-party NetEase Cloud Music client drawn with MyGo's native UI, with no WebView, for macOS, Windows, Linux and Android from one codebase. It streams up to lossless and Hi-Res, evens out loudness, shows word-by-word lyrics with translations and transcribes podcasts into subtitles on your machine. When NetEase has no stream, it looks for the song on Kuwo or YouTube.",
+		"zh-CN": "第三方网易云音乐客户端，用 MyGo 原生界面绘制，没有 WebView，macOS、Windows、Linux 与 Android 共用一套代码。支持无损与 Hi-Res 音质、响度均衡、逐字歌词与翻译，播客可在本机转写成字幕。网易云取不到播放地址时，会到酷我或 YouTube 找同一首歌。",
+		"zh-TW": "第三方網易雲音樂用戶端，以 MyGo 原生介面繪製，沒有 WebView，macOS、Windows、Linux 與 Android 共用同一套程式碼。支援無損與 Hi-Res 音質、響度均衡、逐字歌詞與翻譯，Podcast 可在本機轉寫成字幕。網易雲取不到播放網址時，會到酷我或 YouTube 找同一首歌。",
+		"ja": "MyGo のネイティブ UI で描かれた、サードパーティ製の NetEase Cloud Music クライアント。WebView はなく、macOS・Windows・Linux・Android で同じコードを使います。ロスレスや Hi-Res の再生、ラウドネスの均一化、翻訳付きの逐語歌詞に対応し、ポッドキャストは手元のマシンで字幕に書き起こせます。NetEase で再生 URL が取れない曲は、酷我や YouTube から探します。",
+		"ko": "MyGo의 네이티브 UI로 그린 비공식 NetEase Cloud Music 클라이언트로, WebView 없이 macOS, Windows, Linux, Android가 같은 코드를 씁니다. 무손실과 Hi-Res 음질, 음량 균일화, 번역이 붙은 단어 단위 가사를 지원하고, 팟캐스트는 기기에서 직접 자막으로 받아 적습니다. NetEase에서 재생 주소를 받지 못하면 Kuwo나 YouTube에서 같은 곡을 찾습니다."
+	},
+	"icon": {
+		"file": "milkfrog-music.webp"
+	},
+	"screenshot": "milkfrog-music.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
