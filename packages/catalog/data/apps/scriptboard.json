@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "scriptboard",
+	"name": "ScriptBoard",
+	"author": "mcxen",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/mcxen/ScriptBoard",
+	"repo": "mcxen/ScriptBoard",
+	"summary": {
+		"en": "A dashboard and menu bar app where small JavaScript scripts draw cards, charts and menus.",
+		"zh-CN": "用 JavaScript 脚本绘制卡片与图表的仪表盘和菜单栏应用。",
+		"zh-TW": "用 JavaScript 腳本繪製卡片與圖表的儀表板和選單列應用程式。",
+		"ja": "JavaScript のスクリプトでカードやグラフを描く、ダッシュボード兼メニューバーアプリ。",
+		"ko": "JavaScript 스크립트로 카드와 차트를 그리는 대시보드 겸 메뉴 막대 앱."
+	},
+	"description": {
+		"en": "A dashboard for macOS, Windows and Linux written in Go and drawn with MyGo's native UI, without Electron. Each card is a JavaScript module or a .bar XML component that can show on the home page, in a menu bar panel and on a floating desktop bar. Scripts read polled data sources and AI usage such as Claude Code's, and a built-in MCP server lets an AI assistant write and check them.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 macOS、Windows 与 Linux 仪表盘，没有 Electron。每张卡片是一段 JavaScript 模块或 .bar XML 组件，可同时显示在首页、菜单栏浮动面板和桌面悬浮条上。脚本可读取定时抓取的数据源和 Claude Code 等 AI 用量，内置的 MCP 服务器还能让 AI 助手编写并检查组件。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 macOS、Windows 與 Linux 儀表板，沒有 Electron。每張卡片是一段 JavaScript 模組或 .bar XML 元件，可同時顯示在首頁、選單列浮動面板和桌面懸浮條上。腳本可讀取定時抓取的資料來源與 Claude Code 等 AI 用量，內建的 MCP 伺服器還能讓 AI 助理撰寫並檢查元件。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた macOS・Windows・Linux 向けのダッシュボード。Electron は使いません。各カードは JavaScript モジュールか .bar XML コンポーネントで、ホーム画面、メニューバーのパネル、デスクトップのフローティングバーに表示できます。スクリプトは定期取得したデータソースや Claude Code などの AI 使用量を読み、内蔵の MCP サーバーを通じて AI アシスタントがコンポーネントを書いて検証できます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 대시보드로, Electron을 쓰지 않습니다. 각 카드는 JavaScript 모듈이나 .bar XML 컴포넌트이며 홈 화면, 메뉴 막대 패널, 데스크톱 플로팅 바에 표시됩니다. 스크립트는 주기적으로 가져온 데이터 소스와 Claude Code 같은 AI 사용량을 읽고, 내장 MCP 서버로 AI 어시스턴트가 컴포넌트를 작성하고 검사할 수 있습니다."
+	},
+	"icon": {
+		"file": "scriptboard.webp"
+	},
+	"screenshot": "scriptboard.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
