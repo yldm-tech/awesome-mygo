@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "sportsmeet",
+	"name": "SportsMeet",
+	"author": "stmtc233",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/stmtc233/SportsMeet",
+	"repo": "stmtc233/SportsMeet",
+	"summary": {
+		"en": "Runs a school sports meet offline: entries, heats, schedule, results, rankings and printouts.",
+		"zh-CN": "离线的田径与校园运动会编排系统：报名、编排、日程、成绩、排名与打印。",
+		"zh-TW": "離線的田徑與校園運動會編排系統：報名、分組、賽程、成績、排名與列印。",
+		"ja": "陸上競技と学校の運動会をオフラインで運営。エントリー、組分け、日程、記録、順位、印刷まで。",
+		"ko": "육상 경기와 학교 운동회를 오프라인으로 운영: 참가 신청, 조 편성, 일정, 기록, 순위, 인쇄."
+	},
+	"description": {
+		"en": "An offline manager for track and field and school sports meets, built with MyGo and a React web frontend; data stays in a local SQLite file. It covers entries, automatic heats and lanes, the schedule, results with rankings and team scores, and A4 printouts of the program and results book. A local MCP server lets AI assistants such as Claude Code import entries and arrange heats.",
+		"zh-CN": "离线的田径与校园运动会编排系统，由 MyGo 搭配 React 网页前端构建，数据保存在本机的 SQLite 文件里。从报名、自动分组排道、日程，到录入成绩、排名和团体总分，再到按 A4 分页打印秩序册与成绩册，一台电脑即可完成。内置本机 MCP 服务，可让 Claude Code 等 AI 助手帮忙导入名单和编排。",
+		"zh-TW": "離線的田徑與校園運動會編排系統，由 MyGo 搭配 React 網頁前端打造，資料存放在本機的 SQLite 檔案中。從報名、自動分組排道、賽程，到輸入成績、排名與團體總分，再到依 A4 分頁列印秩序冊與成績冊，一台電腦就能完成。內建本機 MCP 服務，可讓 Claude Code 等 AI 助理協助匯入名單與編排。",
+		"ja": "陸上競技と学校の運動会を運営するオフラインのアプリで、MyGo と React の Web フロントエンドで作られ、データはローカルの SQLite ファイルに保存されます。エントリー、組とレーンの自動編成、日程、記録の入力と順位・団体得点の集計から、プログラムや記録集の A4 印刷までを一台のパソコンでこなせます。ローカルの MCP サーバーを内蔵し、Claude Code などの AI アシスタントに名簿の取り込みや組分けを任せられます。",
+		"ko": "육상 경기와 학교 운동회를 오프라인으로 운영하는 앱으로, MyGo와 React 웹 프런트엔드로 만들었고 데이터는 로컬 SQLite 파일에 저장됩니다. 참가 신청, 자동 조·레인 편성, 일정, 기록 입력과 순위·단체 점수 집계부터 경기 순서 책자와 기록집의 A4 인쇄까지 컴퓨터 한 대로 처리합니다. 로컬 MCP 서버가 내장되어 Claude Code 같은 AI 어시스턴트가 명단을 가져오고 조를 편성하도록 할 수 있습니다."
+	},
+	"icon": {
+		"file": "sportsmeet.webp"
+	},
+	"screenshot": "sportsmeet.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
