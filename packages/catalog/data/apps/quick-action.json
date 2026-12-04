@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "quick-action",
+	"name": "Quick Action",
+	"author": "Kutius",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "devices",
+	"url": "https://github.com/Kutius/quick-action",
+	"repo": "Kutius/quick-action",
+	"summary": {
+		"en": "A Windows tray widget that mutes the microphone and switches between headphones and speakers.",
+		"zh-CN": "Windows 托盘小工具：一键或用快捷键闭麦，在耳机和音响之间切换。",
+		"zh-TW": "Windows 系統匣小工具：一鍵或用快速鍵關麥克風，在耳機與喇叭之間切換。",
+		"ja": "Windows のトレイから、マイクのミュートとヘッドホン・スピーカーの切り替えができるツール。",
+		"ko": "클릭이나 단축키로 마이크를 끄고 헤드폰과 스피커를 전환하는 Windows 트레이 위젯."
+	},
+	"description": {
+		"en": "A Windows tray widget drawn with MyGo's native UI, in pure Go with no cgo. One click or a global hotkey mutes every active microphone at the device level, so no app can hear you, or switches the default output between headphones and speakers. The panel follows the system light or dark theme, hides while a program is full screen and snaps to screen edges. Only the Windows audio control exists so far.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 托盘小工具，纯 Go 实现，不用 cgo。点一下或按全局快捷键，就能在设备层面静音所有活动的麦克风，让任何应用都听不到你，或把默认输出在耳机和音响之间切换。面板跟随系统浅色或深色外观，有程序全屏时自动隐藏，拖到屏幕边缘会贴边吸附。目前只实现了 Windows 的音频控制。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 系統匣小工具，純 Go 實作，不使用 cgo。點一下或按全域快速鍵，就能在裝置層級將所有使用中的麥克風靜音，讓任何應用程式都聽不到你，或將預設輸出在耳機與喇叭之間切換。面板跟隨系統淺色或深色外觀，有程式全螢幕時自動隱藏，拖到螢幕邊緣會貼邊吸附。目前只實作了 Windows 的音訊控制。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows のトレイウィジェットで、cgo を使わない純粋な Go で書かれています。クリックひとつかグローバルホットキーで、使用中のマイクをデバイスごとミュートしてどのアプリにも声が届かないようにしたり、既定の出力をヘッドホンとスピーカーの間で切り替えたりできます。パネルはシステムのライト・ダークに合わせ、全画面のアプリがあるときは隠れ、画面の端に吸着します。音声の制御は今のところ Windows のみの実装です。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows 트레이 위젯으로, cgo 없이 순수 Go로 작성했습니다. 클릭 한 번이나 전역 단축키로 사용 중인 마이크를 장치 단위로 음소거해 어떤 앱에도 소리가 들어가지 않게 하거나, 기본 출력을 헤드폰과 스피커 사이에서 전환합니다. 패널은 시스템의 라이트·다크 모드를 따르고, 전체 화면 프로그램이 있으면 숨으며, 화면 가장자리에 붙습니다. 오디오 제어는 아직 Windows만 구현되어 있습니다."
+	},
+	"icon": {
+		"file": "quick-action.webp"
+	},
+	"screenshot": "quick-action.webp",
+	"added": "2026-12-04T02:32:47Z"
+}
