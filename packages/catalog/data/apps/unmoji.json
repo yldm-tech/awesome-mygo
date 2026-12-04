@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "unmoji",
+	"name": "unmoji",
+	"author": "wukgdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/wukgdu/unmoji",
+	"repo": "wukgdu/unmoji",
+	"summary": {
+		"en": "自动识别压缩包文件名编码，预览后安全解压。把乱码文件名恢复成它本来的样子。"
+	},
+	"description": {
+		"en": "自动识别压缩包文件名编码，预览后安全解压。把乱码文件名恢复成它本来的样子。"
+	},
+	"added": "2026-12-04T13:56:56Z"
+}
