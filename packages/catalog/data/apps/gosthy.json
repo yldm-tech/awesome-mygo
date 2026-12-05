@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "gosthy",
+	"name": "Gosthy",
+	"author": "johnny0x38e",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/johnny0x38e/gosthy",
+	"repo": "johnny0x38e/gosthy",
+	"summary": {
+		"en": "A native terminal whose shells keep running after you quit, with split panes and Ghostty themes.",
+		"zh-CN": "原生终端：退出后会话照常运行，支持分屏和 Ghostty 主题。",
+		"zh-TW": "原生終端機：關閉後工作階段照常執行，支援分割窗格與 Ghostty 主題。",
+		"ja": "終了してもセッションが動き続けるネイティブなターミナル。分割ペインと Ghostty テーマに対応。",
+		"ko": "종료해도 세션이 계속 실행되는 네이티브 터미널. 분할 창과 Ghostty 테마를 지원합니다."
+	},
+	"description": {
+		"en": "A terminal for macOS, Windows and Linux, drawn with MyGo's native GPU UI in pure Go, with Ghostty's libghostty-vt as its terminal engine. Shells live in a local session server, so they and background jobs keep running after you quit, and reopening restores tabs and splits. It shows tools and AI coding agents running in each pane by icon and imports Ghostty and iTerm2 color themes.",
+		"zh-CN": "适用于 macOS、Windows 和 Linux 的终端，界面由 MyGo 原生 GPU UI 以纯 Go 绘制，终端引擎采用 Ghostty 的 libghostty-vt。Shell 运行在本地会话服务器中，退出 Gosthy 后它们和后台任务照常运行，重新打开即可恢复标签页和分屏布局。各窗格中运行的工具和 AI 编程智能体会以图标标出，还能导入 Ghostty 和 iTerm2 配色主题。",
+		"zh-TW": "適用於 macOS、Windows 和 Linux 的終端機，介面由 MyGo 原生 GPU UI 以純 Go 繪製，終端引擎採用 Ghostty 的 libghostty-vt。Shell 在本機工作階段伺服器中執行，關閉 Gosthy 後它們和背景工作照常運作，重新開啟即可還原分頁與分割窗格配置。各窗格中執行的工具和 AI 程式設計代理會以圖示標出，也能匯入 Ghostty 和 iTerm2 配色主題。",
+		"ja": "macOS・Windows・Linux 向けのターミナル。画面は MyGo のネイティブ GPU UI で純粋な Go によって描かれ、ターミナルエンジンには Ghostty の libghostty-vt を使っています。シェルはローカルのセッションサーバーで動くため、Gosthy を終了してもシェルやバックグラウンドジョブは動き続け、開き直すとタブと分割レイアウトが戻ります。各ペインで動くツールや AI コーディングエージェントをアイコンで示し、Ghostty と iTerm2 のカラーテーマを読み込めます。",
+		"ko": "macOS, Windows, Linux용 터미널로, 화면은 MyGo의 네이티브 GPU UI로 순수 Go만으로 그리고 터미널 엔진은 Ghostty의 libghostty-vt를 씁니다. 셸은 로컬 세션 서버에서 실행되므로 Gosthy를 종료해도 셸과 백그라운드 작업이 계속 돌아가고, 다시 열면 탭과 분할 레이아웃이 복원됩니다. 각 창에서 실행 중인 도구와 AI 코딩 에이전트를 아이콘으로 보여 주며, Ghostty와 iTerm2 색상 테마를 가져올 수 있습니다."
+	},
+	"icon": {
+		"file": "gosthy.webp"
+	},
+	"screenshot": "gosthy.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
