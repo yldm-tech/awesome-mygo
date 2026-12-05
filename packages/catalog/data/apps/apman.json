@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "apman",
+	"name": "apman",
+	"author": "Naz-Ovh",
+	"kind": "native",
+	"platforms": [
+		"linux"
+	],
+	"group": "system",
+	"url": "https://github.com/Naz-Ovh/apman",
+	"repo": "Naz-Ovh/apman",
+	"summary": {
+		"en": "Installs AppImages on Linux, adds them to the app menu and keeps them up to date.",
+		"zh-CN": "Linux 上的 AppImage 管理器：安装 AppImage，加入应用菜单并保持更新。",
+		"zh-TW": "Linux 上的 AppImage 管理器：安裝 AppImage，加入應用程式選單並保持更新。",
+		"ja": "Linux の AppImage をインストールし、アプリメニューに追加して最新に保つツール。",
+		"ko": "Linux에서 AppImage를 설치하고 앱 메뉴에 추가하며 최신으로 유지합니다."
+	},
+	"description": {
+		"en": "An AppImage manager for Linux: one statically built Go binary with a desktop app on the system's GTK 3 and a full CLI. It installs an AppImage into its own apps folder, gives it a menu entry and icon, and can link it into ~/.local/bin. Updates follow each AppImage's embedded update information or a source you set, and zsync updates download only the changed blocks.",
+		"zh-CN": "Linux 上的 AppImage 管理器，是一个静态编译的 Go 程序，桌面界面使用系统的 GTK 3，并附带完整的命令行工具。它把 AppImage 安装到自己的应用文件夹，添加菜单项和图标，还能链接到 ~/.local/bin。更新依据 AppImage 内嵌的更新信息或你指定的来源，zsync 更新只下载有变化的数据块。",
+		"zh-TW": "Linux 上的 AppImage 管理器，是一支靜態編譯的 Go 程式，桌面介面使用系統的 GTK 3，並附帶完整的命令列工具。它把 AppImage 安裝到自己的應用程式資料夾，加上選單項目和圖示，還能連結到 ~/.local/bin。更新依據 AppImage 內嵌的更新資訊或你指定的來源，zsync 更新只下載有變動的資料區塊。",
+		"ja": "Linux 用の AppImage マネージャー。静的ビルドされた Go の単一バイナリで、デスクトップアプリはシステムの GTK 3 を使い、完全な CLI も備えています。AppImage を専用のアプリフォルダーにインストールし、メニュー項目とアイコンを追加して、~/.local/bin へのリンクも作れます。更新は各 AppImage に埋め込まれた更新情報か自分で設定したソースから取得し、zsync による更新では変更されたブロックだけをダウンロードします。",
+		"ko": "Linux용 AppImage 관리자로, 정적으로 빌드한 Go 바이너리 하나에 시스템의 GTK 3를 쓰는 데스크톱 앱과 완전한 CLI를 갖췄습니다. AppImage를 전용 앱 폴더에 설치하고 메뉴 항목과 아이콘을 추가하며, ~/.local/bin에 링크할 수도 있습니다. 업데이트는 각 AppImage에 내장된 업데이트 정보나 직접 지정한 소스를 따르고, zsync 업데이트는 바뀐 블록만 내려받습니다."
+	},
+	"icon": {
+		"file": "apman.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "apman.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
