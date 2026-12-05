@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pass-quest",
+	"name": "Pass Quest",
+	"author": "wxxb789",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/wxxb789/passquest",
+	"repo": "wxxb789/passquest",
+	"summary": {
+		"en": "A local-first coach for passing a written English exam, with adaptive practice and an AI tutor.",
+		"zh-CN": "本地优先的英语笔试备考教练：自适应练习，可选自带密钥的 AI 辅导。",
+		"zh-TW": "本機優先的英文筆試備考教練：自適應練習，可選用自備金鑰的 AI 輔導。",
+		"ja": "英語の筆記試験に受かるための、ローカルファーストな学習コーチ。AI 講師は任意。",
+		"ko": "영어 필기시험 합격을 위한 로컬 우선 학습 코치. 적응형 연습과 선택형 AI 튜터 제공."
+	},
+	"description": {
+		"en": "A desktop coach for one written English exam (reading, cloze, vocabulary in context), with a Go core and a MyGo web frontend. It picks the next exercise from your past attempts, grades against verified keys and teaches tactics such as NOT/EXCEPT questions, offline and with data in local SQLite. An AI tutor using your own key and Anki export are optional.",
+		"zh-CN": "针对一场英语笔试（阅读理解、完形填空、语境词汇）的桌面备考教练，Go 核心配 MyGo Web 前端。它根据你的作答记录挑选下一题，按核验过的答案判分，讲解 NOT/EXCEPT 题等应试技巧，离线可用，数据存于本地 SQLite。自带密钥的 AI 辅导与 Anki 导出均为可选。",
+		"zh-TW": "針對一場英文筆試（閱讀測驗、克漏字、語境詞彙）的桌面備考教練，以 Go 核心搭配 MyGo Web 前端。它依你的作答紀錄挑選下一題，依查核過的答案評分，講解 NOT/EXCEPT 題等應試技巧，可離線使用，資料存在本機 SQLite。自備金鑰的 AI 輔導與 Anki 匯出皆為選用。",
+		"ja": "ひとつの英語筆記試験（長文読解、穴埋め、文脈での語彙）に向けたデスクトップの学習コーチで、Go のコアに MyGo の Web フロントエンドを組み合わせています。これまでの解答記録から次の問題を選び、検証済みの正答で採点し、NOT/EXCEPT 問題などの解き方を教えます。オフラインで動き、データはローカルの SQLite に保存。自分の API キーで使う AI 講師と Anki への書き出しは任意です。",
+		"ko": "영어 필기시험 하나(독해, 빈칸 채우기, 문맥 속 어휘)를 준비하는 데스크톱 학습 코치로, Go 코어에 MyGo 웹 프런트엔드를 얹었습니다. 지금까지의 풀이 기록으로 다음 문제를 고르고, 검증된 정답으로 채점하며, NOT/EXCEPT 문제 같은 풀이 요령을 가르칩니다. 오프라인으로 동작하고 데이터는 로컬 SQLite에 저장합니다. 자신의 키로 쓰는 AI 튜터와 Anki 내보내기는 선택 사항입니다."
+	},
+	"icon": {
+		"file": "pass-quest.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "pass-quest.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
