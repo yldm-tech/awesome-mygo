@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "ankerlinker",
+	"name": "AnkerLinker",
+	"author": "HYBG-1126",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "devices",
+	"url": "https://github.com/HYBG-1126/AnkerLinker",
+	"repo": "HYBG-1126/AnkerLinker",
+	"summary": {
+		"en": "Manages Anker chargers and docks over Bluetooth on macOS, with port power and dock port status.",
+		"zh-CN": "通过蓝牙管理安克充电器与扩展坞的 macOS 工具，可查看端口功率与接口状态。",
+		"zh-TW": "透過藍牙管理 Anker 充電器與擴充座的 macOS 工具，可看連接埠功率與狀態。",
+		"ja": "Anker の充電器とドックを Bluetooth で管理し、ポートの電力を表示する macOS アプリ。",
+		"ko": "Bluetooth로 Anker 충전기와 독을 관리하고 포트 전력을 보여 주는 macOS 앱."
+	},
+	"description": {
+		"en": "A macOS app for Anker chargers and docks, drawn with MyGo's native UI and talking to devices over Bluetooth through a Swift CoreBluetooth module. It manages and shows information for two models so far, the Anker 14-in-1 Thunderbolt 5 desktop charging dock A83B5 and the Anker Prime 160W GaN charger A2687, and monitors the dock's ports. It needs macOS 13 or later on Apple Silicon.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 macOS 安克充电器与扩展坞工具，通过 Swift CoreBluetooth 模块以蓝牙连接设备。目前支持安克 14 合 1 雷电 5 桌面充电扩展坞 A83B5 和安克 Prime 智显充 Pro 160W 氮化镓充电器 A2687，可管理设备、查看信息并监控扩展坞接口。需要 macOS 13 或更高版本及 Apple Silicon 芯片。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的 macOS Anker 充電器與擴充座工具，透過 Swift CoreBluetooth 模組以藍牙連線裝置。目前支援 Anker 14 合 1 Thunderbolt 5 桌上型充電擴充座 A83B5 與 Anker Prime 160W 氮化鎵充電器 A2687，可管理裝置、檢視資訊並監控擴充座連接埠。需要 macOS 13 以上版本與 Apple Silicon 晶片。",
+		"ja": "MyGo のネイティブ UI で描かれた、Anker の充電器とドック向けの macOS アプリ。Bluetooth 接続には Swift の CoreBluetooth モジュールを使います。現在は Anker の 14 in 1 Thunderbolt 5 デスクトップ充電ドック A83B5 と Anker Prime 160W GaN 充電器 A2687 に対応し、デバイスの管理や情報表示、ドックのポート監視ができます。macOS 13 以降と Apple Silicon が必要です。",
+		"ko": "MyGo의 네이티브 UI로 그린 Anker 충전기·독용 macOS 앱으로, Swift CoreBluetooth 모듈을 통해 Bluetooth로 기기에 연결합니다. 현재 Anker 14-in-1 Thunderbolt 5 데스크톱 충전 독 A83B5와 Anker Prime 160W GaN 충전기 A2687을 지원하며, 기기 관리와 정보 확인, 독 포트 모니터링을 할 수 있습니다. macOS 13 이상과 Apple Silicon이 필요합니다."
+	},
+	"icon": {
+		"file": "ankerlinker.webp"
+	},
+	"screenshot": "ankerlinker.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
