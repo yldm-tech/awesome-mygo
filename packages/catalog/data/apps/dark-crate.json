@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dark-crate",
+	"name": "Dark Crate",
+	"author": "Mark III Labs",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://darkcrate.app",
+	"summary": {
+		"en": "Drafts metadata for your clips, checks them for technical issues and uploads them to BlackBox.",
+		"zh-CN": "为素材片段起草标题、描述和关键词，检查常见技术问题，并上传到 BlackBox。",
+		"zh-TW": "為素材片段草擬標題、說明和關鍵字，檢查常見技術問題，並上傳到 BlackBox。",
+		"ja": "クリップのタイトル・説明・キーワードを下書きし、技術的な問題を確認して BlackBox にアップロード。",
+		"ko": "클립의 제목, 설명, 키워드 초안을 만들고 기술 문제를 점검한 뒤 BlackBox에 업로드합니다."
+	},
+	"description": {
+		"en": "A desktop app drawn with MyGo's native UI that drafts titles, descriptions and keywords from your clips, checks them for common technical issues and uploads them to BlackBox. You review the metadata before it goes out.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的桌面应用，根据素材片段起草标题、描述和关键词，检查常见的技术问题，再上传到 BlackBox。元数据在上传前由你自己审阅。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的桌面應用程式，根據素材片段草擬標題、說明和關鍵字，檢查常見的技術問題，再上傳到 BlackBox。中繼資料在上傳前由你自行檢視。",
+		"ja": "MyGo のネイティブ UI で描かれたデスクトップアプリ。クリップからタイトル、説明、キーワードを下書きし、よくある技術的な問題を確認して BlackBox にアップロードします。メタデータは送る前に自分で確認できます。",
+		"ko": "MyGo의 네이티브 UI로 그린 데스크톱 앱으로, 클립에서 제목, 설명, 키워드 초안을 만들고 흔한 기술 문제를 점검한 뒤 BlackBox에 업로드합니다. 메타데이터는 올리기 전에 직접 검토합니다."
+	},
+	"screenshot": "dark-crate.webp",
+	"added": "2026-12-04T08:56:19Z"
+}
