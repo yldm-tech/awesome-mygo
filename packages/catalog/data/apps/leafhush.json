@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "leafhush",
+	"name": "Leafhush",
+	"author": "HalKlein",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "notes",
+	"url": "https://github.com/HalKlein/Leafhush",
+	"repo": "HalKlein/Leafhush",
+	"summary": {
+		"en": "A Windows floating reader that shows TXT and EPUB text on the desktop like song lyrics.",
+		"zh-CN": "Windows 悬浮阅读器，像桌面歌词一样显示 TXT 和 EPUB 的文字。",
+		"zh-TW": "Windows 懸浮閱讀器，像桌面歌詞一樣顯示 TXT 與 EPUB 的文字。",
+		"ja": "デスクトップ歌詞のように TXT と EPUB を表示する Windows 用フローティングリーダー。",
+		"ko": "TXT와 EPUB 텍스트를 데스크톱 가사처럼 띄워 주는 Windows 플로팅 리더."
+	},
+	"description": {
+		"en": "A floating reader for Windows drawn with MyGo's native UI, with no WebView or embedded browser. It shows one or a few lines of a TXT or EPUB book on the desktop like song lyrics, on a transparent background that does not take keyboard focus, and turns pages with the scroll wheel, a hotkey or on its own. A library imports files or whole folders and keeps each book's progress, all offline.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 悬浮阅读器，不依赖 WebView 或内置浏览器。它像桌面歌词一样在桌面上显示 TXT 或 EPUB 的一行或几行文字，背景透明、不抢键盘焦点，可用滚轮、快捷键或自动翻段阅读。书架可导入多个文件或整个文件夹，每本书单独保存进度，阅读全程离线。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 懸浮閱讀器，不依賴 WebView 或內建瀏覽器。它像桌面歌詞一樣在桌面上顯示 TXT 或 EPUB 的一行或幾行文字，背景透明、不搶鍵盤焦點，可用滾輪、快速鍵或自動翻段閱讀。書架可匯入多個檔案或整個資料夾，每本書各自保存進度，閱讀全程離線。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows 用フローティングリーダー。WebView も内蔵ブラウザも使いません。TXT や EPUB の本を一行または数行、デスクトップ歌詞のように表示し、背景は透明でキーボードのフォーカスを奪いません。ページ送りはホイール、ショートカット、自動送りに対応します。ライブラリにはファイルやフォルダーごと取り込め、本ごとに進捗を保存し、読書はオフラインで完結します。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows용 플로팅 리더로, WebView나 내장 브라우저를 쓰지 않습니다. TXT나 EPUB 책을 한 줄 또는 여러 줄씩 데스크톱 가사처럼 띄우며, 배경은 투명하고 키보드 포커스를 빼앗지 않습니다. 휠, 단축키, 자동 넘김으로 읽을 수 있고, 서재에 파일이나 폴더째 가져오면 책마다 진행 상황을 저장하며 모두 오프라인으로 동작합니다."
+	},
+	"icon": {
+		"file": "leafhush.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "leafhush.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
