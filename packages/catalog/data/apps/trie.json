@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "trie",
+	"name": "Trie",
+	"author": "konata33",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/konata33/Trie",
+	"repo": "konata33/Trie",
+	"summary": {
+		"en": "A Mac RSS reader for design, with curated sources and favorites your coding agent can use.",
+		"zh-CN": "面向设计的 Mac RSS 阅读器，内置精选来源，收藏可交给编程智能体使用。",
+		"zh-TW": "為設計打造的 Mac RSS 閱讀器，內建精選來源，收藏可交給程式設計代理使用。",
+		"ja": "デザインのための Mac 用 RSS リーダー。お気に入りはコーディングエージェントからも使える。",
+		"ko": "디자인을 위한 Mac RSS 리더. 엄선된 소스를 담고, 즐겨찾기를 코딩 에이전트에 넘겨 줍니다."
+	},
+	"description": {
+		"en": "An RSS reader for design on Apple Silicon Macs, drawn with MyGo's native UI. It ships with more than 50 hand-picked design blogs, writers and galleries in English and Chinese and shows articles in full, with code, tables and images intact. Claude Code, Codex and other MCP clients can use your favorites as design references, and all data stays on your Mac.",
+		"zh-CN": "面向设计的 RSS 阅读器，运行于 Apple Silicon Mac，由 MyGo 原生 UI 绘制。内置 50 多个精选的中英文设计博客、作者与作品画廊，文章完整显示，代码、表格和图片都保留原样。Claude Code、Codex 及其他 MCP 客户端可以把你的收藏当作设计参考，所有数据都只留在你的 Mac 上。",
+		"zh-TW": "為設計打造的 RSS 閱讀器，執行於 Apple Silicon Mac，由 MyGo 原生 UI 繪製。內建 50 多個精選的中英文設計部落格、作者與作品藝廊，文章完整呈現，程式碼、表格和圖片都保留原樣。Claude Code、Codex 及其他 MCP 用戶端可以把你的收藏當作設計參考，所有資料都只留在你的 Mac 上。",
+		"ja": "Apple Silicon Mac で動くデザイン向けの RSS リーダーで、MyGo のネイティブ UI で描かれています。英語と中国語のデザインブログ、書き手、ギャラリーを 50 以上厳選して収録し、記事はコード、表、画像をそのままに全文で表示します。Claude Code や Codex などの MCP クライアントからお気に入りをデザインの参考として使え、データはすべて Mac の中に保存されます。",
+		"ko": "Apple Silicon Mac에서 동작하는 디자인용 RSS 리더로, MyGo의 네이티브 UI로 그렸습니다. 영어와 중국어 디자인 블로그, 작가, 갤러리 50여 곳을 엄선해 담았고, 글은 코드와 표, 이미지를 그대로 살려 전문으로 보여 줍니다. Claude Code, Codex 등 MCP 클라이언트가 즐겨찾기를 디자인 참고 자료로 쓸 수 있으며, 데이터는 모두 Mac 안에만 저장됩니다."
+	},
+	"icon": {
+		"file": "trie.webp"
+	},
+	"screenshot": "trie.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
