@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pis",
+	"name": "PiS",
+	"author": "ModyQyW",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/ModyQyW/pis",
+	"repo": "ModyQyW/pis",
+	"summary": {
+		"en": "A desktop app for the pi coding agent, with sessions, diffs, approvals, plan mode and worktrees.",
+		"zh-CN": "pi 编程代理的桌面客户端：会话、差异、审批、计划模式与工作树。",
+		"zh-TW": "pi 程式設計代理的桌面用戶端：工作階段、差異、審核、計畫模式與工作樹。",
+		"ja": "pi コーディングエージェントのデスクトップ版。セッション、差分、承認、プランモードを扱える。",
+		"ko": "pi 코딩 에이전트용 데스크톱 앱. 세션, 변경 사항, 승인, 플랜 모드, 워크트리 지원."
+	},
+	"description": {
+		"en": "A desktop client for the pi coding agent, built with a React web frontend on MyGo. It runs your installed pi over RPC, using your existing models, credentials, sessions and extensions; pi itself is installed separately. It shows streaming chat with tool cards and Git diffs, and adds approvals, a read-only plan mode, MCP settings and worktrees. Only macOS arm64 is runtime-tested so far.",
+		"zh-CN": "pi 编程代理的桌面客户端，基于 MyGo 用 React 网页前端构建。它通过 RPC 运行你已安装的 pi，沿用现有的模型、凭据、会话和扩展，pi 本身需另行安装。界面提供流式对话、工具卡片和 Git 差异，并支持审批、只读计划模式、MCP 配置与工作树。目前只有 macOS arm64 版本经过实际运行测试。",
+		"zh-TW": "pi 程式設計代理的桌面用戶端，基於 MyGo 以 React 網頁前端打造。它透過 RPC 執行你已安裝的 pi，沿用既有的模型、憑證、工作階段和擴充功能，pi 本身需另外安裝。介面提供串流對話、工具卡片和 Git 差異，並支援審核、唯讀計畫模式、MCP 設定與工作樹。目前只有 macOS arm64 版本經過實際執行測試。",
+		"ja": "pi コーディングエージェントのデスクトップクライアントで、MyGo 上に React の Web フロントエンドで作られています。インストール済みの pi を RPC で動かすため、既存のモデル、認証情報、セッション、拡張機能をそのまま使います。pi 本体は別途インストールが必要です。ツールカードや Git の差分つきのストリーミングチャットに加え、承認、読み取り専用のプランモード、MCP 設定、ワークツリーを扱えます。実際の動作確認は今のところ macOS arm64 のみです。",
+		"ko": "pi 코딩 에이전트를 위한 데스크톱 클라이언트로, MyGo 위에 React 웹 프런트엔드로 만들었습니다. 설치된 pi를 RPC로 실행하므로 기존 모델, 자격 증명, 세션, 확장 기능을 그대로 쓰며, pi 자체는 따로 설치해야 합니다. 도구 카드와 Git 변경 사항을 보여 주는 스트리밍 채팅에 승인, 읽기 전용 플랜 모드, MCP 설정, 워크트리 관리가 더해집니다. 실제 실행 테스트는 아직 macOS arm64에서만 이루어졌습니다."
+	},
+	"icon": {
+		"file": "pis.webp"
+	},
+	"screenshot": "pis.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
