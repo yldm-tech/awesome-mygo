@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "grabvault",
+	"name": "GrabVault",
+	"author": "yiicooi",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/yiicooi/GrabVault",
+	"repo": "yiicooi/GrabVault",
+	"summary": {
+		"en": "A local clipboard history and screenshot tool for Windows, with annotation and offline OCR.",
+		"zh-CN": "Windows 本地剪贴板历史与截图工具，支持截图标注和离线 OCR。",
+		"zh-TW": "Windows 本機剪貼簿歷史與截圖工具，支援截圖標註和離線 OCR。",
+		"ja": "Windows 向けのクリップボード履歴・画面キャプチャツール。注釈とオフライン OCR 付き。",
+		"ko": "Windows용 로컬 클립보드 기록·스크린샷 도구. 주석 달기와 오프라인 OCR 지원."
+	},
+	"description": {
+		"en": "A clipboard history and screenshot tool drawn with MyGo's native UI, with no web view. It keeps copied text and images with search, favorites, pins and notes, annotates captures with arrows, text and mosaic, and reads Chinese and English from them with offline OCR, all stored locally. Releases are for Windows x64; macOS and Linux build from source but cannot take screenshots yet and are not yet verified.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的剪贴板历史与截图工具，不依赖 Web 视图。它记录复制过的文字和图片，可搜索、收藏、置顶和备注；截图可用箭头、文字和马赛克标注，并能离线识别其中的中英文，数据全部保存在本地。发布包仅面向 Windows x64；macOS 与 Linux 可从源码构建，但尚未实机验证，也还不能截图。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的剪貼簿歷史與截圖工具，不依賴 Web 視圖。它記錄複製過的文字和圖片，可搜尋、收藏、釘選和備註；截圖可用箭頭、文字和馬賽克標註，並能離線辨識其中的中英文，資料全部存放在本機。發布套件僅提供 Windows x64；macOS 與 Linux 可從原始碼建置，但尚未實機驗證，也還不能截圖。",
+		"ja": "MyGo のネイティブ UI で描かれたクリップボード履歴・画面キャプチャツールで、Web ビューは使いません。コピーしたテキストや画像を記録し、検索、お気に入り、ピン留め、メモができます。キャプチャには矢印、テキスト、モザイクで注釈を入れられ、中国語と英語の文字をオフラインで認識します。データはすべてローカルに保存されます。配布パッケージは Windows x64 向けのみで、macOS と Linux はソースからビルドできますが、実機での検証はまだで、画面キャプチャも未実装です。",
+		"ko": "MyGo의 네이티브 UI로 그린 클립보드 기록·스크린샷 도구로, 웹 뷰를 쓰지 않습니다. 복사한 텍스트와 이미지를 기록해 검색, 즐겨찾기, 고정, 메모를 할 수 있고, 캡처에 화살표, 텍스트, 모자이크로 주석을 달며 그 안의 중국어와 영어를 오프라인으로 인식합니다. 데이터는 모두 로컬에 저장됩니다. 배포판은 Windows x64용뿐이며, macOS와 Linux는 소스에서 빌드할 수 있지만 아직 실기기 검증 전이고 스크린샷 기능도 없습니다."
+	},
+	"icon": {
+		"file": "grabvault.webp"
+	},
+	"screenshot": "grabvault.webp",
+	"added": "2026-12-05T02:31:05Z"
+}
