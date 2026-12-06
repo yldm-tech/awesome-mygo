@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "koku",
+	"name": "Koku",
+	"author": "sin6626",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/sin6626/koku",
+	"repo": "sin6626/koku",
+	"summary": {
+		"en": "Tracks token usage and cost from your local Claude Code, Codex and Antigravity logs.",
+		"zh-CN": "统计本地 Claude Code、Codex、Antigravity 的用量与费用",
+		"zh-TW": "統計本機 Claude Code、Codex、Antigravity 的用量與費用",
+		"ja": "Claude Code、Codex、Antigravity の手元のログからトークン使用量と費用を集計。",
+		"ko": "Claude Code, Codex, Antigravity 로컬 로그의 토큰 사용량과 비용 집계"
+	},
+	"description": {
+		"en": "A macOS and Windows app written in pure Go and drawn with MyGo's native UI, with no Electron, no web view and nothing left running after you close it. It reads the local logs of Claude Code, Codex and Antigravity without touching the network, keeps usage in a SQLite ledger that outlives deleted logs, and estimates the equivalent API cost, filterable by time, provider, model and project.",
+		"zh-CN": "用纯 Go 编写、由 MyGo 原生 UI 绘制的 macOS 与 Windows 应用，没有 Electron，也没有 Web 视图，关闭窗口即完全退出。它以只读方式读取 Claude Code、Codex 与 Antigravity 的本地日志，不发起任何网络请求，把用量存入本地 SQLite 账本，删除旧日志也不会丢失记录；还会估算等价的 API 费用，并可按时间、服务商、模型和项目筛选。",
+		"zh-TW": "用純 Go 撰寫、由 MyGo 原生 UI 繪製的 macOS 與 Windows 應用程式，沒有 Electron，也沒有 Web 視圖，關閉視窗即完全結束。它以唯讀方式讀取 Claude Code、Codex 與 Antigravity 的本機記錄檔，不發出任何網路請求，把用量存入本機 SQLite 帳本，刪除舊記錄檔也不會遺失紀錄；還會估算等值的 API 費用，並可依時間、服務商、模型和專案篩選。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた macOS・Windows 向けアプリ。Electron も Web ビューもなく、ウィンドウを閉じれば完全に終了します。Claude Code、Codex、Antigravity のローカルログを通信せずに読み取り専用で読み、使用量をローカルの SQLite 台帳に保存します。古いログを消しても記録は残り、API 換算の費用を見積もって、期間・プロバイダー・モデル・プロジェクトで絞り込めます。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 macOS·Windows 앱으로, Electron도 웹 뷰도 없고 창을 닫으면 완전히 종료됩니다. Claude Code, Codex, Antigravity의 로컬 로그를 네트워크 연결 없이 읽기 전용으로 읽어 사용량을 로컬 SQLite 장부에 저장하며, 오래된 로그를 지워도 기록이 남습니다. API 환산 비용을 추정하고 기간, 제공자, 모델, 프로젝트별로 걸러 볼 수 있습니다."
+	},
+	"icon": {
+		"file": "koku.webp"
+	},
+	"screenshot": "koku.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
