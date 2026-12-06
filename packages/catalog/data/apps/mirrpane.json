@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mirrpane",
+	"name": "鏡屏 MirrPane",
+	"author": "Miku0139oao",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://github.com/Miku0139oao/MirrPane",
+	"repo": "Miku0139oao/MirrPane",
+	"summary": {
+		"en": "Mirrors iPhone and iPad to Windows over AirPlay, and mirrors and controls Android phones over ADB.",
+		"zh-CN": "Windows 版 AirPlay 镜像接收器，也能镜像并操控 Android 手机。",
+		"zh-TW": "Windows 版 AirPlay 鏡像接收器，也能鏡像並操控 Android 手機。",
+		"ja": "Windows 用 AirPlay ミラーリング受信アプリ。Android の画面表示と操作にも対応。",
+		"ko": "Windows용 AirPlay 미러링 수신기. Android 화면 미러링과 조작도 지원합니다."
+	},
+	"description": {
+		"en": "A Windows receiver that turns the PC into a wireless AirPlay display for iPhone and iPad, drawn with MyGo's native UI. It decodes H.264 with FFmpeg D3D11VA hardware acceleration and plays AAC-ELD audio with adjustable latency, and it can also mirror and control an Android phone over ADB with a bundled scrcpy server. It comes as a no-admin installer or a portable zip.",
+		"zh-CN": "以 MyGo 原生 UI 打造的 Windows AirPlay 接收器，把电脑变成 iPhone 与 iPad 的无线外接显示器。视频经 FFmpeg D3D11VA 硬件解码，AAC-ELD 音频可调节延迟；也能通过 ADB 和内置的 scrcpy server 镜像并操控 Android 手机。提供免管理员权限的安装版和便携版。",
+		"zh-TW": "以 MyGo 原生 UI 打造的 Windows AirPlay 接收器，把電腦變成 iPhone 與 iPad 的無線外接顯示器。影像經 FFmpeg D3D11VA 硬體解碼，AAC-ELD 音訊可調整延遲；也能透過 ADB 與內建的 scrcpy server 鏡像並操控 Android 手機。提供免管理員權限的安裝版與便攜版。",
+		"ja": "MyGo のネイティブ UI で作られた Windows 用 AirPlay レシーバーで、PC を iPhone・iPad のワイヤレス外部ディスプレイにします。映像は FFmpeg D3D11VA でハードウェアデコードし、AAC-ELD 音声は遅延を調整できます。ADB と同梱の scrcpy server で Android 端末のミラーリングと操作も可能です。管理者権限不要のインストーラーとポータブル版があります。",
+		"ko": "MyGo의 네이티브 UI로 만든 Windows용 AirPlay 수신기로, PC를 iPhone·iPad의 무선 외부 디스플레이로 바꿉니다. 영상은 FFmpeg D3D11VA로 하드웨어 디코딩하고 AAC-ELD 오디오는 지연을 조절할 수 있습니다. ADB와 내장 scrcpy server로 Android 기기를 미러링하고 조작할 수도 있으며, 관리자 권한이 필요 없는 설치판과 포터블판을 제공합니다."
+	},
+	"icon": {
+		"file": "mirrpane.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "mirrpane.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
