@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "lxmcl",
+	"name": "LXMCL",
+	"author": "CAUCraft",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "game",
+	"url": "https://github.com/CAUCraft/LXMCL",
+	"repo": "CAUCraft/LXMCL",
+	"summary": {
+		"en": "A native Minecraft Java Edition launcher for instances, mods, modpacks, saves and servers.",
+		"zh-CN": "原生 Minecraft Java 版启动器，管理实例、模组、整合包、存档与服务器。",
+		"zh-TW": "原生 Minecraft Java 版啟動器，管理實例、模組、模組包、存檔與伺服器。",
+		"ja": "ネイティブな Minecraft Java 版ランチャー。インスタンス、MOD、セーブ、サーバーを管理。",
+		"ko": "Minecraft Java 에디션 네이티브 런처. 인스턴스, 모드, 모드팩, 월드, 서버 관리."
+	},
+	"description": {
+		"en": "A Minecraft Java Edition launcher for CAUCRAFT, written in Go and drawn with MyGo's native UI, for release versions 1.20.1 and later. It signs in with Microsoft, Yggdrasil or offline accounts, installs vanilla, Fabric, Forge, NeoForge or Quilt, and adds mods and modpacks from Modrinth and CurseForge. Only Windows x64 development builds are offered so far.",
+		"zh-CN": "CAUCRAFT 的 Minecraft Java 版启动器，用 Go 编写、由 MyGo 原生 UI 绘制，支持 1.20.1 起的正式版。可登录 Microsoft、Yggdrasil 或离线账号，安装原版、Fabric、Forge、NeoForge 与 Quilt，并从 Modrinth 和 CurseForge 添加模组与整合包。目前仅提供 Windows x64 开发版。",
+		"zh-TW": "CAUCRAFT 的 Minecraft Java 版啟動器，以 Go 撰寫、由 MyGo 原生 UI 繪製，支援 1.20.1 起的正式版。可登入 Microsoft、Yggdrasil 或離線帳號，安裝原版、Fabric、Forge、NeoForge 與 Quilt，並從 Modrinth 和 CurseForge 加入模組與模組包。目前僅提供 Windows x64 開發版。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた CAUCRAFT の Minecraft Java 版ランチャーで、1.20.1 以降の正式版に対応します。Microsoft、Yggdrasil、オフラインのアカウントでログインし、バニラ、Fabric、Forge、NeoForge、Quilt をインストールして、Modrinth と CurseForge から MOD や Modpack を追加できます。今のところ提供されているのは Windows x64 の開発版だけです。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 CAUCRAFT의 Minecraft Java 에디션 런처로, 1.20.1 이후 정식 버전을 지원합니다. Microsoft, Yggdrasil, 오프라인 계정으로 로그인하고 바닐라, Fabric, Forge, NeoForge, Quilt를 설치하며, Modrinth와 CurseForge에서 모드와 모드팩을 추가할 수 있습니다. 지금은 Windows x64 개발 빌드만 제공됩니다."
+	},
+	"icon": {
+		"file": "lxmcl.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "lxmcl.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
