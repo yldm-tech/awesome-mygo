@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "manggo",
+	"name": "Manggo",
+	"author": "Pylogmon",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://manggo.pylogmon.cn",
+	"summary": {
+		"en": "Selection toolbar, translation, screenshots, OCR and voice input in one cross-platform tool.",
+		"zh-CN": "集划词翻译、截图、OCR 与语音输入于一体的跨平台效率工具。",
+		"zh-TW": "集劃詞翻譯、截圖、OCR 與語音輸入於一身的跨平台效率工具。",
+		"ja": "選択テキストの翻訳、スクリーンショット、OCR、音声入力をひとつにまとめたツール。",
+		"ko": "텍스트 선택 번역, 스크린샷, OCR, 음성 입력을 하나로 묶은 크로스플랫폼 생산성 도구."
+	},
+	"description": {
+		"en": "A productivity tool drawn with MyGo's native UI that brings together a PopClip-style selection toolbar, translation, screenshots, OCR and voice input. Selected text can be translated or read aloud with services you configure, hotkeys take region or scrolling screenshots and read their text with built-in local OCR or online services, and voice input can polish or translate what it hears.",
+		"zh-CN": "用 MyGo 原生 UI 构建的效率工具，集类 PopClip 的划词助手、翻译、截图、OCR 与语音输入于一体。划词后可调用自行配置的翻译和朗读服务；快捷键可进行选区截图、滚动截图和截图识别，OCR 可用自带的本地服务或自定义的在线服务；语音输入可选择对识别结果进行润色或翻译。",
+		"zh-TW": "以 MyGo 原生 UI 打造的效率工具，集類 PopClip 的劃詞助手、翻譯、截圖、OCR 與語音輸入於一身。劃詞後可呼叫自行設定的翻譯和朗讀服務；快捷鍵可進行選取範圍截圖、捲動截圖和截圖辨識，OCR 可用內建的本機服務或自訂的線上服務；語音輸入可選擇對辨識結果進行潤飾或翻譯。",
+		"ja": "MyGo のネイティブ UI で作られた効率化ツールで、PopClip 風の選択テキストツールバー、翻訳、スクリーンショット、OCR、音声入力をまとめています。選択したテキストは設定した翻訳・読み上げサービスで翻訳や読み上げができ、ショートカットキーで範囲指定やスクロールのスクリーンショット、文字認識を呼び出せます。OCR は内蔵のローカルサービスか任意のオンラインサービスを使え、音声入力では認識した内容を整えたり翻訳したりする後処理を選べます。",
+		"ko": "MyGo의 네이티브 UI로 만든 생산성 도구로, PopClip 같은 텍스트 선택 도우미, 번역, 스크린샷, OCR, 음성 입력을 하나로 묶었습니다. 선택한 텍스트는 설정한 번역·읽기 서비스로 번역하거나 읽어 주고, 단축키로 영역 캡처, 스크롤 캡처, 캡처 텍스트 인식을 실행하며, OCR은 내장 로컬 서비스나 원하는 온라인 서비스를 씁니다. 음성 입력은 인식한 내용을 다듬거나 번역하는 후처리를 고를 수 있습니다."
+	},
+	"screenshot": "manggo.webp",
+	"added": "2026-12-02T16:19:31Z"
+}
