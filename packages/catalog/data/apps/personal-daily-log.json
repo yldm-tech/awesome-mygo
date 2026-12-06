@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "personal-daily-log",
+	"name": "Personal Daily Log",
+	"author": "RoxyXu151",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux"
+	],
+	"group": "notes",
+	"url": "https://github.com/RoxyXu151/daily-log",
+	"repo": "RoxyXu151/daily-log",
+	"summary": {
+		"en": "Turns a day's activity in Zotero, Todoist, GitHub and more into an AI-written three-part journal.",
+		"zh-CN": "汇集 Zotero、Todoist、GitHub 等来源的活动，由 AI 写成三段日记。",
+		"zh-TW": "彙整 Zotero、Todoist、GitHub 等來源的活動，由 AI 寫成三段日記。",
+		"ja": "Zotero、Todoist、GitHub などの一日の活動を、AI が三つの時間帯の日記にまとめる。",
+		"ko": "Zotero, Todoist, GitHub 등의 활동을 AI가 오전·오후·저녁 일기로 정리합니다."
+	},
+	"description": {
+		"en": "A local-first daily journal whose Linux and Windows desktop client is drawn with MyGo's native UI. It gathers a day's activity from Zotero, Todoist, GitHub, Obsidian and more, and an OpenAI-compatible model writes it into morning, afternoon and evening entries linked to their evidence. A CLI shares the same SQLite data, and an Android browser can pair with it over HTTPS.",
+		"zh-CN": "本地优先的个人日志工作台，Linux 与 Windows 桌面端由 MyGo 原生 UI 绘制。它汇集 Zotero、Todoist、GitHub、Obsidian 等来源的当日活动，由 OpenAI 兼容模型整理成上午、下午、晚上三段事项，并附上原始证据。CLI 共用同一份 SQLite 数据，Android 浏览器也可通过 HTTPS 配对访问。",
+		"zh-TW": "本機優先的個人日誌工作台，Linux 與 Windows 桌面版由 MyGo 原生 UI 繪製。它彙整 Zotero、Todoist、GitHub、Obsidian 等來源的當日活動，由 OpenAI 相容模型整理成上午、下午、晚上三段事項，並附上原始證據。CLI 共用同一份 SQLite 資料，Android 瀏覽器也能透過 HTTPS 配對存取。",
+		"ja": "ローカルファーストの日記ワークベンチで、Linux と Windows のデスクトップ版は MyGo のネイティブ UI で描かれています。Zotero、Todoist、GitHub、Obsidian などからその日の活動を集め、OpenAI 互換のモデルが午前・午後・夜の項目にまとめ、それぞれに元の証拠をひも付けます。CLI も同じ SQLite のデータを使い、Android のブラウザーからは HTTPS でペアリングして開けます。",
+		"ko": "로컬 우선 일지 작업 도구로, Linux와 Windows 데스크톱 앱은 MyGo의 네이티브 UI로 그렸습니다. Zotero, Todoist, GitHub, Obsidian 등에서 하루 활동을 모아 OpenAI 호환 모델이 오전, 오후, 저녁 항목으로 정리하고 각 항목을 원래 근거와 연결합니다. CLI도 같은 SQLite 데이터를 쓰며, Android 브라우저에서는 HTTPS로 페어링해 열 수 있습니다."
+	},
+	"icon": {
+		"file": "personal-daily-log.webp"
+	},
+	"screenshot": "personal-daily-log.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
