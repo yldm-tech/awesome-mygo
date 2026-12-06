@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "downloadx",
+	"name": "DownloadX",
+	"author": "neko233-com",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://github.com/neko233-com/DownloadX",
+	"repo": "neko233-com/DownloadX",
+	"summary": {
+		"en": "Multi-connection download manager for HTTP, FTP, HLS, DASH and BitTorrent, with resume.",
+		"zh-CN": "多连接下载管理器，支持 HTTP、FTP、HLS、DASH 与 BT，可断点续传。",
+		"zh-TW": "多連線下載管理器，支援 HTTP、FTP、HLS、DASH 與 BT，可斷點續傳。",
+		"ja": "HTTP・FTP・HLS・DASH・BitTorrent 対応、途中から再開できる多接続ダウンローダー。",
+		"ko": "HTTP, FTP, HLS, DASH, BitTorrent를 이어받기로 받는 다중 연결 다운로더."
+	},
+	"description": {
+		"en": "A download manager for Windows and Apple Silicon Macs, drawn with MyGo's native UI and no web view. It splits HTTP and FTP downloads into 16 parallel connections, resumes interrupted ones and also fetches HLS, DASH and BitTorrent. It keeps running in the tray and takes browser downloads from a Chrome and Edge extension; releases ship a Windows MSI, and the Mac DMG is built from source.",
+		"zh-CN": "适用于 Windows 与 Apple Silicon Mac 的下载管理器，由 MyGo 原生 UI 绘制，没有 Web 视图。HTTP 与 FTP 下载拆成 16 路并行连接，中断后可续传，也能下载 HLS、DASH 与 BitTorrent。关闭窗口后在托盘继续运行，并通过 Chrome 与 Edge 扩展接管浏览器下载。发布版提供 Windows MSI，Mac 版 DMG 需从源码自行构建。",
+		"zh-TW": "適用於 Windows 與 Apple Silicon Mac 的下載管理器，由 MyGo 原生 UI 繪製，沒有 Web 視圖。HTTP 與 FTP 下載拆成 16 條並行連線，中斷後可續傳，也能下載 HLS、DASH 與 BitTorrent。關閉視窗後在系統匣繼續執行，並透過 Chrome 與 Edge 擴充功能接手瀏覽器下載。正式版提供 Windows MSI，Mac 版 DMG 需從原始碼自行建置。",
+		"ja": "Windows と Apple Silicon Mac 向けのダウンロードマネージャー。MyGo のネイティブ UI で描かれ、Web ビューはありません。HTTP と FTP のダウンロードは 16 本の並列接続に分け、中断しても続きから再開でき、HLS、DASH、BitTorrent にも対応します。ウィンドウを閉じてもトレイで動き続け、Chrome・Edge の拡張機能からブラウザーのダウンロードを引き継ぎます。配布は Windows 用 MSI で、Mac 用 DMG はソースからビルドします。",
+		"ko": "Windows와 Apple Silicon Mac용 다운로드 관리자로, MyGo의 네이티브 UI로 그렸으며 웹 뷰가 없습니다. HTTP와 FTP 다운로드를 16개의 병렬 연결로 나누고 중단되어도 이어받으며, HLS, DASH, BitTorrent도 받습니다. 창을 닫아도 트레이에서 계속 동작하고 Chrome·Edge 확장 프로그램으로 브라우저 다운로드를 넘겨받습니다. 릴리스는 Windows MSI이며 Mac용 DMG는 소스에서 직접 빌드합니다."
+	},
+	"icon": {
+		"file": "downloadx.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "downloadx.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
