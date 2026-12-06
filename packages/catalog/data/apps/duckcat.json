@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "duckcat",
+	"name": "Duckcat",
+	"author": "mengdu",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/mengdu/duckcat",
+	"repo": "mengdu/duckcat",
+	"summary": {
+		"en": "A native desktop SQL client for DuckDB: write queries, browse attached databases and inspect results.",
+		"zh-CN": "原生 DuckDB 桌面 SQL 客户端：编写查询、浏览已附加的数据库、查看结果。",
+		"zh-TW": "原生 DuckDB 桌面 SQL 用戶端：撰寫查詢、瀏覽已附加的資料庫、檢視結果。",
+		"ja": "DuckDB 用のネイティブなデスクトップ SQL クライアント。クエリ作成から結果の確認まで。",
+		"ko": "DuckDB용 네이티브 데스크톱 SQL 클라이언트. 쿼리 작성, 데이터베이스 탐색, 결과 확인."
+	},
+	"description": {
+		"en": "A DuckDB SQL client for macOS, Windows and Linux, written in Go with duckdb-go and drawn with MyGo's GPU-rendered native UI. It offers query tabs with SQL completion, browses the schemas, tables and columns of attached databases, cancels long-running queries, and shows results in a grid or JSON view that exports to CSV, JSON or NDJSON. DuckDB extensions install from inside the app.",
+		"zh-CN": "面向 DuckDB 的 SQL 客户端，支持 macOS、Windows 与 Linux，用 Go 和 duckdb-go 编写，由 MyGo 的 GPU 渲染原生 UI 绘制。支持多标签查询与 SQL 补全，可浏览已附加数据库的模式、表和列，能取消长时间运行的查询；结果以表格或 JSON 视图查看，并可导出为 CSV、JSON 或 NDJSON。DuckDB 扩展可在应用内直接安装。",
+		"zh-TW": "專為 DuckDB 打造的 SQL 用戶端，支援 macOS、Windows 與 Linux，以 Go 和 duckdb-go 撰寫，由 MyGo 的 GPU 繪製原生 UI 呈現。提供多分頁查詢與 SQL 自動完成，可瀏覽已附加資料庫的結構描述、資料表和欄位，也能中止執行過久的查詢；結果以表格或 JSON 檢視，並可匯出為 CSV、JSON 或 NDJSON。DuckDB 擴充功能可直接在應用程式內安裝。",
+		"ja": "Go と duckdb-go で書かれ、MyGo の GPU 描画によるネイティブ UI で描かれた、macOS・Windows・Linux 向けの DuckDB 用 SQL クライアント。複数タブでのクエリ作成と SQL 補完、接続したデータベースのスキーマ・テーブル・カラムの閲覧、時間のかかるクエリの中断ができ、結果はグリッドか JSON 表示で確認して CSV・JSON・NDJSON に書き出せます。DuckDB の拡張機能はアプリ内からインストールできます。",
+		"ko": "Go와 duckdb-go로 작성하고 MyGo의 GPU 렌더링 네이티브 UI로 그린 macOS·Windows·Linux용 DuckDB SQL 클라이언트입니다. 여러 탭에서 SQL 자동 완성으로 쿼리를 작성하고, 연결한 데이터베이스의 스키마, 테이블, 열을 둘러보며, 오래 걸리는 쿼리를 취소할 수 있습니다. 결과는 그리드나 JSON 보기로 확인하고 CSV, JSON, NDJSON으로 내보내며, DuckDB 확장은 앱에서 바로 설치합니다."
+	},
+	"icon": {
+		"file": "duckcat.webp"
+	},
+	"screenshot": "duckcat.webp",
+	"added": "2026-12-05T09:46:23Z"
+}
