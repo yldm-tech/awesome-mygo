@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "birdview",
+	"name": "Birdview",
+	"author": "Darastas",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/Darastas/Birdview",
+	"repo": "Darastas/Birdview",
+	"summary": {
+		"en": "An Android birdwatching app with seasonal guides, a bird catalog, nearby sightings and a journal.",
+		"zh-CN": "Android 观鸟应用：时令指南、鸟类图鉴、周边目击与本机观鸟日志。",
+		"zh-TW": "Android 賞鳥 App：當季指南、鳥類圖鑑、周邊目擊與本機賞鳥日誌。",
+		"ja": "Android 向け野鳥観察アプリ。季節のガイド、鳥類図鑑、周辺の目撃情報、ローカルの観察記録。",
+		"ko": "Android용 탐조 앱. 계절별 가이드, 조류 도감, 주변 관찰 소식과 로컬 탐조 일지."
+	},
+	"description": {
+		"en": "An Android birdwatching app drawn with MyGo's native UI, released as an APK for Android 8.0 and later. It suggests which birds to look for in your province each month, browses Chinese bird checklists with photos and recorded calls, and with a free eBird API key adds nearby sightings, rarities and hotspots. Journal entries with photos and field recordings stay on the phone.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Android 观鸟应用，以 APK 发布，支持 Android 8.0 及以上。它按月份列出所在省区值得关注的鸟种，可浏览附带照片与鸟鸣录音的中文鸟类名录，填入免费的 eBird API Key 后还能查看周边目击、珍稀记录与观鸟热点。带照片和野外录音的观鸟日志只保存在手机本地。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Android 賞鳥 App，以 APK 發布，支援 Android 8.0 以上。它依月份列出所在省區值得留意的鳥種，可瀏覽附有照片與鳥鳴錄音的中文鳥類名錄，填入免費的 eBird API Key 後還能查看周邊目擊、稀有紀錄與賞鳥熱點。附照片和野外錄音的賞鳥日誌只存在手機本機。",
+		"ja": "MyGo のネイティブ UI で描かれた Android 向けの野鳥観察アプリで、Android 8.0 以降に対応した APK として配布されています。住んでいる省・地域で今月注目すべき鳥を示し、写真と鳴き声の録音つきで中国語の鳥類リストを閲覧でき、無料の eBird API キーを入れると周辺の目撃情報、珍しい記録、観察スポットも表示されます。写真や野外録音を添えた観察記録はスマートフォンの中だけに保存されます。",
+		"ko": "MyGo의 네이티브 UI로 그린 Android용 탐조 앱으로, Android 8.0 이상을 지원하는 APK로 배포됩니다. 사는 성·지역에서 이달에 주목할 새를 알려 주고, 사진과 울음소리 녹음이 담긴 중국어 조류 목록을 살펴볼 수 있으며, 무료 eBird API 키를 넣으면 주변 관찰 기록, 희귀종 기록, 탐조 명소도 보여 줍니다. 사진과 현장 녹음을 곁들인 탐조 일지는 휴대폰에만 저장됩니다."
+	},
+	"icon": {
+		"file": "birdview.webp"
+	},
+	"screenshot": "birdview.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
