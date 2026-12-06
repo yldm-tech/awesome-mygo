@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "easypub",
+	"name": "EasyPub",
+	"author": "buglyz",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/buglyz/easypub-mygo",
+	"repo": "buglyz/easypub-mygo",
+	"summary": {
+		"en": "Converts TXT novels to EPUB, with chapter detection, a live style preview and batch conversion.",
+		"zh-CN": "把 TXT 小说转成 EPUB，自动识别章节，样式实时预览，支持批量转换。",
+		"zh-TW": "將 TXT 小說轉成 EPUB，自動辨識章節，樣式即時預覽，支援批次轉換。",
+		"ja": "TXT の小説を EPUB に変換。章の自動認識、スタイルのライブプレビュー、一括変換に対応。",
+		"ko": "TXT 소설을 EPUB으로 변환. 장 자동 인식, 스타일 실시간 미리보기, 일괄 변환 지원."
+	},
+	"description": {
+		"en": "A Go rewrite of the classic EasyPub that turns TXT novels into EPUB 2.0, with optional MOBI. It detects encoding and chapters, lets you rename, merge and split chapters, tunes Chinese typesetting with a live page preview and converts whole folders at once. This is its desktop app, drawn with MyGo's native UI with no WebView; the CLI, WebUI and Docker versions are made without MyGo.",
+		"zh-CN": "用 Go 重写经典工具 EasyPub，把 TXT 小说转成 EPUB 2.0，也可同时生成 MOBI。它自动探测编码、识别章节，可重命名、合并和按行切分章节，调整中文排版参数时纸张预览实时刷新，还能整个文件夹批量转换。这里收录的是由 MyGo 原生 UI 绘制、不依赖 WebView 的桌面端；同一项目的 CLI、WebUI 与 Docker 版不使用 MyGo。",
+		"zh-TW": "以 Go 重寫經典工具 EasyPub，將 TXT 小說轉成 EPUB 2.0，也能同時產出 MOBI。它會自動偵測編碼、辨識章節，可重新命名、合併與按行切分章節，調整中文排版參數時紙張預覽即時更新，還能整個資料夾批次轉換。這裡收錄的是以 MyGo 原生 UI 繪製、不依賴 WebView 的桌面版；同一專案的 CLI、WebUI 與 Docker 版本並未使用 MyGo。",
+		"ja": "定番ツール EasyPub を Go で書き直し、TXT の小説を EPUB 2.0 に変換します。MOBI の同時出力にも対応。文字コードと章を自動で認識し、章の名前変更・結合・行単位の分割ができ、中国語組版の設定は紙面プレビューにすぐ反映され、フォルダーごとの一括変換も可能です。ここで紹介するのは MyGo のネイティブ UI で描かれ、WebView を使わないデスクトップ版で、CLI・WebUI・Docker 版は MyGo を使わずに作られています。",
+		"ko": "고전 도구 EasyPub을 Go로 다시 작성해 TXT 소설을 EPUB 2.0으로 변환하며, MOBI도 함께 만들 수 있습니다. 인코딩과 장을 자동 인식하고, 장 이름 변경·병합·분할이 가능하며, 중국어 조판 설정을 실시간 미리보기로 확인하고 폴더째 일괄 변환할 수 있습니다. 이 항목은 MyGo 네이티브 UI로 그린 WebView 없는 데스크톱 버전이며, CLI, WebUI, Docker 버전은 MyGo 없이 만들어졌습니다."
+	},
+	"icon": {
+		"file": "easypub.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "easypub.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
