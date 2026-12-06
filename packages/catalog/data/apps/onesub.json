@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "onesub",
+	"name": "OneSub",
+	"author": "OUBIGFA",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "media",
+	"url": "https://github.com/OUBIGFA/OneSub",
+	"repo": "OUBIGFA/OneSub",
+	"summary": {
+		"en": "Local-first Windows subtitle workbench: speech recognition, AI translation, proofreading, burn-in.",
+		"zh-CN": "本地优先的 Windows 字幕工作台：语音识别、AI 翻译、校对与硬字幕压制。",
+		"zh-TW": "本地優先的 Windows 字幕工作台：語音辨識、AI 翻譯、校對與燒錄字幕。",
+		"ja": "ローカル優先の Windows 向け字幕ワークベンチ。音声認識、AI 翻訳、校正、字幕焼き込みまで。",
+		"ko": "로컬 우선 Windows 자막 작업 도구. 음성 인식, AI 번역, 교정, 영상 자막 입히기까지."
+	},
+	"description": {
+		"en": "A Windows subtitle workbench built with MyGo that runs on WebView2. It recognizes speech locally with Qwen3-ASR or sherpa-onnx models, translates through an AI service you configure, and keeps original, optimized and translated tracks apart. It imports SRT, VTT, ASS and SSA, and exports subtitles or burns them into video; recognition, editing and export need no cloud account.",
+		"zh-CN": "基于 MyGo 构建、运行在 WebView2 上的 Windows 字幕工作台。用 Qwen3-ASR 或 sherpa-onnx 模型在本机识别语音，通过你自己配置的 AI 服务翻译，原始字幕、优化字幕与译文三轨互相独立。可导入 SRT、VTT、ASS 和 SSA，导出字幕或压制进视频；本地识别、编辑和导出都不需要云账号。",
+		"zh-TW": "以 MyGo 打造、執行於 WebView2 的 Windows 字幕工作台。用 Qwen3-ASR 或 sherpa-onnx 模型在本機辨識語音，透過你自行設定的 AI 服務翻譯，原始字幕、優化字幕與譯文三軌各自獨立。可匯入 SRT、VTT、ASS 和 SSA，匯出字幕或燒錄進影片；本機辨識、編輯和匯出都不需要雲端帳號。",
+		"ja": "MyGo で作られ、WebView2 上で動く Windows 向けの字幕ワークベンチ。Qwen3-ASR や sherpa-onnx のモデルで音声を手元で認識し、自分で設定した AI サービスで翻訳します。元の字幕、最適化した字幕、訳文はそれぞれ別のトラックに保たれます。SRT、VTT、ASS、SSA を読み込み、字幕として書き出すか動画に焼き込めます。ローカルでの認識、編集、書き出しにクラウドのアカウントは要りません。",
+		"ko": "MyGo로 만들고 WebView2 위에서 동작하는 Windows용 자막 작업 도구입니다. Qwen3-ASR나 sherpa-onnx 모델로 음성을 내 컴퓨터에서 인식하고, 직접 설정한 AI 서비스로 번역하며, 원본 자막, 최적화 자막, 번역문을 각각 별도 트랙으로 유지합니다. SRT, VTT, ASS, SSA를 가져와 자막으로 내보내거나 영상에 입힐 수 있고, 로컬 인식과 편집, 내보내기에는 클라우드 계정이 필요 없습니다."
+	},
+	"icon": {
+		"file": "onesub.webp"
+	},
+	"screenshot": "onesub.webp",
+	"added": "2026-12-06T02:31:23Z"
+}
