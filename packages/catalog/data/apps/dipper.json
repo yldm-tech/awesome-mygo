@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dipper",
+	"name": "Dipper",
+	"author": "steampixel007",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/steampixel007/Dipper",
+	"repo": "steampixel007/Dipper",
+	"summary": {
+		"en": "Follows anime from Mikan, downloads new episodes on its own and resumes where you left off.",
+		"zh-CN": "原生桌面追番工具：浏览 Mikan 新番，自动下载新集，从上次停下的地方续播。",
+		"zh-TW": "原生桌面追番工具：瀏覽 Mikan 新番，自動下載新集數，從上次停下的地方接著播。",
+		"ja": "Mikan の新作アニメを追い、新しい話を自動でダウンロードして続きから再生するネイティブアプリ。",
+		"ko": "Mikan에서 신작 애니를 골라 새 에피소드를 자동으로 받고 이어서 재생하는 네이티브 앱."
+	},
+	"description": {
+		"en": "A desktop app for following seasonal anime, drawn with MyGo's native UI with downloading built in: no browser wrapper, no separate BT client. It browses Mikan by season or title, picks a release by your subtitle and quality preferences, downloads new episodes of followed shows from the tray, and resumes them to the second in mpv or IINA. The interface is in Simplified Chinese.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的桌面追番工具，内置下载，不套浏览器，也不需要另装 BT 客户端。可按季度或标题浏览 Mikan，按字幕语言与画质偏好挑选版本，在系统托盘中自动下载所追番剧的新集，并在 mpv 或 IINA 中精确到秒续播。界面目前为简体中文。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的桌面追番工具，內建下載功能，不包瀏覽器，也不必另裝 BT 用戶端。可依季度或標題瀏覽 Mikan，依字幕語言與畫質偏好挑選版本，在系統匣中自動下載追蹤番劇的新集數，並在 mpv 或 IINA 中精確到秒接續播放。介面目前為簡體中文。",
+		"ja": "MyGo のネイティブ UI で描かれた、ダウンロード機能内蔵のアニメ追っかけ用デスクトップアプリ。ブラウザーのラッパーではなく、別途 BT クライアントも要りません。Mikan を季節やタイトルで探し、字幕言語と画質の好みに合わせてリリースを選び、フォロー中の作品の新しい話をシステムトレイから自動でダウンロードして、mpv や IINA で秒単位まで続きから再生します。UI は現在簡体字中国語のみです。",
+		"ko": "MyGo의 네이티브 UI로 그린 애니 추적용 데스크톱 앱으로, 다운로드 기능이 내장되어 브라우저 래퍼도 별도 BT 클라이언트도 필요 없습니다. 시즌이나 제목으로 Mikan을 둘러보고, 자막 언어와 화질 선호에 맞춰 릴리스를 고르며, 구독한 작품의 새 에피소드를 시스템 트레이에서 자동으로 받고, mpv나 IINA에서 초 단위로 이어서 재생합니다. 인터페이스는 현재 중국어 간체로만 제공됩니다."
+	},
+	"icon": {
+		"file": "dipper.webp"
+	},
+	"screenshot": "dipper.webp",
+	"added": "2026-12-05T14:34:23Z"
+}
