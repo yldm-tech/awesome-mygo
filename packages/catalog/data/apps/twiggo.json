@@ -1,0 +1,30 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "twiggo",
+	"name": "Twiggo",
+	"author": "Uno5&",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://twiggo.tcommon.top/",
+	"summary": {
+		"en": "A note outliner in a drawer docked to the screen edge: slide the mouse in to open it, out to hide it.",
+		"zh-CN": "贴在屏幕边缘的抽屉式大纲笔记：鼠标滑入即出，移出即隐。",
+		"zh-TW": "貼在螢幕邊緣的抽屜式大綱筆記：滑鼠滑入即出，移出即隱。",
+		"ja": "画面の端に収まる引き出し型のアウトライナー。マウスを寄せると開き、離すと隠れる。",
+		"ko": "화면 가장자리에 붙는 서랍형 아웃라인 노트. 마우스를 대면 열리고 떼면 숨습니다."
+	},
+	"description": {
+		"en": "A desktop note outliner that lives in a floating drawer docked to the screen edge: it slides out when the mouse reaches it and hides when the mouse leaves, so there is no window to switch to. Notes form a tree with unlimited levels, are stored locally first and can be exported freely, and combine Markdown, org-mode and two-way links. It is built with MyGo's native UI.",
+		"zh-CN": "一款停靠在屏幕边缘的悬浮抽屉式桌面大纲笔记，鼠标滑到边缘即弹出，移开即隐藏，无需切换窗口。笔记以无限层级的树状大纲组织，本地优先，可自由导出，并结合了 Markdown、org-mode 与双向链接。基于 MyGo 原生 UI 构建。",
+		"zh-TW": "一款停靠在螢幕邊緣的懸浮抽屜式桌面大綱筆記，滑鼠滑到邊緣即彈出，移開即隱藏，不必切換視窗。筆記以無限層級的樹狀大綱組織，本機優先，可自由匯出，並結合 Markdown、org-mode 與雙向連結。以 MyGo 原生 UI 打造。",
+		"ja": "画面の端に収まるフローティングの引き出しで動くデスクトップ用アウトラインノート。マウスを端に寄せると開き、離すと隠れるので、ウィンドウを切り替える必要がありません。ノートは階層に制限のないツリーで整理し、ローカルファーストで自由に書き出せ、Markdown、org-mode、双方向リンクを組み合わせて使えます。MyGo のネイティブ UI で作られています。",
+		"ko": "화면 가장자리에 붙는 떠 있는 서랍 형태의 데스크톱 아웃라인 노트입니다. 마우스를 가장자리에 대면 열리고 떼면 숨어서 창을 전환할 필요가 없습니다. 노트는 단계 제한 없는 트리로 정리하고, 로컬 우선으로 저장하며 자유롭게 내보낼 수 있고, Markdown, org-mode, 양방향 링크를 함께 씁니다. MyGo의 네이티브 UI로 만들었습니다."
+	},
+	"screenshot": "twiggo.webp",
+	"added": "2026-12-06T01:49:01Z"
+}
