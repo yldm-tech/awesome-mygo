@@ -2,12 +2,14 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "quick-scan",
 	"name": "快速扫描（quick-scan）",
-	"author": "xiyaowong",
+	"author": "vleny",
 	"kind": "native",
-	"platforms": ["win"],
+	"platforms": [
+		"win"
+	],
 	"group": "devices",
-	"url": "https://github.com/xiyaowong/quick-scan",
-	"repo": "xiyaowong/quick-scan",
+	"url": "https://github.com/vleny/quick-scan",
+	"repo": "vleny/quick-scan",
 	"summary": {
 		"en": "Scans from network printers on Windows over eSCL and exports PDF or JPG, with no vendor drivers.",
 		"zh-CN": "Windows 扫描工具：通过 eSCL 扫描，导出 PDF 或 JPG，无需驱动。",
