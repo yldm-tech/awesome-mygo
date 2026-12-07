@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tuios",
+	"name": "tuios",
+	"author": "Gaurav-Gosain",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://tuios.dev",
+	"repo": "Gaurav-Gosain/tuios",
+	"summary": {
+		"en": "A terminal multiplexer and window manager that shows what your coding agents are doing.",
+		"zh-CN": "终端复用器与窗口管理器，随时显示你的编程智能体在做什么。",
+		"zh-TW": "終端機多工器與視窗管理器，隨時顯示你的程式設計代理在做什麼。",
+		"ja": "コーディングエージェントの状態がわかる、ターミナルマルチプレクサー兼ウィンドウマネージャー。",
+		"ko": "코딩 에이전트의 상태를 보여 주는 터미널 멀티플렉서이자 창 관리자."
+	},
+	"description": {
+		"en": "tuios is a terminal multiplexer and window manager with workspaces and BSP tiling, whose daemon keeps sessions alive, reaches other machines and shows whether the coding agents in your panes are working, waiting or done, with an Inbox for their approvals and questions. MyGo builds only guios, its desktop app drawn with MyGo's native UI; tuios itself runs in your terminal, built on Bubble Tea.",
+		"zh-CN": "tuios 是一款终端复用器与窗口管理器，支持工作区和 BSP 平铺。它的守护进程让会话常驻、可连接其他机器，并显示各窗格里的编程智能体是在工作、等你回应还是已完成，审批和提问都汇总在 Inbox 里。MyGo 只构建其中的 guios，即用 MyGo 原生 UI 绘制的桌面应用；tuios 本身基于 Bubble Tea，运行在终端里。",
+		"zh-TW": "tuios 是一款終端機多工器與視窗管理器，支援工作區和 BSP 平鋪。它的背景服務讓工作階段持續存在、可連到其他機器，並顯示各窗格裡的程式設計代理是在工作、等你回應還是已完成，核准和提問都彙整在 Inbox 裡。MyGo 只建置其中的 guios，也就是用 MyGo 原生 UI 繪製的桌面應用程式；tuios 本身以 Bubble Tea 打造，在終端機裡執行。",
+		"ja": "tuios はワークスペースと BSP タイリングを備えたターミナルマルチプレクサー兼ウィンドウマネージャーです。デーモンがセッションを保ち、ほかのマシンにもつながり、ペインで動くコーディングエージェントが作業中か、入力待ちか、完了したかを表示して、承認や質問は Inbox にまとめます。MyGo でビルドされるのは、MyGo のネイティブ UI で描かれたデスクトップアプリ guios だけで、tuios 本体は Bubble Tea で作られ、ターミナルの中で動きます。",
+		"ko": "tuios는 워크스페이스와 BSP 타일링을 갖춘 터미널 멀티플렉서이자 창 관리자입니다. 데몬이 세션을 유지하고 다른 머신에도 연결하며, 패널 속 코딩 에이전트가 작업 중인지, 응답을 기다리는지, 끝났는지 보여 주고 승인과 질문은 Inbox에 모읍니다. MyGo로 빌드하는 것은 MyGo의 네이티브 UI로 그린 데스크톱 앱 guios뿐이며, tuios 본체는 Bubble Tea로 만들어 터미널 안에서 실행됩니다."
+	},
+	"icon": {
+		"file": "tuios.webp"
+	},
+	"screenshot": "tuios.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
