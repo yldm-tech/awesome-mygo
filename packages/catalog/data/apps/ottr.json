@@ -4,7 +4,9 @@
 	"name": "Ottr",
 	"author": "QinYangWang",
 	"kind": "native",
-	"platforms": ["win"],
+	"platforms": [
+		"win"
+	],
 	"group": "media",
 	"url": "https://github.com/QinYangWang/ottr",
 	"repo": "QinYangWang/ottr",
@@ -26,8 +28,5 @@
 	"icon": {
 		"file": "ottr.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"added": "2026-11-05T11:28:55Z"
 }
