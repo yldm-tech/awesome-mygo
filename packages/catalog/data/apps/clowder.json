@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clowder",
+	"name": "Clowder",
+	"author": "AndPuQing",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/AndPuQing/clowder",
+	"repo": "AndPuQing/clowder",
+	"summary": {
+		"en": "Shares a local port with another machine over a peer-to-peer WireGuard tunnel, with no account.",
+		"zh-CN": "通过点对点 WireGuard 隧道把本地端口分享给另一台机器，无需账号。",
+		"zh-TW": "透過點對點 WireGuard 通道把本機連接埠分享給另一台電腦，不需帳號。",
+		"ja": "ピアツーピアの WireGuard トンネルで、ローカルのポートを別のマシンに共有。アカウント不要。",
+		"ko": "계정 없이 P2P WireGuard 터널로 로컬 포트를 다른 컴퓨터와 공유합니다."
+	},
+	"description": {
+		"en": "Shares a local port with another machine through a short address or QR code, with no account, server or root. The tunnel is WireGuard-encrypted and peer-to-peer, relayed through DERP when needed, and can carry UDP, a SOCKS5 proxy, a remote shell and read-only files. MyGo's native UI draws the desktop app; the clowderd CLI for headless machines is a separate binary.",
+		"zh-CN": "只需一串短地址或二维码，就能把本地端口分享给另一台机器，无需账号、服务器或 root 权限。隧道经 WireGuard 加密，优先点对点直连，必要时经 DERP 中继，还能转发 UDP，并提供 SOCKS5 代理、远程 shell 和只读文件共享。桌面应用由 MyGo 原生 UI 绘制，面向无界面服务器的 clowderd 命令行工具则是单独的程序。",
+		"zh-TW": "只要一串短位址或 QR 碼，就能把本機連接埠分享給另一台電腦，不需帳號、伺服器或 root 權限。通道經 WireGuard 加密，優先點對點直連，必要時經 DERP 中繼，還能轉送 UDP，並提供 SOCKS5 代理、遠端 shell 與唯讀檔案分享。桌面應用程式由 MyGo 原生 UI 繪製，供無介面伺服器使用的 clowderd 命令列工具則是獨立的程式。",
+		"ja": "短いアドレスか QR コードを渡すだけで、ローカルのポートを別のマシンに共有できます。アカウントもサーバーも root 権限も要りません。トンネルは WireGuard で暗号化され、可能なら直接、必要なら DERP 経由で中継し、UDP、SOCKS5 プロキシ、リモートシェル、読み取り専用のファイル共有にも使えます。デスクトップアプリは MyGo のネイティブ UI で描かれ、ヘッドレス向けの CLI clowderd は別のバイナリです。",
+		"ko": "짧은 주소나 QR 코드만 건네면 로컬 포트를 다른 컴퓨터에 공유할 수 있으며, 계정도 서버도 root 권한도 필요 없습니다. 터널은 WireGuard로 암호화되고 가능하면 직접, 아니면 DERP로 중계되며 UDP, SOCKS5 프록시, 원격 셸, 읽기 전용 파일 공유도 지원합니다. 데스크톱 앱은 MyGo의 네이티브 UI로 그렸고, 헤드리스용 CLI clowderd는 별도 바이너리입니다."
+	},
+	"icon": {
+		"file": "clowder.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "clowder.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
