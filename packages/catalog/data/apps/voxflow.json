@@ -2,14 +2,14 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "voxflow",
 	"name": "VoxFlow 声流",
-	"author": "webkubor",
+	"author": "xianling-music",
 	"kind": "web",
 	"platforms": [
 		"mac"
 	],
 	"group": "media",
-	"url": "https://github.com/webkubor/voxflow",
-	"repo": "webkubor/voxflow",
+	"url": "https://github.com/xianling-music/voxflow",
+	"repo": "xianling-music/voxflow",
 	"summary": {
 		"en": "macOS app for VoxFlow, a local AI audio workbench: voice cloning, voice design and Suno music.",
 		"zh-CN": "VoxFlow 的 macOS 版：本地 AI 声音克隆、音色设计与 Suno 音乐。",
