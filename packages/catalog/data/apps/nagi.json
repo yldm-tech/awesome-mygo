@@ -2,13 +2,15 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "nagi",
 	"name": "Nagi",
-	"author": "HeimaoLST",
+	"author": "leodonx",
 	"kind": "native",
-	"platforms": ["mac"],
+	"platforms": [
+		"mac"
+	],
 	"category": "BusinessApplication",
 	"group": "ai",
-	"url": "https://github.com/HeimaoLST/Saki",
-	"repo": "HeimaoLST/Saki",
+	"url": "https://github.com/leodonx/Saki",
+	"repo": "leodonx/Saki",
 	"summary": {
 		"en": "A desktop app for handing tasks to long-lived AI agent contacts and following their work.",
 		"zh-CN": "桌面工作台：把事项交给长期 AI Agent 联系人，并跟进进展。",
