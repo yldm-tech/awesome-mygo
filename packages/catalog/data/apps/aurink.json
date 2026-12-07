@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "aurink",
+	"name": "Aurink",
+	"author": "oysterhyd",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "notes",
+	"url": "https://github.com/oysterhyd/aurink",
+	"repo": "oysterhyd/aurink",
+	"summary": {
+		"en": "A live WYSIWYG Markdown editor for Windows that saves your files without reformatting them.",
+		"zh-CN": "Windows 上的所见即所得 Markdown 编辑器，保存时不改动你未编辑的内容。",
+		"zh-TW": "Windows 上的所見即所得 Markdown 編輯器，儲存時不更動你未編輯的內容。",
+		"ja": "Windows 向けのライブ Markdown エディター。編集していない部分は書き換えない。",
+		"ko": "Windows용 실시간 Markdown 편집기. 편집하지 않은 부분은 그대로 저장합니다."
+	},
+	"description": {
+		"en": "A Markdown editor for Windows written in pure Go and drawn with MyGo's native UI. Syntax markers show only where the caret is, a source mode is one shortcut away, and saving never touches bytes outside the blocks you edit, keeping line endings, BOM and raw HTML as they were. It renders GFM tables, MathJax and Mermaid offline, searches a whole folder, and exports HTML and PDF.",
+		"zh-CN": "用纯 Go 编写、由 MyGo 原生 UI 绘制的 Windows Markdown 编辑器。语法标记只在光标所在处显示，一键即可切换源码模式；保存时不会改动所编辑块以外的任何字节，换行符、BOM 和原始 HTML 都原样保留。支持离线渲染 GFM 表格、MathJax 和 Mermaid，可全文搜索整个文件夹，并导出 HTML 与 PDF。",
+		"zh-TW": "用純 Go 撰寫、由 MyGo 原生 UI 繪製的 Windows Markdown 編輯器。語法標記只在游標所在處顯示，一鍵即可切換原始碼模式；儲存時不會更動所編輯區塊以外的任何位元組，換行符號、BOM 和原始 HTML 都原樣保留。支援離線繪製 GFM 表格、MathJax 與 Mermaid，可全文搜尋整個資料夾，並匯出 HTML 與 PDF。",
+		"ja": "純粋な Go で書かれ、MyGo のネイティブ UI で描かれた Windows 向け Markdown エディター。構文記号はカーソルのある箇所にだけ表示され、ソースモードへはショートカットひとつで切り替えられます。保存しても編集したブロック以外は 1 バイトも変えず、改行コード、BOM、生の HTML もそのまま残ります。GFM の表、MathJax、Mermaid をオフラインで描画し、フォルダー全体の全文検索や HTML・PDF への書き出しもできます。",
+		"ko": "순수 Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows용 Markdown 편집기입니다. 문법 기호는 커서가 있는 곳에만 나타나고, 단축키 하나로 소스 모드로 전환합니다. 저장할 때 편집한 블록 밖은 한 바이트도 바꾸지 않아 줄바꿈, BOM, 원시 HTML이 그대로 남습니다. GFM 표, MathJax, Mermaid를 오프라인으로 렌더링하고, 폴더 전체를 전문 검색하며 HTML과 PDF로 내보냅니다."
+	},
+	"icon": {
+		"file": "aurink.webp"
+	},
+	"screenshot": "aurink.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
