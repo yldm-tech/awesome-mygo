@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nook",
+	"name": "Nook",
+	"author": "BigBrother168",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "agents",
+	"url": "https://github.com/BigBrother168/Nook",
+	"repo": "BigBrother168/Nook",
+	"summary": {
+		"en": "A Windows terminal for AI CLIs that blocks them without a proxy and flags any direct connection.",
+		"zh-CN": "Windows 上的 AI 命令行终端：没开代理就不让 AI 启动，直连马上标出。",
+		"zh-TW": "Windows 上的 AI 命令列終端機：沒開代理就不讓 AI 啟動，直連立刻標出。",
+		"ja": "AI CLI 向けの Windows ターミナル。プロキシがなければ起動させず、直接接続を知らせる。",
+		"ko": "AI CLI용 Windows 터미널. 프록시 없이는 실행을 막고 직접 연결을 알려 줍니다."
+	},
+	"description": {
+		"en": "A Windows terminal drawn with MyGo's native UI, where Claude Code, Codex and other AI CLIs run unchanged. It blocks an AI from starting when no proxy or TUN adapter is up, and flags any AI connection that bypasses the proxy, even outside Nook. Alongside sit past conversations, changes to keep or undo, a file tree and localhost previews.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 终端，Claude Code、Codex 等 AI 命令行原样在里面运行。没开代理或虚拟网卡（TUN）时直接拦下 AI，不让它启动；哪个 AI 绕开代理直连，包括在 Nook 外面开的，都会马上标红提醒。终端旁边还有历史对话、可保留或撤销的改动、文件树和 localhost 预览。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 Windows 終端機，Claude Code、Codex 等 AI 命令列工具原樣在裡面執行。沒開代理或虛擬網卡（TUN）時直接攔下 AI，不讓它啟動；哪個 AI 繞過代理直連，包括在 Nook 外面開的，都會立刻標紅提醒。終端機旁還有歷史對話、可保留或復原的變更、檔案樹和 localhost 預覽。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows 用ターミナルで、Claude Code や Codex などの AI CLI がそのまま動きます。プロキシや仮想 NIC（TUN）が使えないときは AI の起動を止め、プロキシを通らない直接接続は Nook の外で動く AI のものも赤く表示して知らせます。ターミナルの横には過去の会話、残すか取り消すかを選べる変更、ファイルツリー、localhost のプレビューが並びます。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows 터미널로, Claude Code, Codex 같은 AI CLI가 그대로 실행됩니다. 프록시나 가상 네트워크 어댑터(TUN)가 없으면 AI 실행을 막고, 프록시를 거치지 않은 직접 연결은 Nook 밖에서 실행한 AI까지 빨간색으로 알려 줍니다. 터미널 옆에는 지난 대화, 유지하거나 되돌릴 변경 사항, 파일 트리, localhost 미리보기가 있습니다."
+	},
+	"icon": {
+		"file": "nook.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "nook.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
