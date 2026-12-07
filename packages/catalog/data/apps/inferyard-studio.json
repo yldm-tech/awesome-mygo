@@ -4,7 +4,11 @@
 	"name": "InferYard Studio",
 	"author": "sunny0826",
 	"kind": "native",
-	"platforms": ["win", "linux", "mac"],
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
 	"group": "ai",
 	"url": "https://github.com/sunny0826/inferyard/tree/main/studio",
 	"repo": "sunny0826/inferyard",
@@ -25,9 +29,6 @@
 	"icon": {
 		"file": "inferyard-studio.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "inferyard-studio.webp",
 	"added": "2026-11-05T12:35:14Z"
 }
