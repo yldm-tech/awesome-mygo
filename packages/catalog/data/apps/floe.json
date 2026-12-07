@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "floe",
+	"name": "Floe",
+	"author": "JerryRun",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "dev",
+	"url": "https://github.com/JerryRun/floe",
+	"repo": "JerryRun/floe",
+	"summary": {
+		"en": "Windows SFTP/FTP file manager: copies between servers, edits and previews remote files.",
+		"zh-CN": "Windows SFTP/FTP 文件管理器：服务器间直传，远程文件可直接编辑和预览。",
+		"zh-TW": "Windows SFTP/FTP 檔案管理器：伺服器間直傳，遠端檔案可直接編輯與預覽。",
+		"ja": "Windows 用 SFTP/FTP ファイル管理。サーバー間転送とリモートファイルの編集・プレビュー。",
+		"ko": "Windows용 SFTP/FTP 파일 관리자. 서버 간 직접 전송, 원격 파일 편집과 미리보기."
+	},
+	"description": {
+		"en": "A Windows file manager for SFTP and FTP servers: two panes hold local folders or servers, and files dragged from one server to another move in one step, checked with SHA-256. Remote text, Markdown, images, video and PDFs open for editing or preview, and an SFTP session opens in Windows Terminal. MyGo draws the native desktop window; the same workspace also runs as a web UI in a browser.",
+		"zh-CN": "面向 Windows 的 SFTP/FTP 文件管理器：左右两栏可分别打开本地目录或服务器，在两台服务器之间拖放即可一步完成传输，并用 SHA-256 校验。远程的文本、Markdown、图片、视频和 PDF 可直接编辑或预览，SFTP 会话可在 Windows Terminal 中打开。桌面窗口由 MyGo 原生控件绘制，同一工作区也能在浏览器中以 Web UI 使用。",
+		"zh-TW": "Windows 上的 SFTP/FTP 檔案管理器：左右兩欄可分別開啟本機資料夾或伺服器，在兩台伺服器之間拖放即可一步完成傳輸，並以 SHA-256 驗證。遠端的文字、Markdown、圖片、影片和 PDF 可直接編輯或預覽，SFTP 工作階段可在 Windows Terminal 中開啟。桌面視窗由 MyGo 原生控制項繪製，同一工作區也能在瀏覽器中以 Web UI 使用。",
+		"ja": "Windows 向けの SFTP/FTP ファイルマネージャー。左右のペインにローカルフォルダーやサーバーを開き、サーバー間でドラッグするだけで一度に転送して SHA-256 で検証します。リモートのテキスト、Markdown、画像、動画、PDF をそのまま編集・プレビューでき、SFTP セッションは Windows Terminal で開けます。デスクトップウィンドウは MyGo のネイティブ UI で描かれ、同じワークスペースはブラウザーの Web UI でも使えます。",
+		"ko": "Windows용 SFTP/FTP 파일 관리자입니다. 좌우 창에 로컬 폴더나 서버를 열고, 서버 간에 끌어 놓으면 한 번에 전송하며 SHA-256으로 검증합니다. 원격 텍스트, Markdown, 이미지, 동영상, PDF를 바로 편집하거나 미리 보고, SFTP 세션을 Windows Terminal에서 엽니다. 데스크톱 창은 MyGo의 네이티브 UI로 그리며, 같은 작업 공간을 브라우저의 Web UI로도 쓸 수 있습니다."
+	},
+	"icon": {
+		"file": "floe.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "floe.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
