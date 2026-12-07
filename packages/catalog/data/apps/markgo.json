@@ -2,7 +2,7 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "markgo",
 	"name": "MarkGo",
-	"author": "xddcode",
+	"author": "markverse-app",
 	"kind": "native",
 	"platforms": [
 		"win",
@@ -10,8 +10,8 @@
 		"mac"
 	],
 	"group": "notes",
-	"url": "https://github.com/xddcode/markgo",
-	"repo": "xddcode/markgo",
+	"url": "https://github.com/markverse-app/markverse",
+	"repo": "markverse-app/markverse",
 	"summary": {
 		"en": "A local-first native Markdown editor with live preview, outline, find and replace and 12 themes.",
 		"zh-CN": "本地优先的原生 Markdown 编辑器：实时预览、大纲、查找替换，12 套写作主题。",
