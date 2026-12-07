@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mytv",
+	"name": "MyTV",
+	"author": "finetooo",
+	"kind": "native",
+	"platforms": [
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/finetooo/mytv",
+	"repo": "finetooo/mytv",
+	"summary": {
+		"en": "Yangshipin live Chinese TV on a Mac, full screen, with a native channel list and remote control.",
+		"zh-CN": "在 Mac 上全屏收看央视频直播，原生频道列表与节目单，可用遥控器换台。",
+		"zh-TW": "在 Mac 上全螢幕收看央视频直播，原生頻道列表與節目表，可用遙控器轉台。",
+		"ja": "央视频のライブ放送を Mac で全画面視聴。ネイティブのチャンネル一覧と番組表、リモコン操作に対応。",
+		"ko": "Yangshipin 라이브 TV를 Mac에서 전체 화면으로. 채널 목록·편성표·리모컨 지원."
+	},
+	"description": {
+		"en": "A macOS app for watching Yangshipin's live CCTV and satellite channels full screen, driven by the keyboard or a Xiaomi Bluetooth remote. It plays the official web player in a system WebView and draws its own channel list, program guide and status on top with MyGo's native UI, without scraping or re-streaming anything. It needs no login, and VIP channels are listed but cannot be tuned.",
+		"zh-CN": "在 Mac 上全屏收看央视频 CCTV 与卫视直播的 macOS 应用，可用键盘或小米蓝牙遥控器操作。它在系统 WebView 中播放官方网页播放器，再用 MyGo 原生 UI 在上面绘制频道列表、节目单和状态提示，不抓取也不转播任何内容。无需登录，VIP 频道会列出但无法切换。",
+		"zh-TW": "在 Mac 上全螢幕收看央视频 CCTV 與衛視直播的 macOS 應用程式，可用鍵盤或小米藍牙遙控器操作。它在系統 WebView 中播放官方網頁播放器，再用 MyGo 原生 UI 在上面繪製頻道列表、節目表和狀態提示，不擷取也不轉播任何內容。無需登入，VIP 頻道會列出但無法切換。",
+		"ja": "央视频の CCTV と衛星チャンネルのライブ放送を Mac で全画面視聴する macOS アプリ。キーボードや Xiaomi の Bluetooth リモコンで操作します。公式の Web プレーヤーをシステムの WebView で再生し、チャンネル一覧や番組表、ステータス表示は MyGo のネイティブ UI でその上に描きます。映像の取得や再配信はしません。ログインは不要で、VIP チャンネルは一覧に出ますが選局できません。",
+		"ko": "Yangshipin의 CCTV와 위성 채널 생방송을 Mac에서 전체 화면으로 보는 macOS 앱으로, 키보드나 Xiaomi 블루투스 리모컨으로 조작합니다. 공식 웹 플레이어를 시스템 WebView에서 재생하고, 채널 목록과 편성표, 상태 표시는 MyGo의 네이티브 UI로 그 위에 그립니다. 영상을 수집하거나 재전송하지 않으며, 로그인 없이 쓰고 VIP 채널은 목록에 보이지만 선택할 수 없습니다."
+	},
+	"icon": {
+		"file": "mytv.webp"
+	},
+	"screenshot": "mytv.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
