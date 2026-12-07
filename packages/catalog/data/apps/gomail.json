@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "gomail",
+	"name": "GoMail",
+	"author": "duanyongcheng",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "chat",
+	"url": "https://github.com/duanyongcheng/gomail",
+	"repo": "duanyongcheng/gomail",
+	"summary": {
+		"en": "A local-first desktop email client for Gmail, IMAP/SMTP, POP3 and Outlook, with offline search.",
+		"zh-CN": "本地优先的桌面邮件客户端，支持 Gmail、Outlook、IMAP 与 POP3。",
+		"zh-TW": "本機優先的桌面郵件用戶端，支援 Gmail、Outlook、IMAP 與 POP3。",
+		"ja": "Gmail、Outlook、IMAP、POP3 対応のローカルファーストなメールクライアント。",
+		"ko": "Gmail, Outlook, IMAP, POP3를 지원하는 로컬 우선 데스크톱 메일 클라이언트."
+	},
+	"description": {
+		"en": "A desktop email client for Gmail, IMAP/SMTP, POP3 and Outlook that keeps mail, a full-text search index and drafts on your machine, with no GoMail account or cloud server. Passwords, tokens and drafts are encrypted with a key in the OS keyring, and tracking pixels in HTML mail are blocked. The interface, in English or Chinese, is a React frontend in MyGo's web view.",
+		"zh-CN": "面向 Gmail、IMAP/SMTP、POP3 与 Outlook 的桌面邮件客户端，邮件、全文搜索索引和草稿都保存在本机，不需要 GoMail 账号，也不经过云端服务器。密码、令牌和草稿用存放在系统钥匙串中的密钥加密，HTML 邮件中的跟踪像素会被拦截。界面支持中文和英文，是运行在 MyGo Web 视图中的 React 前端。",
+		"zh-TW": "支援 Gmail、IMAP/SMTP、POP3 與 Outlook 的桌面郵件用戶端，郵件、全文搜尋索引與草稿都存在本機，不需要 GoMail 帳號，也不經過雲端伺服器。密碼、權杖與草稿以存放在系統鑰匙圈中的金鑰加密，HTML 郵件裡的追蹤像素會被阻擋。介面支援中文與英文，是在 MyGo Web 視圖中執行的 React 前端。",
+		"ja": "Gmail、IMAP/SMTP、POP3、Outlook に対応したデスクトップメールクライアント。メール、全文検索インデックス、下書きはすべて手元のマシンに置かれ、GoMail のアカウントもクラウドサーバーも必要ありません。パスワード、トークン、下書きは OS のキーチェーンに保管した鍵で暗号化され、HTML メールのトラッキングピクセルはブロックされます。画面は英語と中国語に対応し、MyGo の Web ビューで動く React のフロントエンドです。",
+		"ko": "Gmail, IMAP/SMTP, POP3, Outlook을 지원하는 데스크톱 메일 클라이언트로, 메일과 전문 검색 색인, 임시 저장 메일을 모두 내 컴퓨터에 두며 GoMail 계정이나 클라우드 서버가 필요 없습니다. 비밀번호, 토큰, 임시 저장 메일은 OS 키체인에 보관한 키로 암호화하고, HTML 메일의 추적 픽셀은 차단합니다. 인터페이스는 영어와 중국어를 지원하며, MyGo의 웹 뷰에서 실행되는 React 프런트엔드입니다."
+	},
+	"icon": {
+		"file": "gomail.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "gomail.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
