@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "aicsiy",
+	"name": "aicsiy",
+	"author": "KHWLGH",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/KHWLGH/aicsiy",
+	"repo": "KHWLGH/aicsiy",
+	"summary": {
+		"en": "An image viewer and quick editor for 28 formats, including camera RAW and HDR.",
+		"zh-CN": "支持 28 种格式（含相机 RAW 与 HDR）的看图与快速修图工具。",
+		"zh-TW": "支援 28 種格式（含相機 RAW 與 HDR）的看圖與快速修圖工具。",
+		"ja": "カメラ RAW や HDR を含む 28 形式に対応した画像ビューアー兼クイック編集ツール。",
+		"ko": "카메라 RAW와 HDR을 포함한 28가지 형식을 여는 이미지 뷰어 겸 빠른 편집기."
+	},
+	"description": {
+		"en": "An image viewer and quick editor drawn with MyGo's native UI and GPU shaders, a single pure-Go binary with no web view. It opens 28 formats, including AVIF, HEIC, JPEG XL, OpenEXR and nine camera RAW formats, with color grading, crop, straighten and annotations. Windows is the main target: full-sensor RAW and HDR display rely on it, and macOS and Linux builds can be cross-compiled.",
+		"zh-CN": "用 MyGo 原生 UI 与 GPU 着色器绘制的看图与快速修图工具，编译为单个纯 Go 程序，没有 Web 视图。支持 28 种格式，包括 AVIF、HEIC、JPEG XL、OpenEXR 和 9 种相机 RAW，可调色、裁剪、拉直和标注。主要面向 Windows，全传感器 RAW 解码与 HDR 显示依赖该系统；macOS 与 Linux 版本可自行交叉编译。",
+		"zh-TW": "用 MyGo 原生 UI 與 GPU 著色器繪製的看圖與快速修圖工具，編譯為單一純 Go 執行檔，沒有 Web 視圖。支援 28 種格式，包括 AVIF、HEIC、JPEG XL、OpenEXR 和 9 種相機 RAW，可調色、裁切、拉正與標註。主要以 Windows 為對象，全感光元件 RAW 解碼與 HDR 顯示仰賴該系統；macOS 與 Linux 版本可自行交叉編譯。",
+		"ja": "MyGo のネイティブ UI と GPU シェーダーで描かれた画像ビューアー兼クイック編集ツールで、Web ビューのない純 Go の単一バイナリです。AVIF、HEIC、JPEG XL、OpenEXR、9 種類のカメラ RAW を含む 28 形式を開け、色調補正、トリミング、傾き補正、注釈ができます。主な対象は Windows で、フルセンサーの RAW 現像と HDR 表示は Windows が前提です。macOS 版と Linux 版はクロスコンパイルで作れます。",
+		"ko": "MyGo의 네이티브 UI와 GPU 셰이더로 그린 이미지 뷰어 겸 빠른 편집기로, 웹 뷰 없는 순수 Go 단일 바이너리입니다. AVIF, HEIC, JPEG XL, OpenEXR, 9가지 카메라 RAW를 포함한 28가지 형식을 열고 색 보정, 자르기, 수평 맞추기, 주석을 지원합니다. 주 대상은 Windows로, 풀 센서 RAW 현상과 HDR 표시는 Windows가 필요하며 macOS·Linux 빌드는 크로스 컴파일로 만들 수 있습니다."
+	},
+	"icon": {
+		"file": "aicsiy.webp"
+	},
+	"screenshot": "aicsiy.webp",
+	"added": "2026-12-07T02:32:13Z"
+}
