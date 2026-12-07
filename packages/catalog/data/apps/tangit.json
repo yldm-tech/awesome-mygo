@@ -11,8 +11,8 @@
 	],
 	"group": "dev",
 	"category": "DeveloperApplication",
-	"url": "https://github.com/FleetingEcho/TanGit",
-	"repo": "FleetingEcho/TanGit",
+	"url": "https://github.com/FleetingEcho/lazygitGo",
+	"repo": "FleetingEcho/lazygitGo",
 	"summary": {
 		"en": "Native Git desktop app that pairs Lazygit's engine with visual diffs, a commit graph and an editor.",
 		"zh-CN": "用 MyGo 构建的原生 Git 桌面应用，把 Lazygit 的 Git 引擎放进可视化工作区，提供差异对比、提交图和内置编辑器。",
