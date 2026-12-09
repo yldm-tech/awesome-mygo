@@ -1,0 +1,31 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "octomarkgo",
+	"name": "OctoMarkGo",
+	"author": "1ampa55ag3",
+	"kind": "native",
+	"platforms": ["win", "linux", "mac"],
+	"category": "SecurityApplication",
+	"group": "notes",
+	"url": "https://github.com/1ampa55ag3/OctoMark/tree/OctoMarkGo",
+	"repo": "1ampa55ag3/OctoMark",
+	"summary": {
+		"en": "Offline anti-removal PDF watermarking and AES-256 batch distribution tool with Liquid Glass.",
+		"zh-CN": "纯离线防去除 PDF 烧录水印与 AES-256 批量加密分发工具，采用跨平台液态玻璃界面。",
+		"zh-TW": "純離線防去除 PDF 燒錄浮水印與 AES-256 批次加密分發工具，採用跨平台液態玻璃介面。",
+		"ja": "Liquid Glass を備えた、オフライン完結の除去耐性 PDF 透かし焼込み・AES-256 一括配布ツール。",
+		"ko": "Liquid Glass 인터페이스를 갖춘 오프라인 제거 방지 PDF 워터마크 및 AES-256 일괄 배포 도구."
+	},
+	"description": {
+		"en": "A pure Go (CGO_ENABLED=0) offline desktop app drawn with MyGo's native UI and plugins/glass Liquid Glass across macOS, Windows and Linux. Using embedded WASM PDFium and pdfcpu, it burns diagonal multi-line watermarks into page pixels with zero extractable text and applies AES-256 permission locks. Includes smart Excel/list parsing, tracking codes, per-recipient passwords, Excel-ready CSV audit ledgers, dynamic system font detection and local export history. The macOS build is signed and notarized by Apple.",
+		"zh-CN": "基于 MyGo 原生 UI 与 plugins/glass 跨平台液态玻璃打造的纯 Go（CGO_ENABLED=0）离线桌面工具，覆盖 macOS、Windows 与 Linux。内置 WASM PDFium 与 pdfcpu，将斜向多行水印像素级烧录进页面（零可提取文本）并施加 AES-256 权限锁。支持智能解析 Excel 与混排名单、追踪编号、一人一密独立密码、Excel 分发台账 CSV、本机字体自动识别与离线分发历史，macOS 版已通过 Apple 官方公证。",
+		"zh-TW": "基於 MyGo 原生 UI 與 plugins/glass 跨平台液態玻璃打造的純 Go（CGO_ENABLED=0）離線桌面工具，覆蓋 macOS、Windows 與 Linux。內建 WASM PDFium 與 pdfcpu，將斜向多行浮水印像素級燒錄進頁面（零可擷取文字）並施加 AES-256 權限鎖。支援智慧解析 Excel 與混排名單、追蹤編號、一人一密獨立密碼、Excel 分發台帳 CSV、本機字體自動辨識與離線分發歷史，macOS 版已通過 Apple 官方公證。",
+		"ja": "MyGo のネイティブ UI と plugins/glass の Liquid Glass で構築された純 Go（CGO_ENABLED=0）のオフライン PDF 配布ツール（macOS / Windows / Linux 対応）。組み込み WASM PDFium と pdfcpu により、斜め複数行の透かしをピクセル単位で焼き込み（テキスト抽出不可）、AES-256 権限ロックを付与します。Excel・名簿の自動解析、追跡番号、個別パスワード、CSV 配布台帳、ローカルフォント選択、配布履歴に対応し、macOS 版は Apple 公証済みです。",
+		"ko": "MyGo 네이티브 UI와 plugins/glass Liquid Glass로 만든 순수 Go(CGO_ENABLED=0) 오프라인 PDF 배포 도구로 macOS, Windows, Linux를 지원합니다. 내장 WASM PDFium과 pdfcpu로 대각선 다중 행 워터마크를 페이지 픽셀에 직접 굽고(텍스트 추출 불가) AES-256 권한 잠금을 적용합니다. 엑셀/명단 자동 파싱, 추적 번호, 수신자별 개별 비밀번호, CSV 배포 대장, 시스템 글꼴 선택 및 로컬 내보내기 기록을 지원하며 macOS 빌드는 Apple 공증을 완료했습니다."
+	},
+	"screenshot": "octomarkgo.webp",
+	"icon": {
+		"file": "octomarkgo.webp"
+	},
+	"added": "2026-12-09T09:46:00Z"
+}
