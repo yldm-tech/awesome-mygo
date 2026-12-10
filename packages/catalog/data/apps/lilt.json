@@ -6,8 +6,8 @@
 	"kind": "native",
 	"platforms": ["win", "linux", "mac"],
 	"group": "media",
-	"url": "https://github.com/Amamiya23/mygo-qyin",
-	"repo": "Amamiya23/mygo-qyin",
+	"url": "https://github.com/Amamiya23/Lilt",
+	"repo": "Amamiya23/Lilt",
 	"summary": {
 		"en": "A third-party QQ Music desktop client with QR login, recommendations, search and synced lyrics.",
 		"zh-CN": "第三方 QQ 音乐桌面客户端，支持扫码登录、推荐、搜索与同步歌词。",
