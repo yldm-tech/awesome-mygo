@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "boxd",
+	"name": "boxd",
+	"author": "xuthus5",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/xuthus5/boxd",
+	"repo": "xuthus5/boxd",
+	"summary": {
+		"en": "boxd 是一个围绕 sing-box 构建的代理客户端"
+	},
+	"description": {
+		"en": "boxd 是一个围绕 sing-box 构建的代理客户端"
+	},
+	"added": "2026-12-11T12:25:24Z"
+}
