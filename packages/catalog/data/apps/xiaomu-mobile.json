@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "xiaomu-mobile",
+	"name": "小幕 (Xiaomu) — mobile",
+	"author": "arixbit",
+	"kind": "native",
+	"platforms": [
+		"android"
+	],
+	"group": "media",
+	"url": "https://ai.arixbit.me/xiaomu",
+	"repo": "arixbit/xiaomu-mobile",
+	"summary": {
+		"en": "A native Android player for your own TVBox configs, IPTV lists and Emby or Jellyfin libraries.",
+		"zh-CN": "原生 Android 播放器，用自备的 TVBox 配置和 IPTV 频道表看片。",
+		"zh-TW": "原生 Android 播放器，用自備的 TVBox 設定和 IPTV 頻道表看片。",
+		"ja": "自前の TVBox 設定と IPTV チャンネル表で観る、ネイティブな Android プレーヤー。",
+		"ko": "직접 준비한 TVBox 설정과 IPTV 채널 목록으로 보는 네이티브 Android 플레이어."
+	},
+	"description": {
+		"en": "The phone version of the Xiaomu player, drawn with MyGo's native UI, for Android 8.0 or later on ARM64; the macOS, Windows and Linux version is a separate desktop app. With your own TVBox config or M3U/TXT channel list it searches across sources, switches sources and episodes, resumes playback, matches danmaku and plays live TV; it also browses Emby and Jellyfin libraries. It provides no content.",
+		"zh-CN": "小幕播放器的手机版，用 MyGo 原生 UI 绘制，支持 Android 8.0 及以上的 ARM64 设备；macOS、Windows 和 Linux 版是另行开发的桌面版。导入自备的 TVBox 配置或 M3U/TXT 频道表后，可以跨站搜索、换源选集、续播、匹配弹幕和看直播，也能浏览 Emby 和 Jellyfin 媒体库。小幕本身不提供任何影视内容。",
+		"zh-TW": "小幕播放器的手機版，以 MyGo 原生 UI 繪製，支援 Android 8.0 以上的 ARM64 裝置；macOS、Windows 與 Linux 版是另外開發的桌面版。匯入自備的 TVBox 設定或 M3U/TXT 頻道表後，可以跨站搜尋、換源選集、續播、比對彈幕和看直播，也能瀏覽 Emby 與 Jellyfin 媒體庫。小幕本身不提供任何影視內容。",
+		"ja": "小幕のスマートフォン版で、MyGo のネイティブ UI で描かれ、ARM64 の Android 8.0 以降で動きます。macOS・Windows・Linux 向けは別に開発されたデスクトップ版です。自前の TVBox 設定や M3U/TXT のチャンネルリストを読み込めば、横断検索、ソースとエピソードの切り替え、続き再生、弾幕のマッチング、ライブ視聴ができ、Emby や Jellyfin のライブラリも閲覧できます。コンテンツは一切提供しません。",
+		"ko": "Xiaomu의 휴대폰 버전으로, MyGo의 네이티브 UI로 그렸으며 ARM64 Android 8.0 이상에서 동작합니다. macOS, Windows, Linux용은 따로 개발된 데스크톱 버전입니다. 직접 준비한 TVBox 설정이나 M3U/TXT 채널 목록을 가져오면 여러 소스 검색, 회차 전환, 이어 보기, 탄막 매칭, 실시간 TV 시청이 가능하고 Emby와 Jellyfin 라이브러리도 볼 수 있습니다. 콘텐츠는 제공하지 않습니다."
+	},
+	"icon": {
+		"file": "xiaomu-mobile.webp"
+	},
+	"screenshot": "xiaomu-mobile.webp",
+	"added": "2026-12-11T12:54:35Z"
+}
