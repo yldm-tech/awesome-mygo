@@ -5,18 +5,28 @@
 	"author": "amlun",
 	"kind": "native",
 	"platforms": [
-		"win",
-		"linux",
 		"mac"
 	],
 	"group": "system",
 	"url": "https://sweep.amlun.com",
 	"repo": "amlun/sweep",
 	"summary": {
-		"en": "Sweep 是一款开源的 macOS 清理与空间整理工具，用 Go 和 mygo 原生 UI 编写。它把缓存、日志、开发工具和 AI 工具的数据整理成一张清单：扫描只读，结果默认不勾选，你确认之后才移入废纸篓。"
+		"en": "A macOS cleaner that lists caches, logs and dev and AI tool data, and trashes only what you pick.",
+		"zh-CN": "macOS 清理工具：把缓存、日志、开发与 AI 工具数据列成清单，确认后才移入废纸篓。",
+		"zh-TW": "macOS 清理工具：把快取、日誌、開發與 AI 工具資料列成清單，確認後才移到垃圾桶。",
+		"ja": "macOS クリーナー。キャッシュ、ログ、開発・AI ツールのデータを一覧にし、確認したものだけゴミ箱へ。",
+		"ko": "캐시, 로그, 개발·AI 도구 데이터를 찾아 확인한 것만 휴지통으로 옮기는 macOS 정리 도구."
 	},
 	"description": {
-		"en": "Sweep 是一款开源的 macOS 清理与空间整理工具，用 Go 和 mygo 原生 UI 编写。它把缓存、日志、开发工具和 AI 工具的数据整理成一张清单：扫描只读，结果默认不勾选，你确认之后才移入废纸篓。"
+		"en": "An open-source disk cleaner for macOS on Apple silicon and Intel, written in Go and drawn with MyGo's native UI. It lists caches, logs, build output and the data of developer and AI tools like Claude Code and Ollama; scanning is read-only, nothing is selected by default, and only what you confirm goes to the Trash. It also maps disk space, monitors the system and uninstalls apps.",
+		"zh-CN": "开源的 macOS 清理与空间整理工具，支持 Apple 芯片与 Intel，用 Go 编写，界面由 MyGo 原生 UI 绘制。它把缓存、日志、项目构建产物，以及 Claude Code、Ollama 等开发与 AI 工具的数据整理成一张清单；扫描只读，结果默认不勾选，确认后才移入废纸篓。另有空间分析、状态监控和应用卸载。",
+		"zh-TW": "開源的 macOS 清理與空間整理工具，支援 Apple 晶片與 Intel，以 Go 撰寫，介面由 MyGo 原生 UI 繪製。它把快取、日誌、專案建置產物，以及 Claude Code、Ollama 等開發與 AI 工具的資料整理成一張清單；掃描只讀取，結果預設不勾選，確認後才移到垃圾桶。另有空間分析、狀態監控和應用程式解除安裝。",
+		"ja": "Apple シリコンと Intel の Mac 向けのオープンソースのクリーナーで、Go で書かれ、MyGo のネイティブ UI で描かれています。キャッシュ、ログ、プロジェクトのビルド成果物、Claude Code や Ollama など開発・AI ツールのデータを一覧にします。スキャンは読み取りのみで、結果は初期状態では未選択、確認したものだけがゴミ箱へ移ります。ディスク使用量の分析、システムの状態表示、アプリのアンインストールも備えています。",
+		"ko": "Apple 실리콘과 Intel Mac용 오픈소스 정리 도구로, Go로 작성하고 MyGo의 네이티브 UI로 그렸습니다. 캐시, 로그, 프로젝트 빌드 산출물, Claude Code와 Ollama 같은 개발·AI 도구의 데이터를 한 목록으로 보여 줍니다. 스캔은 읽기 전용이고 결과는 기본으로 선택되지 않으며, 확인한 항목만 휴지통으로 옮깁니다. 디스크 공간 분석, 시스템 상태 모니터링, 앱 제거 기능도 있습니다."
 	},
+	"icon": {
+		"file": "mac-sweep.webp"
+	},
+	"screenshot": "mac-sweep.webp",
 	"added": "2026-12-11T02:27:29Z"
 }
