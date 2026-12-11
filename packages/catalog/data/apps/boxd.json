@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "boxd",
+	"name": "BOXD",
+	"author": "xuthus5",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/xuthus5/boxd",
+	"repo": "xuthus5/boxd",
+	"summary": {
+		"en": "Native desktop client for the boxd sing-box proxy control plane: subscriptions, routing and DNS.",
+		"zh-CN": "boxd 的原生桌面客户端，基于 sing-box 管理订阅、节点、路由与 DNS。",
+		"zh-TW": "boxd 的原生桌面用戶端，基於 sing-box 管理訂閱、節點、路由與 DNS。",
+		"ja": "boxd のネイティブデスクトップ版。sing-box の購読、ノード、ルート、DNS を管理。",
+		"ko": "boxd의 네이티브 데스크톱 클라이언트. sing-box 구독, 노드, 라우팅, DNS 관리."
+	},
+	"description": {
+		"en": "The native desktop client of boxd, a control plane for the sing-box proxy core, drawn with MyGo's native controls and no embedded web page; boxd's server and web console are built without MyGo. It runs its own local control plane to manage subscriptions, nodes, proxy chains of up to 4 hops, routing rules, DNS and Mixed and TUN inbounds, with a tray icon and light and dark themes.",
+		"zh-CN": "boxd 是以 sing-box 为内核的代理控制平面，这是它的原生桌面客户端，用 MyGo 原生控件绘制，不嵌入网页；服务端和 Web 控制台另行构建，不使用 MyGo。桌面端在本机运行自己的控制面，可管理订阅、节点、最多 4 跳的代理链路、路由规则、DNS 以及 Mixed 与 TUN 入口，支持托盘和浅色、暗色主题。",
+		"zh-TW": "boxd 是以 sing-box 為核心的代理控制平面，這是它的原生桌面用戶端，用 MyGo 原生控制項繪製，不嵌入網頁；伺服器端與 Web 控制台另行建置，不使用 MyGo。桌面端在本機執行自己的控制面，可管理訂閱、節點、最多 4 跳的代理鏈路、路由規則、DNS 以及 Mixed 與 TUN 入口，支援系統匣與淺色、深色主題。",
+		"ja": "sing-box をコアにしたプロキシ管理基盤 boxd のネイティブデスクトップクライアントで、MyGo のネイティブコントロールで描かれ、Web ページは埋め込んでいません。サーバーと Web コンソールは MyGo を使わずに作られています。アプリ内で自前のコントロールプレーンを動かし、購読、ノード、最大 4 段のプロキシチェーン、ルーティングルール、DNS、Mixed と TUN の受け口を管理でき、トレイ常駐とライト・ダークテーマに対応します。",
+		"ko": "sing-box 코어 기반 프록시 컨트롤 플레인 boxd의 네이티브 데스크톱 클라이언트로, MyGo의 네이티브 컨트롤로 그리며 웹 페이지를 내장하지 않습니다. 서버와 Web 콘솔은 MyGo 없이 따로 만들어집니다. 앱 안에서 자체 컨트롤 플레인을 실행해 구독, 노드, 최대 4홉 프록시 체인, 라우팅 규칙, DNS, Mixed·TUN 인바운드를 관리하며, 트레이와 라이트·다크 테마를 지원합니다."
+	},
+	"icon": {
+		"file": "boxd.webp"
+	},
+	"screenshot": "boxd.webp",
+	"added": "2026-12-11T12:25:24Z"
+}
