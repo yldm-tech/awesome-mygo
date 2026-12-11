@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "xiaomu-mobile",
+	"name": "小幕 (Xiaomu) — mobile",
+	"author": "arixbit",
+	"kind": "native",
+	"platforms": [
+		"android"
+	],
+	"group": "media",
+	"url": "https://ai.arixbit.me/xiaomu",
+	"repo": "arixbit/xiaomu-mobile",
+	"summary": {
+		"en": "A native Android player for your own TVBox configs, IPTV lists and local videos."
+	},
+	"description": {
+		"en": "Xiaomu mobile is the phone version of the Xiaomu player, built with MyGo. Bring your own config: search, episodes, source switching, danmaku and live TV are in. Android installs directly from the APK. Still a test build — feedback welcome. Xiaomu is only a player: it provides no content, configs are supplied by the user."
+	},
+	"added": "2026-12-11T12:54:35Z"
+}
