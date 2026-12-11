@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "mac-sweep",
+	"name": "mac-sweep",
+	"author": "amlun",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "system",
+	"url": "https://sweep.amlun.com",
+	"repo": "amlun/sweep",
+	"summary": {
+		"en": "Sweep 是一款开源的 macOS 清理与空间整理工具，用 Go 和 mygo 原生 UI 编写。它把缓存、日志、开发工具和 AI 工具的数据整理成一张清单：扫描只读，结果默认不勾选，你确认之后才移入废纸篓。"
+	},
+	"description": {
+		"en": "Sweep 是一款开源的 macOS 清理与空间整理工具，用 Go 和 mygo 原生 UI 编写。它把缓存、日志、开发工具和 AI 工具的数据整理成一张清单：扫描只读，结果默认不勾选，你确认之后才移入废纸篓。"
+	},
+	"added": "2026-12-11T02:27:29Z"
+}
