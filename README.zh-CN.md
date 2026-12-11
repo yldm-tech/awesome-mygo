@@ -102,7 +102,7 @@ bot 开出 PR 后，*Complete submission* workflow 会补上表单问不到的�
 
 - 文件名与 `slug` 相同。`added` 是条目加入站点的时间（UTC），站点 bot 会自动填写，手动添加时写当前时间。除官方指南外每个类别都有这个字段：作品集可以按它把最新的应用排在前面，UI 组件库、状态管理、模板、AI 工具、文章和社区插件按它从早到晚排列；官方插件和官方指南按名字排列。每个条目一个文件，所以同时添加条目的多个 PR 不会互相冲突。
 - 其他类别的文件同样在字段外带 `$schema`、`slug` 和 `added`（官方指南没有 `added`），具体字段见 `data/schema/` 里对应的 schema。
-- `platforms` 列出应用支持的操作系统，从 `win`、`linux`、`mac` 中至少选一个。缺少这个字段时 CI 会报错。
+- `platforms` 列出应用支持的操作系统，从 `win`、`linux`、`mac`、`android`、`ios` 中至少选一个。独立仓库的移动版单独作为一个条目。缺少这个字段时 CI 会报错。
 - `url` 是应用主页：官网，没有官网就填仓库地址，不要求在 GitHub 上。开源应用再用 `repo` 填 GitHub 仓库（`owner/name`），闭源应用不填。
 - 文本字段按语言各写一份。`en` 必填；`zh-CN`、`zh-TW`、`ja`、`ko` 可选，缺少的语言显示英文。
 - 每个文件都在 `$schema` 里指向自己的 JSON Schema（在 `data/schema/`），VS Code 等编辑器会在你输入时补全并检查字段。

@@ -299,11 +299,12 @@ describe("the form's defaults", () => {
 		expect(formDefaults('app', { kind: 'native', group: 'game', platforms: ['win', 'mac'] }).platforms).toBe(false);
 		expect(platformsAtDefault({})).toBe(true);
 		expect(platformsAtDefault({ platforms: ['linux'] })).toBe(false);
+		expect(platformsAtDefault({ platforms: ['win', 'linux', 'mac', 'android', 'ios'] })).toBe(false);
 	});
 
 	it('keeps only known platforms, each once, in the catalog order', () => {
-		expect(cleanPlatforms(['Mac', 'win', 'mac', 'android', ' linux '])).toEqual(['win', 'linux', 'mac']);
-		expect(cleanPlatforms(['macos', 'ios'])).toEqual([]);
+		expect(cleanPlatforms(['iOS', 'Mac', 'win', 'mac', 'android', ' linux '])).toEqual(['win', 'linux', 'mac', 'android', 'ios']);
+		expect(cleanPlatforms(['macos', 'iphone', 'harmonyos'])).toEqual([]);
 	});
 
 	it("puts an app's platforms right after its kind", () => {

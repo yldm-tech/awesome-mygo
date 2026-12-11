@@ -78,9 +78,11 @@ export function KindTag({ app, label }: { app: App; label: string }) {
 	);
 }
 
+const PLATFORM_TAG: Record<App['platforms'][number], string> = { win: 'Win', linux: 'Linux', mac: 'macOS', android: 'Android', ios: 'iOS' };
+
 export function PlatformTags({ app }: { app: App }) {
 	const t = useT();
-	return <span className='flex flex-wrap items-center gap-1' aria-label={t.f_platform}>{app.platforms.map((p) => <span key={p} className='platform-tag' title={t[`platform_${p}`]}>{p === 'win' ? 'Win' : p === 'linux' ? 'Linux' : 'macOS'}</span>)}</span>;
+	return <span className='flex flex-wrap items-center gap-1' aria-label={t.f_platform}>{app.platforms.map((p) => <span key={p} className='platform-tag' title={t[`platform_${p}`]}>{PLATFORM_TAG[p]}</span>)}</span>;
 }
 
 // The 32 px icon on standard screens; high-density screens fall back to the 192 px icon, as there is no 64 px one. fetchPriority='low' keeps React from preloading the image ahead of the stylesheets on every page: the mark is small and never the LCP element.

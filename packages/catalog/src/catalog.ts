@@ -88,8 +88,10 @@ export function byAdded(a: { slug: string; added?: string }, b: { slug: string; 
 // ---- apps (data/apps/<slug>.json) ----
 
 export type AppKind = 'native' | 'web';
-export const APP_PLATFORMS = ['win', 'linux', 'mac'] as const;
+export const APP_PLATFORMS = ['win', 'linux', 'mac', 'android', 'ios'] as const;
 export type AppPlatform = (typeof APP_PLATFORMS)[number];
+// The platforms an app gets when its submission names none: the desktop ones, which MyGo builds for by default. A mobile build is a choice its author makes, so the form never assumes it.
+export const DESKTOP_PLATFORMS = ['win', 'linux', 'mac'] as const satisfies readonly AppPlatform[];
 
 // The schema.org applicationCategory values Google's software-app structured data accepts that can describe a desktop app.
 export const APP_CATEGORIES = ['BusinessApplication', 'CommunicationApplication', 'DesignApplication', 'DeveloperApplication', 'EducationalApplication', 'EntertainmentApplication', 'FinanceApplication', 'GameApplication', 'HealthApplication', 'LifestyleApplication', 'MultimediaApplication', 'ReferenceApplication', 'SecurityApplication', 'UtilitiesApplication'] as const;

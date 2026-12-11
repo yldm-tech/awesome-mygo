@@ -1,5 +1,5 @@
 import { CatalogError } from './validate';
-import { AI_KIND, AI_TOOLS, APP_KIND, APPS, APP_PLATFORMS, ARTICLE_KIND, ARTICLES, COMMUNITY_PLUGINS, DATA_DIR, ENTRY_GROUPS, type EntryGroup, type Kind, PLUGIN_KIND, PLUGINS, SITE_REPO, SITE_URL, STATE_KIND, STATE_SOLUTIONS, TEMPLATE_KIND, TEMPLATES, UI_KIND, UI_LIBS, hostOf, readEntry, readEntryFile } from './catalog';
+import { AI_KIND, AI_TOOLS, APP_KIND, APPS, ARTICLE_KIND, ARTICLES, COMMUNITY_PLUGINS, DATA_DIR, DESKTOP_PLATFORMS, ENTRY_GROUPS, type EntryGroup, type Kind, PLUGIN_KIND, PLUGINS, SITE_REPO, SITE_URL, STATE_KIND, STATE_SOLUTIONS, TEMPLATE_KIND, TEMPLATES, UI_KIND, UI_LIBS, hostOf, readEntry, readEntryFile } from './catalog';
 import { LOCALES } from './strings';
 
 // Submission form: it writes the JSON entry for the category. The site's bot opens a pull request with it, or a contributor with a GitHub account sends it as an issue or adds it themselves. Every entry gets a file of its own, data/<dir>/<slug>.json, so entries submitted together never conflict.
@@ -24,9 +24,9 @@ export function entryPath(cat: SubmitCat, entry: Record<string, unknown>): strin
 	return `${SUBMIT_KINDS[cat].dir}/${slugOf(entry)}.json`;
 }
 
-// The entry as its file holds it: an app submitted without platforms, as a pasted entry may be, gets all three, as the form writes them without asking; the submission workflow then picks the ones it runs on.
+// The entry as its file holds it: an app submitted without platforms, as a pasted entry may be, gets the three desktop ones, as the form writes them without asking; the submission workflow then picks the ones it runs on.
 function withPlatforms(cat: SubmitCat, entry: Record<string, unknown>): Record<string, unknown> {
-	return cat === 'showcase' && entry.platforms === undefined ? { ...entry, platforms: [...APP_PLATFORMS] } : entry;
+	return cat === 'showcase' && entry.platforms === undefined ? { ...entry, platforms: [...DESKTOP_PLATFORMS] } : entry;
 }
 
 // Throws a CatalogError, naming the field, when entry would not pass its file's check.
@@ -171,7 +171,7 @@ export function buildEntry(cat: SubmitCat, d: EntryDraft, mode: 'native' | 'web'
 	const repo = repoOf(url);
 	switch (cat) {
 		case 'showcase':
-			return { slug: entrySlug(name, url), name, author, kind: mode, platforms: [...APP_PLATFORMS], ...(d.group ? { group: d.group } : {}), url, ...(repoOf(d.repo ?? '') ? { repo: repoOf(d.repo ?? '') } : {}), summary, description: summary };
+			return { slug: entrySlug(name, url), name, author, kind: mode, platforms: [...DESKTOP_PLATFORMS], ...(d.group ? { group: d.group } : {}), url, ...(repoOf(d.repo ?? '') ? { repo: repoOf(d.repo ?? '') } : {}), summary, description: summary };
 		case 'ui':
 			return { slug: entrySlug(name, url), name, author, tag: 'theme', surface: 'native', summary, repo: repo ?? ENTRY_PLACEHOLDERS.repo, url };
 		case 'state':

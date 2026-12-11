@@ -178,6 +178,8 @@
 	"platform_win": "Windows",
 	"platform_linux": "Linux",
 	"platform_mac": "macOS",
+	"platform_android": "Android",
+	"platform_ios": "iOS",
 	"f_site": "웹사이트",
 	"f_no": "번호",
 	"open_x": "{x} 열기 ↗",

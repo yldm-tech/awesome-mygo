@@ -171,9 +171,10 @@ describe('catalog data', () => {
 	it('keeps each app in a file named after its slug, and lists them by name in natural order', () => {
 		const app = { $schema: '../schema/app.schema.json', slug: 'kit', name: 'Kit', author: 'someone', kind: 'native', platforms: ['mac'], url: 'https://x.dev', summary: { en: 'A kit.' }, description: { en: 'A kit.' }, added: '2026-11-04T12:00:00Z' };
 		expect(readAppFile('kit.json', app).added).toBe('2026-11-04T12:00:00Z');
-		// No default: an entry without platforms would be listed under all three, which put single-platform apps under the wrong filters.
+		expect(readAppFile('kit.json', { ...app, platforms: ['android', 'ios'] }).platforms).toEqual(['android', 'ios']);
+		// No default: an entry without platforms would be listed under every desktop one, which put single-platform apps under the wrong filters.
 		expect(() => readAppFile('kit.json', { ...app, platforms: undefined })).toThrow(/platforms must be a list of at least 1/);
-		expect(() => readAppFile('kit.json', { ...app, platforms: ['macos'] })).toThrow(/platforms must contain only win, linux, mac/);
+		expect(() => readAppFile('kit.json', { ...app, platforms: ['macos'] })).toThrow(/platforms must contain only win, linux, mac, android, ios/);
 		expect(() => readAppFile('other.json', app)).toThrow(/apps\/other.json \(Kit\): slug must match the file name/);
 		expect(() => readAppFile('kit.json', { ...app, added: undefined })).toThrow(/added is required/);
 		expect(() => readAppFile('kit.json', { ...app, added: '2026-11-04' })).toThrow(/added must be a UTC time/);
@@ -571,6 +572,11 @@ describe('submission entry', () => {
 		expect('group' in JSON.parse(jsonEntry('showcase', draft, 'native', ph))).toBe(false);
 		expect('category' in JSON.parse(jsonEntry('showcase', { ...draft, group: 'game' }, 'native', ph))).toBe(false);
 		expect(readAppEntry(buildEntry('showcase', { ...draft, group: 'game' }, 'native', ph)).category).toBe('GameApplication');
+	});
+
+	// The form never asks for platforms, and a mobile build is its author's choice, so the default is the desktop ones only.
+	it('writes the three desktop platforms into a showcase entry, never android or ios', () => {
+		expect(JSON.parse(jsonEntry('showcase', draft, 'native', ph)).platforms).toEqual(['win', 'linux', 'mac']);
 	});
 
 	it('writes, for every category, an entry with the fields its schema requires and no others', () => {

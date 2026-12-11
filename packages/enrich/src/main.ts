@@ -6,7 +6,7 @@ import { DEFAULT_MODEL, README_LIMIT, type LlmConfig, writeCopy } from './copy.t
 import { github } from './github.ts';
 import { downloadImage, writeCard, writeIcon, writeShot } from './image.ts';
 import { type RepoFacts, type ShotSource, findProjectShot, firstShot, latestReleaseAssets, ownIcon, repoFacts as readRepoFacts } from './repo.ts';
-import { APP_PLATFORMS, type ChoiceField, ENTRY_DIRS, STAGED_SHOTS, type Entry, type EntryKind, addedFiles, appNameFrom, knownFiles, formDefaults, SITE_LANGS, type Tails, hasAllLanguages, homepageOf, markProvisional, repoOfEntry, schemaEnum, setCategory, setGroup, setPlatforms, sniffImage, stagedShotOf, submittedScreenshot } from './source.ts';
+import { type ChoiceField, DESKTOP_PLATFORMS, ENTRY_DIRS, STAGED_SHOTS, type Entry, type EntryKind, addedFiles, appNameFrom, knownFiles, formDefaults, SITE_LANGS, type Tails, hasAllLanguages, homepageOf, markProvisional, repoOfEntry, schemaEnum, setCategory, setGroup, setPlatforms, sniffImage, stagedShotOf, submittedScreenshot } from './source.ts';
 
 // Run by .github/workflows/enrich-submission.yml on a pull request the submission bot opened, and by discover.ts on each entry it proposes. It finds the entries the branch adds, then for each fills in what the form cannot ask for: an app's icon (from its mygo.json); the screenshot of an app, a UI library or a state management library (the first landscape one in its README, or else in a screenshot folder of the repository); a UI library's or state management library's homepage (from the repository's settings); what the form fills in with a default (an app's category and platforms, a UI library's tag and surface, a plugin's surface, the tags of state management and plugins), picked by the model; and the copy in every site language. An entry with a repository is never left without an image: an app without an icon of its own gets its owner's GitHub avatar, and an entry without a screenshot gets the repository's social preview, or else a card drawn here from the owner's avatar, and the report says so. It changes files in the working tree and writes a Markdown report for the pull request; the workflow runs the catalog checks and commits.
 //
@@ -146,12 +146,12 @@ function addHomepage(entry: Entry, facts: RepoFacts): void {
 
 const FIELD_NAMES: Record<ChoiceField | 'tags' | 'platforms', string> = { category: 'Category', group: 'Group', tag: 'Tag', surface: 'Surface', type: 'Type', tags: 'Tags', platforms: 'Platforms' };
 
-// What the report says of a field the form filled in with a default that the model did not pick: an app with no category fails the catalog checks, the rest still pass at the default but are likely wrong. An app with no platforms, as the discover workflow adds it, fails the checks too, so it gets all three, the form's default, and the report asks for a look.
+// What the report says of a field the form filled in with a default that the model did not pick: an app with no category fails the catalog checks, the rest still pass at the default but are likely wrong. An app with no platforms, as the discover workflow adds it, fails the checks too, so it gets the three desktop ones, the form's default, and the report asks for a look.
 function unpicked(field: ChoiceField | 'tags' | 'platforms', entry: Entry, why: string): string {
 	if (field === 'group' || field === 'category') return `- ${FIELD_NAMES[field]}: none submitted, and none picked, ${why}. **Add one before merging.**`;
 	if (field === 'platforms' && entry.platforms === undefined) {
-		setPlatforms(entry, APP_PLATFORMS);
-		return `- Platforms: none submitted, and none picked, ${why}, so the entry lists all three. **Check them before merging.**`;
+		setPlatforms(entry, DESKTOP_PLATFORMS);
+		return `- Platforms: none submitted, and none picked, ${why}, so the entry lists the three desktop ones. **Check them before merging.**`;
 	}
 	return `- ${FIELD_NAMES[field]}: left at the form's default, ${JSON.stringify(entry[field])}, ${why}. Check it before merging.`;
 }
@@ -202,7 +202,7 @@ async function addCopy(cfg: LlmConfig | undefined, kind: EntryKind, entry: Entry
 			const was = entry.platforms;
 			setPlatforms(entry, copy.platforms);
 			const from = releaseAssets?.length ? "the latest release's files and the README" : 'the README and the MyGo configuration';
-			say(`- Platforms: ${copy.platforms.join(', ')}, picked by the model from ${from}, as the ${was === undefined ? 'entry had none' : 'form writes all three without asking'}. Check them.`);
+			say(`- Platforms: ${copy.platforms.join(', ')}, picked by the model from ${from}, as the ${was === undefined ? 'entry had none' : 'form writes the three desktop ones without asking'}. Check them.`);
 		} else if (picks.platforms) say(unpicked('platforms', entry, 'as the model gave none'));
 		if (copy.notes) say(`- Model's notes: ${copy.notes.replace(/\s+/g, ' ')}`);
 		if (copy.tooLong.length) say(`- Still longer than the hand-written examples after one rewrite (length/limit): ${copy.tooLong.join(', ')}. Shorten before merging.`);

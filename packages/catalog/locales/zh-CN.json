@@ -178,6 +178,8 @@
 	"platform_win": "Windows",
 	"platform_linux": "Linux",
 	"platform_mac": "macOS",
+	"platform_android": "Android",
+	"platform_ios": "iOS",
 	"f_site": "网址",
 	"f_no": "编号",
 	"open_x": "打开 {x} ↗",

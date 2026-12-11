@@ -30,6 +30,8 @@ function ShowcasePage() {
 	const nNative = ofPlatform.filter((a) => a.kind === 'native').length;
 	// The groups count the apps of the chosen interface, so a chip never leads to an empty list.
 	const ofKind = ofPlatform.filter((a) => !kind || a.kind === kind);
+	// Only the platforms some app runs on, so a platform the catalog allows but no app lists yet (android and ios before the first mobile app) is not an empty option; the chosen one stays so the select shows it.
+	const platforms = APP_PLATFORMS.filter((p) => p === platform || APPS.some((a) => a.platforms.includes(p)));
 	const chips = groupChips(ofKind, group);
 	const list = sortApps(
 		ofKind.filter((a) => !group || chips.some((c) => c.key === group && c.apps.includes(a))),
@@ -68,7 +70,7 @@ function ShowcasePage() {
 					</FilterSelect>
 					<FilterSelect id='platform' label={t.f_platform} value={platform ?? 'all'} onChange={(v) => setFilter({ platform: v === 'all' ? undefined : (v as AppPlatform) })}>
 						<option value='all'>{`${t.all} · ${ofKind.length}`}</option>
-						{APP_PLATFORMS.map((p) => <option key={p} value={p}>{`${t[`platform_${p}`]} · ${ofKind.filter((a) => a.platforms.includes(p)).length}`}</option>)}
+						{platforms.map((p) => <option key={p} value={p}>{`${t[`platform_${p}`]} · ${ofKind.filter((a) => a.platforms.includes(p)).length}`}</option>)}
 					</FilterSelect>
 					<FilterSelect id='sort' label={t.sort} value={sort} onChange={(v) => setFilter({ sort: v === DEFAULT_SORT ? undefined : (v as typeof sortParam) })}>
 						<option value='natural'>{t.sort_natural}</option>
