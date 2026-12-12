@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "nte-optimizer",
+	"name": "NTE Optimizer",
+	"author": "Apen",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "game",
+	"url": "https://github.com/Apen/nte-optimizer",
+	"repo": "Apen/nte-optimizer",
+	"summary": {
+		"en": "Finds strong Neverness to Everness builds from the modules and cartridges you own, on Windows.",
+		"zh-CN": "根据已拥有的模块与卡带，为 NTE 计算更强配装的 Windows 工具。",
+		"zh-TW": "根據已擁有的模組與卡匣，為 NTE 計算更強配裝的 Windows 工具。",
+		"ja": "手持ちのモジュールとカートリッジから NTE の強い編成を探す Windows アプリ。",
+		"ko": "보유한 모듈과 카트리지로 NTE의 강한 빌드를 찾아 주는 Windows 앱."
+	},
+	"description": {
+		"en": "A Windows build optimizer for Neverness to Everness, written in Go and drawn with MyGo's native UI. A separate scanner with administrator rights reads the game's login traffic through Windows pktmon to import your characters, modules, cartridges and Arcs; the solver then fits module grids, rotations, cartridges and set bonuses to stat goals you set. Data stays on your PC and the game is never modified.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 Windows 版 Neverness to Everness 配装优化器。独立的扫描程序以管理员权限借助 Windows pktmon 读取游戏登录流量，导入角色、模块、卡带与 Arc；求解器再按你设定的属性目标，统筹计算模块网格、旋转、卡带与套装效果。数据只保存在本机，也不会改动游戏。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 Windows 版 Neverness to Everness 配裝最佳化工具。獨立的掃描程式以系統管理員權限透過 Windows pktmon 讀取遊戲登入流量，匯入角色、模組、卡匣與 Arc；求解器再依你設定的屬性目標，一併計算模組網格、旋轉、卡匣與套裝效果。資料只存在本機，也不會更動遊戲。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた Windows 向けの Neverness to Everness 編成オプティマイザー。管理者権限で動く別のスキャナーが Windows の pktmon でゲームのログイン通信を読み取り、キャラクター、モジュール、カートリッジ、Arc を取り込みます。ソルバーは設定したステータス目標に合わせて、モジュールのグリッドと回転、カートリッジ、セット効果をまとめて組み合わせます。データは手元の PC に残り、ゲームには手を加えません。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows용 Neverness to Everness 빌드 최적화 앱입니다. 관리자 권한으로 실행되는 별도 스캐너가 Windows pktmon으로 게임 로그인 트래픽을 읽어 캐릭터, 모듈, 카트리지, Arc를 가져오고, 솔버가 설정한 스탯 목표에 맞춰 모듈 그리드와 회전, 카트리지, 세트 효과를 함께 계산합니다. 데이터는 내 PC에만 남고 게임은 건드리지 않습니다."
+	},
+	"icon": {
+		"file": "nte-optimizer.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "nte-optimizer.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
