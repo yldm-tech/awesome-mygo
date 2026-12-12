@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "fluentui2-mygo",
+	"name": "fluentui2-mygo",
+	"author": "K0itoyuu",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "将 fluentui2 风格的组件和主题移植到 MyGo 原生 UI 的 Go 组件库"
+	},
+	"repo": "K0itoyuu/fluentui2-mygo",
+	"url": "https://github.com/K0itoyuu/fluentui2-mygo",
+	"added": "2026-12-12T14:20:37Z"
+}
