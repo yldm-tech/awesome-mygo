@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "quiet-ui-for-mygo",
+	"name": "Quiet UI for MyGo",
+	"author": "imuxin",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "A component library for MyGo's native UI based on Quiet.md: design tokens with light and dark themes, controls and overlays, 326 icons, and document, database and board editors.",
+		"zh-CN": "基于 Quiet.md 的 MyGo 原生 UI 组件库，含设计 token、浅色和深色主题、基础控件与浮层、326 个图标，以及文档、数据库和画板编辑组件。",
+		"zh-TW": "基於 Quiet.md 的 MyGo 原生 UI 元件庫，含設計 token、淺色和深色主題、基礎控制項與浮層、326 個圖示，以及文件、資料庫和畫板編輯元件。",
+		"ja": "Quiet.md をもとにした MyGo のネイティブ UI 向けコンポーネントライブラリ。デザイントークンとライト・ダークのテーマ、基本コントロールとオーバーレイ、326 個のアイコン、ドキュメント・データベース・ボードのエディタを備えます。",
+		"ko": "Quiet.md를 바탕으로 한 MyGo 네이티브 UI용 컴포넌트 라이브러리로, 디자인 토큰과 라이트·다크 테마, 기본 컨트롤과 오버레이, 아이콘 326개, 문서·데이터베이스·보드 편집기를 제공합니다."
+	},
+	"repo": "imuxin/mygo-quietui",
+	"url": "https://github.com/imuxin/mygo-quietui",
+	"screenshot": "quiet-ui-for-mygo.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
