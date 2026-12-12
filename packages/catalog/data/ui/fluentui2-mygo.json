@@ -1,0 +1,20 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "fluentui2-mygo",
+	"name": "fluentui2-mygo",
+	"author": "K0itoyuu",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "Fluent 2 components for MyGo's native UI in Go: buttons, navigation, dialogs, virtualized lists and more, light and dark themes with custom accents, and 3,726 Fluent System Icons.",
+		"zh-CN": "MyGo 原生 UI 的 Fluent 2 风格组件库，含按钮、导航、对话框、虚拟化列表等，支持深浅色主题和自定义强调色，附 3,726 个 Fluent 图标。",
+		"zh-TW": "MyGo 原生 UI 的 Fluent 2 風格元件庫，含按鈕、導覽、對話框、虛擬化清單等，支援深淺色主題和自訂強調色，附 3,726 個 Fluent 圖示。",
+		"ja": "MyGo のネイティブ UI 向け Fluent 2 スタイルのコンポーネントライブラリ。ボタン、ナビゲーション、ダイアログなどに加え、ライト・ダークのテーマとアクセントカラー、3,726 個の Fluent アイコンを備えます。",
+		"ko": "MyGo 네이티브 UI용 Fluent 2 스타일 컴포넌트 라이브러리로, 버튼, 내비게이션, 대화상자, 가상화 목록 등과 라이트·다크 테마, 사용자 지정 강조색, 3,726개의 Fluent 아이콘을 제공합니다."
+	},
+	"repo": "K0itoyuu/fluentui2-mygo",
+	"url": "https://github.com/K0itoyuu/fluentui2-mygo",
+	"homepage": "https://fluentui.milkdragon.cv/",
+	"screenshot": "fluentui2-mygo.webp",
+	"added": "2026-12-12T14:20:37Z"
+}
