@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "effect-tavern",
+	"name": "Effect Tavern",
+	"author": "piepiaspace",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac",
+		"android"
+	],
+	"group": "ai",
+	"url": "https://tavern.piepia.space",
+	"repo": "piepiaspace/effect-tavern",
+	"summary": {
+		"en": "An AI roleplay and interactive fiction app with declarative cards and branching timelines.",
+		"zh-CN": "面向 AI 角色扮演与交互叙事的应用，使用声明式卡片与可分支的时间轴。",
+		"zh-TW": "面向 AI 角色扮演與互動敘事的應用程式，使用宣告式卡片與可分岔的時間軸。",
+		"ja": "AI ロールプレイと対話型フィクションのためのアプリ。宣言的なカードと分岐するタイムラインを備える。",
+		"ko": "선언형 카드와 분기되는 타임라인으로 AI 롤플레이와 인터랙티브 픽션을 즐기는 앱."
+	},
+	"description": {
+		"en": "An AI roleplay and interactive fiction app in which code runs turns and state while the model writes the story. Worlds come from declarative YAML or JSON cards, and each turn can be rewound, rerolled or branched, with world state kept in step on every branch. MyGo hosts its web frontend in the desktop and Android apps; the tavern CLI and self-hosted server run the same engine and are installed separately.",
+		"zh-CN": "面向 AI 角色扮演与交互叙事的应用：回合流转与状态由代码掌管，模型只负责写故事。世界由声明式 YAML 或 JSON 卡片定义，每一轮都可以回溯、重抽或分叉，世界状态在各条分支上保持同步。桌面与 Android 应用由 MyGo 承载 Web 前端；共用同一引擎的 tavern 命令行与自托管服务需另行安装。",
+		"zh-TW": "面向 AI 角色扮演與互動敘事的應用程式：回合流轉與狀態由程式碼掌管，模型只負責寫故事。世界由宣告式 YAML 或 JSON 卡片定義，每一輪都能回溯、重抽或分岔，世界狀態在各條分支上保持同步。桌面與 Android 應用程式由 MyGo 承載 Web 前端；共用同一引擎的 tavern 命令列與自架服務需另行安裝。",
+		"ja": "AI ロールプレイと対話型フィクションのためのアプリ。ターンの進行と状態はコードが管理し、モデルは物語を書くことに専念します。世界は宣言的な YAML や JSON のカードで定義し、各ターンは巻き戻し、再生成、分岐ができ、世界の状態はどの分岐でも食い違いません。デスクトップ版と Android 版は MyGo が Web フロントエンドを載せて動かし、同じエンジンを使う tavern コマンドラインとセルフホスト用サーバーは別にインストールします。",
+		"ko": "AI 롤플레이와 인터랙티브 픽션을 위한 앱으로, 턴 진행과 상태는 코드가 맡고 모델은 이야기 쓰기에만 집중합니다. 세계는 선언형 YAML 또는 JSON 카드로 정의하며, 각 턴은 되돌리기, 다시 생성, 분기가 가능하고 세계 상태는 분기마다 어긋나지 않게 유지됩니다. 데스크톱과 Android 앱은 MyGo가 웹 프런트엔드를 담아 실행하며, 같은 엔진을 쓰는 tavern 명령줄과 셀프 호스팅 서버는 따로 설치합니다."
+	},
+	"icon": {
+		"file": "effect-tavern.webp"
+	},
+	"screenshot": "effect-tavern.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
