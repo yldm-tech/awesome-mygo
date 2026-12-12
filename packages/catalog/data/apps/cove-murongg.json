@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "cove-murongg",
+	"name": "Cove",
+	"author": "murongg",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/murongg/cove",
+	"repo": "murongg/cove",
+	"summary": {
+		"en": "Runs local AI coding agents in parallel, each in its own Git worktree, with diffs to review.",
+		"zh-CN": "并行运行多个本地 AI 编程智能体，各自在独立的 Git worktree 中工作。",
+		"zh-TW": "同時執行多個本機 AI 程式代理，各自在獨立的 Git worktree 中運作。",
+		"ja": "複数の AI コーディングエージェントを並行実行し、各タスクを専用の Git worktree に分ける。",
+		"ko": "로컬 AI 코딩 에이전트를 병렬로 실행하고 각각 별도의 Git worktree에서 작업합니다."
+	},
+	"description": {
+		"en": "A desktop workspace drawn with MyGo's native UI, with no WebView or Electron, that runs local agent CLIs such as Claude Code, Codex CLI and OpenCode in parallel, each task in its own Git worktree. It streams agent output and tool approvals inline, shows diffs and opens pull requests through gh. MyGo builds the desktop app only; the iOS and Android companions are written in SwiftUI and Kotlin.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的桌面工作区，不用 WebView 和 Electron。可并行运行 Claude Code、Codex CLI 等本地编程智能体 CLI，每个任务各用一个 Git worktree；输出与工具审批实时显示，可查看差异并通过 gh 创建拉取请求。MyGo 只构建桌面版，iOS 与 Android 配套应用用 SwiftUI 和 Kotlin 编写。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的桌面工作區，不用 WebView 和 Electron。可同時執行 Claude Code、Codex CLI 等本機程式代理 CLI，每個任務各用一個 Git worktree；輸出與工具核准即時顯示，可檢視差異並透過 gh 建立拉取請求。MyGo 只負責桌面版，iOS 與 Android 配套 App 以 SwiftUI 和 Kotlin 撰寫。",
+		"ja": "MyGo のネイティブ UI で描かれた、WebView も Electron も使わないデスクトップのワークスペース。Claude Code や Codex CLI などローカルのエージェント CLI を並行実行し、タスクごとに専用の Git worktree を使います。出力やツール承認を表示し、差分を確認して gh でプルリクエストを作れます。MyGo 製なのはデスクトップ版だけで、iOS と Android のコンパニオンアプリは SwiftUI と Kotlin 製です。",
+		"ko": "MyGo의 네이티브 UI로 그린 데스크톱 작업 공간으로, WebView도 Electron도 쓰지 않습니다. Claude Code, Codex CLI 같은 로컬 에이전트 CLI를 병렬로 실행하고 작업마다 별도의 Git worktree를 씁니다. 출력과 도구 승인을 보여 주고, 변경 사항을 비교해 gh로 PR을 만듭니다. 데스크톱 앱만 MyGo로 만들었고, iOS·Android 컴패니언 앱은 SwiftUI와 Kotlin으로 작성했습니다."
+	},
+	"icon": {
+		"file": "cove-murongg.webp"
+	},
+	"screenshot": "cove-murongg.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
