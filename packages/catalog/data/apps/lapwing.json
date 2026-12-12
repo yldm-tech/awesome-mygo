@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "lapwing",
+	"name": "Lapwing",
+	"author": "open-free-llm-api",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/open-free-llm-api/lapwing",
+	"repo": "open-free-llm-api/lapwing",
+	"summary": {
+		"en": "A local gateway that routes coding agents like Claude Code and Codex to any model provider.",
+		"zh-CN": "本地 AI 网关，让 Claude Code、Codex 等编程智能体接入任意模型。",
+		"zh-TW": "本機 AI 閘道，讓 Claude Code、Codex 等程式設計代理串接任意模型。",
+		"ja": "Claude Code や Codex を任意のモデルにつなぐローカル AI ゲートウェイ。",
+		"ko": "Claude Code, Codex 같은 코딩 에이전트를 원하는 모델에 연결하는 로컬 게이트웨이."
+	},
+	"description": {
+		"en": "A local gateway between coding agents such as Claude Code, Codex and OpenCode and your model providers. It translates between the OpenAI, Anthropic and Gemini protocols, so Claude Code can run on Gemini or DeepSeek, fails over on 429 errors, and restores each agent's config on exit. MyGo builds the desktop window and tray around a React dashboard; the headless CLI server is built without it.",
+		"zh-CN": "位于 Claude Code、Codex、OpenCode 等编程智能体与模型服务商之间的本地网关。它在 OpenAI、Anthropic 与 Gemini 协议之间互相转换，让 Claude Code 也能用上 Gemini 或 DeepSeek，遇到 429 错误自动切换上游，退出时还原各智能体的配置。桌面窗口与托盘由 MyGo 承载 React 仪表盘，无界面的 CLI 服务端则另行构建。",
+		"zh-TW": "位於 Claude Code、Codex、OpenCode 等程式設計代理與模型供應商之間的本機閘道。它在 OpenAI、Anthropic 與 Gemini 協定之間互相轉換，讓 Claude Code 也能使用 Gemini 或 DeepSeek，遇到 429 錯誤自動切換上游，結束時還原各代理的設定。桌面視窗與系統匣由 MyGo 承載 React 儀表板，無介面的 CLI 伺服器則另行建置。",
+		"ja": "Claude Code、Codex、OpenCode などのコーディングエージェントとモデルプロバイダーの間に入るローカルゲートウェイ。OpenAI・Anthropic・Gemini のプロトコルを相互に変換するので Claude Code で Gemini や DeepSeek も使え、429 エラーでは別の上流に切り替え、終了時には各エージェントの設定を元に戻します。デスクトップのウィンドウとトレイは MyGo が React のダッシュボードを載せて作り、ヘッドレスの CLI サーバーは別にビルドされます。",
+		"ko": "Claude Code, Codex, OpenCode 같은 코딩 에이전트와 모델 제공자 사이에 놓이는 로컬 게이트웨이입니다. OpenAI, Anthropic, Gemini 프로토콜을 변환해 Claude Code에서도 Gemini나 DeepSeek를 쓸 수 있고, 429 오류가 나면 다른 업스트림으로 넘어가며, 종료할 때 각 에이전트의 설정을 되돌립니다. 데스크톱 창과 트레이는 MyGo가 React 대시보드를 담아 만들고, 헤드리스 CLI 서버는 따로 빌드됩니다."
+	},
+	"icon": {
+		"file": "lapwing.webp"
+	},
+	"screenshot": "lapwing.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
