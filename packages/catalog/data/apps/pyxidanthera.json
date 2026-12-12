@@ -13,10 +13,22 @@
 	"url": "https://github.com/gbandszxc/pyxidanthera",
 	"repo": "gbandszxc/pyxidanthera",
 	"summary": {
-		"en": "An unofficial Pixiv desktop client for browsing and batch downloading illustrations, manga, and novels, with EPUB export and side-by-side reading of original text and AI translations."
+		"en": "An unofficial Pixiv desktop client: browse and batch download illustrations, manga and novels.",
+		"zh-CN": "非官方 Pixiv 桌面客户端：浏览并批量下载插画、漫画与小说，可用大模型翻译小说。",
+		"zh-TW": "非官方 Pixiv 桌面用戶端：瀏覽並批次下載插畫、漫畫與小說，並能以 AI 翻譯小說。",
+		"ja": "非公式の Pixiv デスクトップクライアント。イラスト・マンガ・小説を閲覧し、一括ダウンロード。",
+		"ko": "비공식 Pixiv 데스크톱 클라이언트. 일러스트, 만화, 소설을 보고 한꺼번에 내려받습니다."
 	},
 	"description": {
-		"en": "An unofficial Pixiv desktop client for browsing and batch downloading illustrations, manga, and novels, with EPUB export and side-by-side reading of original text and AI translations."
+		"en": "An unofficial Pixiv client for Windows, macOS and Linux, with a Go backend and a Vue 3 frontend in MyGo's web view. It browses recommendations, rankings, searches and bookmarks in its own interface, downloads novels as TXT, Markdown or EPUB and illustrations at original size, and translates whole novels through your own OpenAI or Anthropic API, showing original and translation side by side.",
+		"zh-CN": "非官方 Pixiv 客户端，支持 Windows、macOS 与 Linux，Go 后端配 Vue 3 前端，运行在 MyGo 的 Web 视图中。它用自己的界面浏览推荐、排行榜、搜索与收藏，可把小说下载为 TXT、Markdown 或 EPUB，插画则下载原图；还能接入你自己的 OpenAI 或 Anthropic 接口翻译整部小说，原文与译文对照阅读。",
+		"zh-TW": "非官方 Pixiv 用戶端，支援 Windows、macOS 與 Linux，以 Go 後端搭配 Vue 3 前端，執行於 MyGo 的 Web 視圖中。它以自有介面瀏覽推薦、排行榜、搜尋與收藏，可將小說下載為 TXT、Markdown 或 EPUB，插畫則下載原圖；也能串接你自己的 OpenAI 或 Anthropic API 翻譯整部小說，原文與譯文對照閱讀。",
+		"ja": "Windows・macOS・Linux 向けの非公式 Pixiv クライアント。Go のバックエンドと Vue 3 のフロントエンドを MyGo の Web ビューで動かしています。おすすめ、ランキング、検索、ブックマークを独自の画面で閲覧でき、小説は TXT・Markdown・EPUB で、イラストは原寸でダウンロードできます。自分で用意した OpenAI または Anthropic の API で小説を丸ごと翻訳し、原文と訳文を並べて読めます。",
+		"ko": "Windows, macOS, Linux용 비공식 Pixiv 클라이언트로, Go 백엔드와 Vue 3 프런트엔드를 MyGo의 웹 뷰에서 실행합니다. 추천, 랭킹, 검색, 북마크를 자체 화면으로 둘러보고, 소설은 TXT, Markdown, EPUB으로, 일러스트는 원본 크기로 내려받습니다. 직접 설정한 OpenAI 또는 Anthropic API로 소설 전체를 번역하고 원문과 번역문을 나란히 읽을 수 있습니다."
 	},
+	"icon": {
+		"file": "pyxidanthera.webp"
+	},
+	"screenshot": "pyxidanthera.webp",
 	"added": "2026-12-12T07:22:35Z"
 }
