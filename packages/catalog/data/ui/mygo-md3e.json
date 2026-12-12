@@ -1,0 +1,19 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "mygo-md3e",
+	"name": "mygo-md3e",
+	"author": "imicola",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "A Material Design 3 Expressive component library for MyGo's native UI: 60+ components, seed-based color themes, spring motion, morphing shapes, 252 icons, and chart and media add-ons.",
+		"zh-CN": "MyGo 原生 UI 的 Material Design 3 Expressive 组件库，含 60 多个组件、种子色主题、弹簧动效、形状变形和 252 个图标。",
+		"zh-TW": "MyGo 原生 UI 的 Material Design 3 Expressive 元件庫，含 60 多個元件、種子色主題、彈簧動畫、形狀變形和 252 個圖示。",
+		"ja": "MyGo のネイティブ UI 向け Material Design 3 Expressive コンポーネントライブラリ。60 以上のコンポーネント、シード色からのテーマ、ばねアニメーション、形状モーフィング、252 個のアイコンを備えます。",
+		"ko": "MyGo 네이티브 UI용 Material Design 3 Expressive 컴포넌트 라이브러리로, 60여 개 컴포넌트, 시드 색상 테마, 스프링 애니메이션, 도형 변형, 252개 아이콘을 제공합니다."
+	},
+	"repo": "imicola/mygo-md3e",
+	"url": "https://github.com/imicola/mygo-md3e",
+	"screenshot": "mygo-md3e.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
