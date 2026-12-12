@@ -1,0 +1,33 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "sailry-code",
+	"name": "Sailry Code",
+	"author": "sailry",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://sailry.dev",
+	"repo": "sailry/sailry-code",
+	"summary": {
+		"en": "Desktop workstation for AI coding Bots and multi-Bot teams, with Git, database and SSH tools.",
+		"zh-CN": "AI 编程 Bot 与多 Bot 团队的桌面工作站，带 Git、数据库和 SSH 工具。",
+		"zh-TW": "AI 程式開發 Bot 與多 Bot 團隊的桌面工作站，含 Git、資料庫、SSH。",
+		"ja": "AI コーディング Bot とマルチ Bot チームのデスクトップ作業台。Git、DB、SSH 付き。",
+		"ko": "AI 코딩 Bot과 멀티 Bot 팀을 위한 데스크톱 작업 환경. Git, DB, SSH 도구 포함."
+	},
+	"description": {
+		"en": "The macOS and Windows client of Sailry Code, where specialist AI coding Bots and multi-Bot squads work on your projects with models you choose. Built on MyGo's native UI with no Electron, Node.js or WebView, it has files, Git hunk staging, a terminal and PostgreSQL, MySQL, SQLite, SSH and SFTP connections. The macOS/Linux host and the Android and iOS remote apps are made separately.",
+		"zh-CN": "Sailry Code 的 macOS 与 Windows 客户端：专职 AI 编程 Bot 和多 Bot 小队在你的项目里干活，模型自选。基于 MyGo 原生 UI，没有 Electron、Node.js 或 WebView，内置文件、Git 分块暂存、终端及数据库与 SSH 连接。macOS/Linux 主机端和 Android、iOS 远程应用另行开发。",
+		"zh-TW": "Sailry Code 的 macOS 與 Windows 用戶端：專職 AI 程式開發 Bot 與多 Bot 小隊在你的專案裡工作，模型自選。基於 MyGo 原生 UI，沒有 Electron、Node.js 或 WebView，內建檔案、Git 區塊暫存、終端機及資料庫與 SSH 連線。macOS/Linux 主機端和 Android、iOS 遠端 App 另行開發。",
+		"ja": "Sailry Code の macOS・Windows 向けクライアント。専門の AI コーディング Bot やマルチ Bot チームが、好きなモデルでプロジェクトの作業を進めます。MyGo のネイティブ UI で作られ、Electron も Node.js も WebView もなく、ファイル、Git のハンク単位ステージング、ターミナル、PostgreSQL・MySQL・SQLite・SSH・SFTP 接続を備えます。macOS/Linux 用ホストと Android・iOS のリモート操作アプリは別に作られています。",
+		"ko": "Sailry Code의 macOS·Windows 클라이언트로, 전문 AI 코딩 Bot과 멀티 Bot 팀이 원하는 모델로 프로젝트 작업을 합니다. MyGo의 네이티브 UI로 만들어 Electron, Node.js, WebView 없이 파일, Git 헝크 단위 스테이징, 터미널, PostgreSQL·MySQL·SQLite·SSH·SFTP 연결을 갖췄습니다. macOS/Linux용 호스트와 Android·iOS 원격 제어 앱은 따로 만들어집니다."
+	},
+	"icon": {
+		"file": "sailry-code.webp"
+	},
+	"screenshot": "sailry-code.webp",
+	"added": "2026-12-12T02:34:50Z"
+}
