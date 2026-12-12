@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pyxidanthera",
+	"name": "Pyxidanthera",
+	"author": "gbandszxc",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/gbandszxc/pyxidanthera",
+	"repo": "gbandszxc/pyxidanthera",
+	"summary": {
+		"en": "An unofficial Pixiv desktop client for browsing and batch downloading illustrations, manga, and novels, with EPUB export and side-by-side reading of original text and AI translations."
+	},
+	"description": {
+		"en": "An unofficial Pixiv desktop client for browsing and batch downloading illustrations, manga, and novels, with EPUB export and side-by-side reading of original text and AI translations."
+	},
+	"added": "2026-12-12T07:22:35Z"
+}
